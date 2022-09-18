@@ -1,0 +1,476 @@
+# fmIDE Actions
+
+fmIDE is controlled via actions.
+
+## About Actions
+Actions marked
+
+- …|… pause the current script
+- /x halt the current script
+
+# Structured Action List
+
+## Control Actions
+
+- [#](#-comment)
+- [Perform Script](#perform-script)
+- [Exit Script](#exit-script)
+- [Halt Script](#halt-script)
+- [Pause](#pause)
+- [If](#if)
+- [Else If](#else-if)
+- [Else](#else)
+- [End If](#end-if)
+- [Loop](#loop)
+- [Exit Loop If](#exit-loop-if)
+- [End Loop](#end-loop)
+- [Set](#set)
+- [Set Variable](#set-variable)
+
+## Navigation
+
+- [Close Popover](#close-popover)
+- [Go to Layout](#go-to-layout)
+- [Go to Layout for Table](#go-to-layout-for-table)
+- [Go to Original Layout](#go-to-original-layout)
+- [Go to Object](#go-to-object)
+- [Enter Browse Mode](#enter-browse-mode)
+- [Enter Layout Mode](#enter-layout-mode)
+- [Enter Find Mode](#enter-layout-mode)
+
+## Field Actions
+
+- [Set Field](#set-field)
+
+## Record Actions
+
+## Found Sets
+
+## Windows
+
+## Open / Manage Actions
+
+- [Open File Options](#open-file-options)
+- [Open Manage Containers](#open-manage-containers)
+- [Open Manage Custom Functions](#open-manage-custom-functions)
+- [Open Manage Custom Menus](#open-manage-custom-menus)
+- [Open Manage Database](#open-manage-database)
+- [Open Manage Data Sources](#open-manage-external-data-sources)
+- [Open Manage External Data Sources](#open-manage-external-data-sources)
+- [Open Manage Layouts](#open-manage-layouts)
+- [Open Manage Scripts](#open-manage-scripts)
+- [Open Manage Security](#open-manage-security)
+- [Open Manage Themes](#open-manage-themes)
+- [Open Manage Value Lists](#open-manage-value-lists)
+- [Open Preferences](#open-preferences)
+- [Open Script Workspace](#open-script-workspace)
+- [Open Upload To Host](#open-upload-to-host)
+
+## Script Workspace Actions
+
+- [Open Script Workspace](#open-script-workspace)
+- [Open Manage Scripts](#open-manage-scripts)
+- [Go To Script](#go-to-script)
+- [Go To Script Step](#go-to-s)
+- [Select Steps]
+
+
+## Metadaten Aktionen
+
+- [Save A Copy As Xml](#save-a-copy-as-xml)
+
+## Clipboard Actions
+
+- [Convert Clipboard](#convert-clipboard)
+- [Paste](#paste)
+- [Paste in Current Layout](#paste-in-current-layout)
+
+## Miscellaneous Actions
+
+
+---
+# Actions A-Z
+
+## \#
+
+`# ( comment )`
+
+Comments are ignored, but allow you to document your action scripts.
+
+## Beep
+
+`Beep ( times )`
+
+Beeps one or more times.
+
+## Close Popover
+
+`Close Popover`
+
+Performs the equivalent script step.
+
+## Convert Clipboard
+
+`Convert Clipboard ( [to] )`
+
+Converts the clipboard between FileMaker objects and (fmxmlsnippet) text.
+
+## Enter Browse Mode
+
+`Enter Browse Mode ( seconds )`
+
+Performs the equivalent script step.
+
+## Enter Layout Mode
+
+`Enter Layout Mode`
+
+Enters layout mode by emitting a COMMAND+L.
+
+## Enter Preview Mode
+
+`Enter Preview Mode ( seconds )`
+
+Performs the equivalent script step.
+
+## Execute FileMaker Data Api
+
+`Execute FileMaker Data Api ( FIXME )`
+
+Performs the equivalent script step.
+
+## Exit Script
+
+`Exit Script ( Result )`
+
+Performs the equivalent script step.
+
+## Get Version
+
+`GetVersion`
+
+Returns the version number of fmIDE.
+
+## Get Resource
+
+`Get Resource ( resource_name )`
+
+Returns a resource.
+
+## Go To Account
+
+`Go To Account ( account_name )`
+
+Opens the Manage Security dialog, 
+
+## Go to Base Table
+
+`Go to Base Table ( base_table_name, [table_name] )`
+
+Open s the base table in the database Manage ment dialog.
+This is achieved by first going to the corresponding internal layout, and then Open ing the database Manage ment dialog.
+
+
+If a table_name (a table occurence name) is supplied this is converted to a base_table_name in the following way:
+
+[TO]
+PTO -> 
+RTO -> Base Table
+
+## Go to Custom Function
+
+`Go to Custom Function ( custom_function_name )`
+
+Opens the Manage Custom Functions dialog, and goes to (tries to go to) the named custom function.
+
+## Go To Custom Menu
+
+`Go To Custom Menu ( custom_menu_name )`
+
+Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu.
+
+## Go To Custom Menu Item
+
+`Go To Custom Menu Item ( custom_menu_name, custom_menu_item_name )`
+
+Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu item.
+
+## Go To Custom Menu Set
+
+`Go To Custom Menu Set ( custom_menu_set_name )`
+
+Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu set.
+
+## Go To External Data Source
+
+`Go To External Data Source ( external_data_source_name )`
+
+Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu set.
+
+## Go To Extended Privilege
+
+`Go To Extended Privilege ( external_privilege_name )`
+
+Opens the Manage Security dialog, and goes to (tries to go to) the named extended privelege.
+
+## Go To Layout
+
+`Go to Layout ( by,layout_name, layout_number,layout_id )`
+
+Goes to the named (or otherwise identified) layout.
+
+## Go To Layout Field
+
+`Go To Layout Field ( layout_field_name )`
+
+FIXME.
+
+## Go To Layout For Table
+
+`Go To Layout For Table ( base_table_name, table_name )`
+
+Goes to the layout foer the given table.
+
+## Go To Next Field
+
+`Go To Next Field`
+
+Performs the equivalent script step.
+
+## Go To Object
+
+`Go To Object ( object_name )`
+
+Performs the equivalent script step.
+
+## Go To Original Layout
+
+`Go To Original Layout`
+
+Performs the equivalent script step.
+
+## Go To Original Window
+
+`Go To Original Window`
+
+Goes to the original window that was active at the start of the action script.
+
+## Go To Previous Field
+
+`Go To Previous Field`
+
+Performs the equivalent script step.
+
+## Go To Privilege Set
+
+`Go To Privilege Set ( privilege_set_name ) `
+
+## Go To Record/Request/Page
+
+`Go To Record/Request/Page ( record, exit_after_last )`
+
+Performs the equivalent script step.
+
+## Go To Script
+
+`Go to Script ( script_name, script_name_stub, script_step_number, script_step_number_to )`
+
+## Go To Script Step
+
+`Go To Script Step`
+
+## Go To Table
+
+`Go To Table`
+
+See Go to Base Table (FIXME)
+
+## Go To Theme
+
+`Go To Theme ( theme_name )`
+
+## Go To Value List
+
+`Go To Value List ( value_list_name )`
+
+## Halt Script
+
+`Halt Script`
+
+Performs the equivalent script step.
+
+## Hello
+
+`Hello`
+
+## Press
+
+`Press ( key ) `
+
+## Open File Options
+
+`Open File Options`
+
+Performs the equivalent script step.
+
+## Open Manage Containers
+
+`Open Manage Containers`
+
+Performs the equivalent script step.
+
+## Open Manage Custom Functions
+
+`Open Manage Custom Functions`
+
+Opens the custom functions dialog.
+
+## Open Manage Custom Menus
+
+`Open Manage Custom Menus`
+
+Opens the Cuastom Menus dialog.
+
+## Open Manage External Data Sources
+
+`Open Manage External Data Sources`
+
+Performs the equivalent script step.
+
+## Open Manage Database
+
+`Open Manage Database`
+
+Performs the equivalent script step.
+
+## Open Manage Layouts
+
+`Open Manage Layouts`
+
+Performs the equivalent script step.
+
+## Open Manage Security
+
+`Open Manage Security`
+
+Performs the equivalent script step.
+
+# Open Manage Scripts
+
+`Open Manage Scripts`
+
+Performs the equivalent script step.
+
+## Open Manage Themes
+
+`Open Manage Themes`
+
+Performs the equivalent script step.
+
+## Open Manage Value Lists
+
+`Open Manage Value Lists`
+
+Performs the equivalent script step.
+
+## Open Preferences
+
+`Open Preferences`
+
+Performs the equivalent script step.
+
+## Open Script Workspace
+
+`Open Script Workspace`
+
+Performs the equivalent script step.
+
+## Open Upload To Host
+
+`Open Upload To Host`
+
+Performs the equivalent script step.
+
+## Open Url
+
+`Open Url ( url ) `
+
+Performs the equivalent script step.
+
+## Paste
+
+`Paste ( [xml] )`
+
+Performs a paste.
+
+## Paste In Current Layout
+
+`Paste In Current Layout`
+
+Enters layout mode and pastes.
+
+## Pause
+
+`Pause ( seconds )`
+
+## Perform Find
+
+`Perform Find ( FIXME )`
+
+Performs the equivalent script step.
+
+## Refresh Window
+
+`Refresh Window`
+
+Performs the equivalent script step.
+
+## Save A Copy As Xml
+
+`Save A Copy As Xml ( file_path )`
+
+Performs the equivalent script step.
+
+## Select Window
+
+`Select Window`
+
+Performs the equivalent script step.
+
+## Set
+
+`Set ( target, value )`
+
+Performs a Set Variable or a Set Field, depending on the type of `target`.
+
+`target` and `value` are evaluated to get the final value.
+
+## Set Field
+
+`Set Field ( target, value )`
+
+Performs the equivalent script step (by name).
+
+`target` and `value` are evaluated to get the final value.
+
+## Set Variable
+
+`Set Variable ( target, value )`
+
+Performs the equivalent script step.
+
+`target` and `value` are evaluated to get the final value.
+
+## Show Custom Dialog
+
+`Show Custom Dialog ( message, buttons_list )`
+
+Performs the equivalent script step.
+
+## Store Keyboard Buffer
+
+`Store Keyboard Buffer ( keys FIXME )`
+
+Places the specified text into the keyboard buffer.
+
+The fmIDE keyboard buffer is a file in your documents folder, that an external macro app can read and regurgitate.

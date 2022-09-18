@@ -1,4 +1,9 @@
-Welcome to the fmIDE wiki!
+![fmIDE](/images/fmIDE.png)
+
+A FileMaker Integrated Development Environment
+
+# Welcome to the fmIDE wiki!
+
 
 This is where fmIDE will be documented.
 
@@ -6,6 +11,7 @@ This is where fmIDE will be documented.
 - [fmIDE: 'What's it for?'](#fmide-whats-it-for)
 - [fmIDE: 'Who's it for?'](#fmide-whos-it-for)
 - [Installation](#fmide-installation-and-setup)
+- [fmIDE Actions](fmIDE_Actions)
 
 # fmIDE: 'What is it?'
 
