@@ -10,6 +10,7 @@ This is where fmIDE will be documented.
 - [fmIDE: 'What is it?'](#fmide-what-is-it)
 - [fmIDE: 'What's it for?'](#fmide-whats-it-for)
 - [fmIDE: 'Who's it for?'](#fmide-whos-it-for)
+- [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
 - [Installation](#fmide-installation-and-setup)
 - [fmIDE Actions](fmIDE-Actions)
 
