@@ -1,5 +1,3 @@
-# fmIDE Actions
-
 fmIDE is controlled via actions.
 
 ## About fmIDE Actions
