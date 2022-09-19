@@ -11,7 +11,7 @@ This is where fmIDE will be documented.
 - [fmIDE: 'What's it for?'](#fmide-whats-it-for)
 - [fmIDE: 'Who's it for?'](#fmide-whos-it-for)
 - [Installation](#fmide-installation-and-setup)
-- [fmIDE Actions](fmide_actions)
+- [fmIDE Actions](fmIDE-Actions)
 
 # fmIDE: 'What is it?'
 
