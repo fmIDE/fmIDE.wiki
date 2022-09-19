@@ -10,16 +10,16 @@ fmIDE Actions are similar to script steps - and in some cases identical - but so
 
 
 
-Action names are quite flexible, any of the following names can be used.
+Action names are quite flexible, any of the following name styles can be used.
 
-- Go to Layout
-- Go To Layout
-- go_to_layout
-- GoToLayout
+- Go to Layout (Natural title case - preferred)
+- Go To Layout (Title Case)
+- go_to_layout (lower_snake_case)
+- GoToLayout (UpperCamelCase)
 
-Parameter names, on the other hand must be in lower_snake_case
+Parameter names, on the other, hand must be in lower_snake_case
 
-- exit_after_last
+- layout_name (lower_snake_case)
 
 # Structured Action List
 
