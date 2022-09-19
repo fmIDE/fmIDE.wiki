@@ -2,11 +2,24 @@
 
 fmIDE is controlled via actions.
 
-## About Actions
-Actions marked
+## About fmIDE Actions
 
-- …|… pause the current script
-- /x halt the current script
+fmIDE processes fmIDE Actions.
+
+fmIDE Actions are similar to script steps - and in some cases identical - but some actions go beyond what script steps can do.
+
+
+
+Action names are quite flexible, any of the following names can be used.
+
+- Go to Layout
+- Go To Layout
+- go_to_layout
+- GoToLayout
+
+Parameter names, on the other hand must be in lower_snake_case
+
+- exit_after_last
 
 # Structured Action List
 
