@@ -37,6 +37,7 @@ Actions marked
 - [Enter Browse Mode](#enter-browse-mode)
 - [Enter Layout Mode](#enter-layout-mode)
 - [Enter Find Mode](#enter-layout-mode)
+- [Enter Preview Mode](#enter-preview-mode)
 
 ## Field Actions
 
@@ -115,9 +116,39 @@ Performs the equivalent script step.
 
 Converts the clipboard between FileMaker objects and (fmxmlsnippet) text.
 
+## Else
+
+`Else`
+
+Performs the equivalent script step.
+
+## Else If
+
+`Else If ( value )`
+
+Performs the equivalent script step.
+
+## End If
+
+`End If`
+
+Performs the equivalent script step.
+
+## End Loop
+
+`End Loop`
+
+Performs the equivalent script step.
+
 ## Enter Browse Mode
 
-`Enter Browse Mode ( seconds )`
+`Enter Browse Mode ( pause )`
+
+Performs the equivalent script step.
+
+## Enter Find Mode
+
+`Enter Find Mode ( pause )`
 
 Performs the equivalent script step.
 
@@ -129,13 +160,19 @@ Enters layout mode by emitting a COMMAND+L.
 
 ## Enter Preview Mode
 
-`Enter Preview Mode ( seconds )`
+`Enter Preview Mode ( pause )`
 
 Performs the equivalent script step.
 
 ## Execute FileMaker Data Api
 
 `Execute FileMaker Data Api ( FIXME )`
+
+Performs the equivalent script step.
+
+## Exit Loop If
+
+`Exit Loop ( value )`
 
 Performs the equivalent script step.
 
@@ -303,9 +340,25 @@ Performs the equivalent script step.
 
 `Hello`
 
+## If
+
+`If ( value )`
+
+Performs the equivalent script step.
+
 ## Press
 
 `Press ( key ) `
+
+ **[IN DEVELOPMENT]**
+
+Presses the key using MBS plugin.
+
+## Loop
+
+`Loop`
+
+Performs the equivalent script step.
 
 ## Open File Options
 
@@ -411,11 +464,40 @@ Enters layout mode and pastes.
 
 ## Pause
 
-`Pause ( seconds )`
+`Pause ( indefinitely, seconds, hiatus )`
+
+Similar to the Pause/Resume Script step, but extends the functionality by introducing a hiatus.
+
+Note: A `hiatus` is a small interruption of the process.
+
+If `hiatus` is false or not present
+
+- Performs the equivalent script step.
+
+otherwise, if `hiatus` is true
+
+- Performs a hiatus.
+
+**Hiatus is [IN DEVELOPMENT]**
+
+
+
+- Causes the script to halt and start again after the given number of `seconds`.
+  - A hiatus is necessary to free up the GUI for automated GUI interactions
+  - 
+Note: A method of continuing from an indefinate hiatus has not yet been implemented and is thus not currently supported
+
+
 
 ## Perform Find
 
 `Perform Find ( FIXME )`
+
+Performs the equivalent script step.
+
+## Perform Script
+
+`Perform Script ( script_name, script_parameter )`
 
 Performs the equivalent script step.
 
@@ -445,6 +527,8 @@ Performs a Set Variable or a Set Field, depending on the type of `target`.
 
 `target` and `value` are evaluated to get the final value.
 
+Note: Script variables do not survive a hiatus.
+
 ## Set Field
 
 `Set Field ( target, value )`
@@ -460,6 +544,8 @@ Performs the equivalent script step (by name).
 Performs the equivalent script step.
 
 `target` and `value` are evaluated to get the final value.
+
+Note: Script variables do not survive a hiatus.
 
 ## Show Custom Dialog
 
