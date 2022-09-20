@@ -2,20 +2,29 @@
 
 A FileMaker Integrated Development Environment
 
+
+fmIDE is a FileMaker module to make integration of your FileMaker database into your development processes and analysis tools easier and tighter!
+
+
+
 # Welcome to the fmIDE wiki!
 
 
 This is where fmIDE will be documented.
 
+- [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
+- [Installing](#fmide-installation-and-setup)
+- [fmIDE 'Name that thing' API](fmIDE-'Name-that-thing'-API)
+- [fmIDE Actions](fmIDE-Actions)
+- [fmIDE Capitalisation Conventions]()
+
+# fmIDE Introduction
+
 - [fmIDE: 'What is it?'](#fmide-what-is-it)
 - [fmIDE: 'What's it for?'](#fmide-whats-it-for)
 - [fmIDE: 'Who's it for?'](#fmide-whos-it-for)
-- [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
-- [Installation](#fmide-installation-and-setup)
-- [fmIDE 'Name that thing' API](fmIDE-'Name-that-thing'-API)
-- [fmIDE Actions](fmIDE-Actions)
 
-# fmIDE: 'What is it?'
+## fmIDE: 'What is it?'
 
 **fmIDE is…**
 
@@ -32,23 +41,51 @@ This is where fmIDE will be documented.
 
 # fmIDE: 'Who's it for?'
 
+- fmIDE is for FileMaker Developers who develop FileMaker Databases
 - fmIDE is built by FileMaker Developers for FileMaker Developers
 
 
-# fmIDE Installation and Setup
+## Installing fmIDE
 
-1. Download the fmIDE demo file
-2. Copy the fmIDE Module script folder
-3. Paste it into each of your FileMaker files
-4. Setup Security
-   - Grant [Full Access] users permission to run fmpurls:
-     - Go to File > Manage > Manage Security
-     - Press [Advanced Settings…]
-     - Navigate to the [Extended Privileges] panel
-     - Double click the fmurlscript entry
-     - Select [X] On for the [Full Access] Privilege Set
+1. Download
+   - Download and open the fmIDE file in FileMaker
+2. Copy
+   - Open the Script Workspace
+   - Copy the `fmIDE Module` folder (or just the `fmIDE` script, if you want a minimal footprint) 
+3. Paste & Permit
+   - In each database file of your solution…
+     1. Paste the code into the Script Workspace
+     2. Grant [FullAccess] users permission to run scripts via fmp urls
+       - Open `Security > Advanced > Extended Privileges` 
+       - choose the `fmurlscript` extended privilege
+       - check the [FullAccess] privilige set
+       - Select [X] On for the [Full Access] Privilege Set
    - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
+
+## Saying Hello to fmIDE
+
+Once you have the fmIDE file open in FileMaker, try opening these urls:
+
+[Run the `Hello` script](fmp://$/fmIDE?script=Hello) in the fmIDE demo file (to test fmp-url permissions):
+
+    fmp://$/fmIDE?script=Hello
+
+[Edit the `Hello` script](fmp://$/fmIDE?script=fmIDE&$script_name=Hello) using the `fmIDE 'name that thing' API`:
+
+    fmp://$/fmIDE?script=fmIDE&$script_name=Hello
+
+
+Note: fmp-urls are sadly not supported in GitHub
+- For now, to follow the fmp url please copy+paste the urls to your browser's address line.
+- Maybe later, we can get a project started to create a Chrome extension to add links to fmp urls?
+
+
+# Customising fmIDE for Go to Table
+
 5. Customise fmIDE to your database
+   - Do this step, 
+     - if your base tables are named differently to their PTO (layout table), or
+     - if your 
    - Copy & Paste the fmIDE Callback API script folder to your first file
    - Edit the scripts, so they return the data for your DB
    - Copy & Paste the customised fmIDE Callback API script folder to each file
@@ -76,10 +113,3 @@ With fmIDE you can EDIT scripts
   - [EDIT the script "Open URL" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3)
     - fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3
 
-# fmIDE Actions
-
-fmIDE runs fmIDE-actions
-
-[TO DO]
-
-See the [fmIDE Action Script Reference](fmIDE Action Script Reference)
