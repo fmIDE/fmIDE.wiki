@@ -1,6 +1,6 @@
 Just 'name that thing', and fmIDE will do its best to show it to you!
 
-## Name that thing via JSON parameter
+# Name that thing via JSON parameter
 
 Tell fmIDE what you want it to show you by passing it a JSON parameter naming that thing:
 
@@ -13,7 +13,7 @@ Tell fmIDE what you want it to show you by passing it a JSON parameter naming th
 Note:
 - *All* parameter names are in `lower_snake_case` for simplicity..
 
-## Name that thing via fmp url
+# Name that thing via fmp url
 
 If you are calling fmIDE via fmp url, it is even easier! Just define a *variable* instead of passing a script parameter.
 
@@ -38,4 +38,36 @@ Note the difference between running a script and opening a script for editing:
 `fmp://$/fmguru?script=fmIDE&$script_name=Hello"}` → *Goes to* the `Hello` script
 
 
+## One URL to bind them
 
+As in the Lord of the Rings the one ring existed to rule all rings, there shall be one URL to bind all FileMaker IDEs:
+
+Here is a template to illustrate the URL:
+
+```
+{{$fmp}}://{{$server_address}}/{{%$target_file_name%}}?script=fmIDE
+&$account_name={{%$account_name%}}
+&$base_table_name={{%$base_table_name%}}
+&$custom_function_name={{%$custom_function_name%}}
+&$custom_menu_item_name={{%$custom_menu_item_name%}}
+&$custom_menu_name={{%$custom_menu_name%}}
+&$custom_menu_set_name={{%$custom_menu_set_name%}}
+&$extended_privilege_name={{%$extended_privilege_name%}}
+&$external_data_source_name={{%$external_data_source_name%}}
+&$field_name={{%$field_name%}}
+&$field_id={{%$field_id%}}
+&$file_name={{%$file_name%}}
+&$layout_name={{%$layout_name%}}
+&$object_name={{%$object_name%}}
+&$privilege_set_name={{%$privilege_set_name%}}
+&$script_name={{%$script_name%}}
+&$script_name_stub={{%$script_name_stub%}}
+&$script_step_name={{%$script_step_name%}}
+&$table_name={{%$table_name%}}
+&$theme_name={{%$theme_name%}}
+&$t_o_name={{%$t_o_name%}}
+&$value_list_name={{%$value_list_name%}}
+&$window_name={{%$window_name%}}
+```
+
+If a FileMaker tool or database can feed this URL with variables, it can integrate with any fmIDE-powered database!
