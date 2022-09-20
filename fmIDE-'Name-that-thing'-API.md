@@ -31,5 +31,11 @@ Remember that the values in urls must be correctly encoded, so you'll need to us
 "fmp://$/fmguru?script=fmIDE&$layout_name=" & GetAsURLEncoded($layout_name)
 ```
 
+Note the difference between running a script and opening a script for editing:
+
+`fmp://$/fmguru?script==Hello"}` → *Runs* the `Hello` script
+
+`fmp://$/fmguru?script=fmIDE&$script_name=Hello"}` → *Goes to* the `Hello` script
+
 
 
