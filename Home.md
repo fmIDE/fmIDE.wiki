@@ -12,6 +12,7 @@ This is where fmIDE will be documented.
 - [fmIDE: 'Who's it for?'](#fmide-whos-it-for)
 - [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
 - [Installation](#fmide-installation-and-setup)
+- [fmIDE 'Name that thing' API](fmIDE-'Name-that-thing'-API)
 - [fmIDE Actions](fmIDE-Actions)
 
 # fmIDE: 'What is it?'
