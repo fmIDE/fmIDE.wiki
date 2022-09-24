@@ -71,7 +71,7 @@ The fmIDE URIcorn 🦄 is the magical beast that, when presented with an fmIDE t
 
 She looks like this `[🦄]`or maybe like this `[🦄→![fmIDE Logo][FIXME]]` and her magic works like this:
 
-She first consumes a **thigamajig URI** like this one:
+She first consumes a **thingamajig URI** like this one:
 
     fmguru&$script_name=Hello
 
