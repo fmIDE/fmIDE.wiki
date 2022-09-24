@@ -1,5 +1,7 @@
 **fmIDE thingamajig URIs** are a magical way to reference things in FileMaker databases.
 
+Really!
+
 Let's look at some:
 
 This **thingamajig URI** references the Hello script in the fmguru.fmp12 database:
