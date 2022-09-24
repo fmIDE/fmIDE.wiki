@@ -22,7 +22,7 @@ This one also says to use Filemaker 19 (which can also have its uses!)
 
 
 
-**fmIDE thingamajig URIs**  are a short form of [fmIDE 'Name that thing' API][] fmp url, and are easily transformed into a magical fmp url link - with a little help of [the magical *fmIDE URIcorn* 🦄]()
+**fmIDE thingamajig URIs**  are a short form of [fmIDE 'Name that thing' API][] fmp url, and are easily transformed into a magical fmp url link - with a little help of [the magical *fmIDE URIcorn* 🦄](#the-magical-fmide-thingamajig-uricorn-)
 
 ## So what are fmIDE thingamajig URIs exactly?
 
