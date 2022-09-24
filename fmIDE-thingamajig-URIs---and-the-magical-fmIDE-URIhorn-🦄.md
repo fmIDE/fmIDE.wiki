@@ -39,7 +39,7 @@ At their shortest they are just a file name(*):
 
 (*) Note: no fmp12 extension required!
 
-This can be followed by and ([fmIDE 'Name that thing' API][fmIDE 'Name that thing' API fmp url]) variables to name the thing you want:
+This can be followed by any ([fmIDE 'Name that thing' API][fmIDE 'Name that thing' API fmp url]) variables to name the thing you want:
 
 
     fmguru&$custom_function_name=_Recalculate
