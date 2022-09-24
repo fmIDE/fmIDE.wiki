@@ -16,8 +16,10 @@ This is where fmIDE will be documented.
 - [Installing](#fmide-installation-and-setup)
 - [fmIDE 'Name that thing' API](fmIDE-'Name-that-thing'-API)
 - [fmIDE 'Name that thing' API fmp urls](fmIDE-'Name-that-thing'-API-fmp-urls)
+- [fmIDE thingamajig URIs - and the fmIDE URIcorn 🦄](fmIDE-thingamajig-URIs---and-the-fmIDE-URIcorn-)
 - [fmIDE Actions](fmIDE-Actions)
-- [fmIDE Capitalisation Conventions]()
+- Internals
+  - [fmIDE Capitalisation Conventions]()
  
 # fmIDE Introduction
 
