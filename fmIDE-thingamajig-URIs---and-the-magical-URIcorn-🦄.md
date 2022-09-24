@@ -1,4 +1,4 @@
-**fmIDE thingamajig URIs** are a magical way to reference things in FileMaker databases.
+**fmIDE thingamajig URIs** are a ✨ magical ✨ way to reference things in FileMaker databases.
 
 Really!
 
