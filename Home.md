@@ -15,6 +15,7 @@ This is where fmIDE will be documented.
 - [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
 - [Installing](#fmide-installation-and-setup)
 - [fmIDE 'Name that thing' API](fmIDE-'Name-that-thing'-API)
+- [fmIDE 'Name that thing' API fmp urls](fmIDE-'Name-that-thing'-API-fmp-urls)
 - [fmIDE Actions](fmIDE-Actions)
 - [fmIDE Capitalisation Conventions]()
  
