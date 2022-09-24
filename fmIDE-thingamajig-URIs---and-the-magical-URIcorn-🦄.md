@@ -16,7 +16,7 @@ This one also specifies exactly where the file is to be found:
 
     192.172.1.1/fmguru&$script_name=Hello&$script_step_number=5
 
-This one also says to use Filemaker 19 (which can also have its uses!)
+And this one also says to use Filemaker 19 (which can also have its uses!)
 
     fmp19/192.172.1.1/fmguru&$script_name=Hello&$script_step_number=5
 
