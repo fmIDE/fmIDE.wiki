@@ -95,8 +95,11 @@ This she pads out to a full blown [fmIDE 'Name that thing' API fmp url][]:
 
 …voilà, you are transported exactly to that place! (She really is magic!)
 
-## 
+## fmIDE thingamajig action URIs
 
+Of course, since the [fmIDE 'Name that thing' API][] also supports actions, the magic URIhorn can do more that just take you there!
+
+✨ [watch this space] ✨
 
 ## Hey, but what is this 'thingamajig' word, anyhow?
 
@@ -114,5 +117,6 @@ This she pads out to a full blown [fmIDE 'Name that thing' API fmp url][]:
 So, let's go fix some problems with some **fmIDE thingamajig URIs**!
 
 ---
-[fmIDE 'Name that thing' API fmp urls]:fmIDE-'Name-that-thing'-fmp-urls
-[fmIDE 'Name that thing' API fmp url]:fmIDE-'Name-that-thing'-fmp-urls
+[fmIDE 'Name that thing' API fmp urls]:fmIDE-'Name-that-thing'-API-fmp-urls
+[fmIDE 'Name that thing' API fmp url]:fmIDE-'Name-that-thing'-API-fmp-urls
+[fmIDE 'Name that thing' API]:fmIDE-'Name-that-thing'-API
