@@ -22,11 +22,11 @@ This one also says to use Filemaker 19 (which can also have its uses!)
 
 
 
-**fmIDE thingamajig URIs**  are a short form of [fmIDE 'Name that thing' API][] fmp url, and are easily transformed into a magical fmp url link - with a little help of [the magical *fmIDE URIcorn* 🦄](#the-magical-fmide-thingamajig-uricorn-)
+**fmIDE thingamajig URIs**  are a short form of [fmIDE 'Name that thing' API fmp url][], and are easily transformed into a magical fmp url link - with a little help from [the magical *fmIDE URIcorn* 🦄](#the-magical-fmide-thingamajig-uricorn-)
 
 ## So what are fmIDE thingamajig URIs exactly?
 
-**fmIDE thingamajig URIs** are a short form of [fmIDE 'Name that thing' API fmp urls][fmIDE 'Name that thing' API fmp url].
+**fmIDE thingamajig URIs** are a short form of [fmIDE 'Name that thing' API fmp urls][fmIDE 'Name that thing' API fmp urls].
 
 
 
@@ -37,14 +37,14 @@ At their shortest they are just a file name(*):
 
     fmguru
 
-(*) Note: no fmp12 extension required!
+(*) Note: No fmp12 extension required!
 
 This can be followed by any ([fmIDE 'Name that thing' API][fmIDE 'Name that thing' API fmp url]) variables to name the thing you want:
 
 
     fmguru&$custom_function_name=_Recalculate
 
-You can even identify (*some*) things by number or id (or uuid - planned)
+You can even identify (*some*) things by number or id (or, one day, by uuid)
 
 
     fmguru&$base_table_name=Examples&field_id=12
@@ -63,7 +63,11 @@ Or just the fmp protocol:
 
 Note:
 - If no server address is specified, then the file must already be open! 
-- *unless*, of course, the magical URIcorn 🦄 knows where your server is…
+  - *unless*, of course, the magical URIcorn 🦄 knows where your server is…
+- Note that values must be correctly url-encoded (space as %20, percent as %25, [etc.](https://de.m.wikipedia.org/wiki/URL-Encoding#Relevante_ASCII-Zeichen_in_Prozentdarstellung)), thus to reference a `Hello World` script you would need:
+```
+    fmguru&$script_name=Hello%20World
+```
 
 ## The magical fmIDE thingamajig URIcorn 🦄
 
@@ -110,6 +114,5 @@ This she pads out to a full blown [fmIDE 'Name that thing' API fmp url][]:
 So, let's go fix some problems with some **fmIDE thingamajig URIs**!
 
 ---
-[fmIDE 'Name that thing' API fmp url]:fmIDE-'Name-that-thing'-fmp-url
-[fmIDE 'Name that thing' API fmp url]:fmIDE-'Name-that-thing'-fmp-url
-[fmIDE 'Name that thing' API fmp url]:fmIDE-'Name-that-thing'-fmp-url
+[fmIDE 'Name that thing' API fmp urls]:fmIDE-'Name-that-thing'-fmp-urls
+[fmIDE 'Name that thing' API fmp url]:fmIDE-'Name-that-thing'-fmp-urls
