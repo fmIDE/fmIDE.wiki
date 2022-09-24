@@ -8,7 +8,7 @@ This **thingamajig URI** references the Hello script in the fmguru.fmp12 databas
 
     fmguru&$script_name=Hello
 
-and this 'points to' the 5th script step of the same script
+and this thingamajig 'points to' the 5th script step of the same script
 
     fmguru&$script_name=Hello&$script_step_number=5
 
