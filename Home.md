@@ -13,7 +13,7 @@ fmIDE is a FileMaker module to make integration of your FileMaker database into 
 This is where fmIDE will be documented.
 
 - [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
-- [Installing](#fmide-installation-and-setup)
+- [Installing fmIDE](#installing-fmide)
 - [fmIDE 'Name that thing' API](fmIDE-'Name-that-thing'-API)
 - [fmIDE 'Name that thing' API fmp urls](fmIDE-'Name-that-thing'-API-fmp-urls)
 - [fmIDE thingamajig URIs - and the magical URIcorn 🦄](fmIDE-thingamajig-URIs---and-the-magical-URIcorn-🦄)
