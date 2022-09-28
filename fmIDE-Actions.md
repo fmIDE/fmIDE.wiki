@@ -272,7 +272,7 @@ Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named cus
 
 ## Go to Extended Privilege
 
-`Go to Extended Privilege ( external_privilege_name )`
+`Go to Extended Privilege ( extended_privilege_name )`
 
 Opens the Manage Security dialog, and goes to (tries to go to) the named extended privilege.
 
@@ -402,7 +402,7 @@ Opens the custom functions dialog.
 
 `Open Manage Custom Menus`
 
-Opens the Cuastom Menus dialog.
+Opens the Custom Menus dialog.
 
 ## Open Manage External Data Sources
 
