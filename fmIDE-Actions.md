@@ -48,7 +48,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 - [Close Popover](#close-popover)
 - [Go to Layout](#go-to-layout)
-- [Go to Layout for Table](#go-to-layout-for-table)
+- [Go to Base Layout](#go-to-base-layout)
 - [Go to Original Layout](#go-to-original-layout)
 - [Go to Object](#go-to-object)
 - [Enter Browse Mode](#enter-browse-mode)
@@ -279,11 +279,13 @@ Goes to the named (or otherwise identified) layout.
 
 FIXME.
 
-## Go To Layout For Table
+## Go To Base Layout
 
-`Go To Layout For Table ( base_table_name, table_name )`
+`Go To Base Layout ( base_table_name, table_name )`
 
-Goes to the layout foer the given table.
+Goes to the layout for the given table.
+
+Uses the fmIDE Interface Script [`fmIDE.GetBaseLayoutName`](https://github.com/fmIDE/fmIDE/wiki/Base-Tables,-Tables-and-Table-Occurrences-in-fmIDE#fmide-callback-script-fmidegetbaselayoutname).
 
 ## Go To Next Field
 
