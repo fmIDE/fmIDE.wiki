@@ -47,8 +47,8 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 ## Navigation
 
 - [Close Popover](#close-popover)
-- [Go to Layout](#go-to-layout)
 - [Go to Base Layout](#go-to-base-layout)
+- [Go to Layout](#go-to-layout)
 - [Go to Original Layout](#go-to-original-layout)
 - [Go to Object](#go-to-object)
 - [Enter Browse Mode](#enter-browse-mode)
@@ -217,6 +217,14 @@ Returns a resource.
 
 Opens the Manage Security dialog, 
 
+## Go To Base Layout
+
+`Go To Base Layout ( base_table_name, table_name )`
+
+Goes to the layout for the given table.
+
+Uses the fmIDE Interface Script [`fmIDE.GetBaseLayoutName`](https://github.com/fmIDE/fmIDE/wiki/Base-Tables,-Tables-and-Table-Occurrences-in-fmIDE#fmide-callback-script-fmidegetbaselayoutname).
+
 ## Go to Base Table
 
 `Go to Base Table ( base_table_name, [table_name] )`
@@ -265,11 +273,11 @@ Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named cus
 
 `Go To Extended Privilege ( external_privilege_name )`
 
-Opens the Manage Security dialog, and goes to (tries to go to) the named extended privelege.
+Opens the Manage Security dialog, and goes to (tries to go to) the named extended privilege.
 
 ## Go To Layout
 
-`Go to Layout ( by,layout_name, layout_number,layout_id )`
+`Go to Layout ( by, layout_name, layout_number, layout_id )`
 
 Goes to the named (or otherwise identified) layout.
 
@@ -278,14 +286,6 @@ Goes to the named (or otherwise identified) layout.
 `Go To Layout Field ( layout_field_name )`
 
 FIXME.
-
-## Go To Base Layout
-
-`Go To Base Layout ( base_table_name, table_name )`
-
-Goes to the layout for the given table.
-
-Uses the fmIDE Interface Script [`fmIDE.GetBaseLayoutName`](https://github.com/fmIDE/fmIDE/wiki/Base-Tables,-Tables-and-Table-Occurrences-in-fmIDE#fmide-callback-script-fmidegetbaselayoutname).
 
 ## Go To Next Field
 
