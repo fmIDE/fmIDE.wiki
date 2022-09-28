@@ -11,7 +11,7 @@ fmIDE Actions are similar to script steps - and in some cases identical - but so
 Action names are quite flexible, any of the following name styles can be used.
 
 - Go to Layout (Natural title case - preferred)
-- Go To Layout (Title Case)
+- Go to Layout (Title Case)
 - go_to_layout (lower_snake_case)
 - GoToLayout (UpperCamelCase)
 
@@ -88,8 +88,8 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 - [Open Script Workspace](#open-script-workspace)
 - [Open Manage Scripts](#open-manage-scripts)
-- [Go To Script](#go-to-script)
-- [Go To Script Step](#go-to-s)
+- [Go to Script](#go-to-script)
+- [Go to Script Step](#go-to-s)
 - [Select Steps]
 
 
@@ -211,15 +211,15 @@ Returns the version number of fmIDE.
 
 Returns a resource.
 
-## Go To Account
+## Go to Account
 
-`Go To Account ( account_name )`
+`Go to Account ( account_name )`
 
 Opens the Manage Security dialog, 
 
-## Go To Base Layout
+## Go to Base Layout
 
-`Go To Base Layout ( base_table_name, table_name )`
+`Go to Base Layout ( base_table_name, table_name )`
 
 Goes to the layout for the given table.
 
@@ -245,109 +245,109 @@ RTO -> Base Table
 
 Opens the Manage Custom Functions dialog, and goes to (tries to go to) the named custom function.
 
-## Go To Custom Menu
+## Go to Custom Menu
 
-`Go To Custom Menu ( custom_menu_name )`
+`Go to Custom Menu ( custom_menu_name )`
 
 Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu.
 
-## Go To Custom Menu Item
+## Go to Custom Menu Item
 
-`Go To Custom Menu Item ( custom_menu_name, custom_menu_item_name )`
+`Go to Custom Menu Item ( custom_menu_name, custom_menu_item_name )`
 
 Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu item.
 
-## Go To Custom Menu Set
+## Go to Custom Menu Set
 
-`Go To Custom Menu Set ( custom_menu_set_name )`
-
-Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu set.
-
-## Go To External Data Source
-
-`Go To External Data Source ( external_data_source_name )`
+`Go to Custom Menu Set ( custom_menu_set_name )`
 
 Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu set.
 
-## Go To Extended Privilege
+## Go to External Data Source
 
-`Go To Extended Privilege ( external_privilege_name )`
+`Go to External Data Source ( external_data_source_name )`
+
+Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu set.
+
+## Go to Extended Privilege
+
+`Go to Extended Privilege ( external_privilege_name )`
 
 Opens the Manage Security dialog, and goes to (tries to go to) the named extended privilege.
 
-## Go To Layout
+## Go to Layout
 
 `Go to Layout ( by, layout_name, layout_number, layout_id )`
 
 Goes to the named (or otherwise identified) layout.
 
-## Go To Layout Field
+## Go to Layout Field
 
-`Go To Layout Field ( layout_field_name )`
+`Go to Layout Field ( layout_field_name )`
 
 FIXME.
 
-## Go To Next Field
+## Go to Next Field
 
-`Go To Next Field`
-
-Performs the equivalent script step.
-
-## Go To Object
-
-`Go To Object ( object_name )`
+`Go to Next Field`
 
 Performs the equivalent script step.
 
-## Go To Original Layout
+## Go to Object
 
-`Go To Original Layout`
+`Go to Object ( object_name )`
 
 Performs the equivalent script step.
 
-## Go To Original Window
+## Go to Original Layout
 
-`Go To Original Window`
+`Go to Original Layout`
+
+Performs the equivalent script step.
+
+## Go to Original Window
+
+`Go to Original Window`
 
 Goes to the original window that was active at the start of the action script.
 
-## Go To Previous Field
+## Go to Previous Field
 
-`Go To Previous Field`
-
-Performs the equivalent script step.
-
-## Go To Privilege Set
-
-`Go To Privilege Set ( privilege_set_name ) `
-
-## Go To Record/Request/Page
-
-`Go To Record/Request/Page ( record, exit_after_last )`
+`Go to Previous Field`
 
 Performs the equivalent script step.
 
-## Go To Script
+## Go to Privilege Set
+
+`Go to Privilege Set ( privilege_set_name ) `
+
+## Go to Record/Request/Page
+
+`Go to Record/Request/Page ( record, exit_after_last )`
+
+Performs the equivalent script step.
+
+## Go to Script
 
 `Go to Script ( script_name, script_name_stub, script_step_number, script_step_number_to )`
 
-## Go To Script Step
+## Go to Script Step
 
-`Go To Script Step`
+`Go to Script Step`
 
-## Go To Table
+## Go to Table
 
-`Go To Table`
+`Go to Table`
 
 See Go to Base Table (FIXME)
 
-## Go To Theme
+## Go to Theme
 
-`Go To Theme ( theme_name )`
+`Go to Theme ( theme_name )`
 
-## Go To Value List
+## Go to Value List
 
-`Go To Value List ( value_list_name )`
+`Go to Value List ( value_list_name )`
 
 ## Halt Script
 
