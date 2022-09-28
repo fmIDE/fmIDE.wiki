@@ -49,6 +49,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 - [Close Popover](#close-popover)
 - [Go to Base Layout](#go-to-base-layout)
 - [Go to Layout](#go-to-layout)
+- [Go to Layout Field](#go-to-layout-field)
 - [Go to Original Layout](#go-to-original-layout)
 - [Go to Object](#go-to-object)
 - [Enter Browse Mode](#enter-browse-mode)
@@ -286,7 +287,7 @@ Goes to the named (or otherwise identified) layout.
 
 `Go to Layout Field ( layout_field_name )`
 
-FIXME.
+Under construction.
 
 ## Go to Next Field
 
