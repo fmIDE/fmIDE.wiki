@@ -1,0 +1,60 @@
+In FileMaker `Base Tables` and `Table Occurrences` (`TOs`) are relatively straightforward concepts.
+
+However, since FileMaker 7 it's always been a bit of problem to know what a `Table` is or means.
+
+fmIDE clarifies this and avoids confusion by defining the terms and behaviour clearly:
+
+# Base Table
+
+`Base Tables` are the core tables containing fields.
+
+- `base_table_name` refers to the name of a base table in the database definition
+- specifying a `base_table_name` will perform a [`Go to Base Table ( base_table_name )`](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Actions#go-to-base-table) action
+
+# Table Occurence
+
+`Table Occurrences` are the occurrences of tables found in the relationship graph.
+
+- `t_o_name` refers to the name of a table occurrence in the database relationship graph
+- specifying a `t_o_name` will perform a [`Go to Table Occurrence ( t_o_name )`](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Actions#go-to-table-occurrence) action
+
+# Table
+
+'Tables' are trickier, because they are a bit of a mix of the other two, however, fmIDE clearly dictates how the term is used and what it means in which situation:
+
+- `table_name` refers to the name of a table occurrence
+  - **however** it refers to the *context of the layout*, rather than the position in the relationship graph
+  - and it is thus about *where fields come from*, from which base table.
+  - It is what is returned by the `Get ( LayoutTableName )` function.
+- specifying a `table_name` will perform a [`Go to Table ( table_name )`](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Actions#go-to-table) action
+
+# fmIDE Actions `Go to Base Table`, `Go to Table` and `Go to Table Occurrence`
+
+- `Go to Table Occurrence` goes to the table occurrence `t_o_name` in the relationship graph.
+  - A `table_name` parameter, if passed, is treated as a `t_o_name`
+
+- `Go to Base Table` and `Go to Table` are indeed the same action
+  - They go to base table `base_table_name` in the database definition.
+  - If a `table_name` is passed the equivalent base table is targeted.
+
+For many (the majority of?) FileMaker developers the base_table_name and PTO (primary table occurrence) table_name are identical anyhow.
+
+# `Base Layouts`  (for targeting `Base Tables`)
+
+In the current version of fmIDE, we don't have the technology to change to the correct view & table *once we are inside the `Define Database` dialog*. Thus **the base table is targeted by going to the corresponding layout ***before*** we open the database definition**. Like this, the database definition opens in the correct table context, and the user must only change to the correct desired (table o r field) view.
+
+For clarity, we shall refer to such 'internal' layouts, or PTO layouts as the **`Base Layout`**
+
+This method is slick, but requires developers
+
+- to make sure they have a `Base Layout` for each `Base Table`
+- to implement an fmIDE callback script `fmIDE.GetLayoutNameForTable` 
+ 
+Since each developer/database uses different naming conventions for base tables, TOs and layouts,
+the job of identifying the layout name for a particular table is defined in the callback script `fmIDE.GetLayoutNameForTable` in each file of the database.
+
+# The fmIDE callback script `fmIDE.GetLayoutNameForTable` 
+  
+Takes `base_table_name` and/or  `table_name` and returns a `base_layout_name`.
+
+[TO DO]
