@@ -428,7 +428,7 @@ Performs the equivalent script step.
 
 Performs the equivalent script step.
 
-# Open Manage Scripts
+## Open Manage Scripts
 
 `Open Manage Scripts`
 
