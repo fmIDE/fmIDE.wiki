@@ -53,8 +53,8 @@ This method is slick, but requires developers
 Since each developer/database uses different naming conventions for base tables, TOs and layouts,
 the job of identifying the layout name for a particular table is defined in the callback script `fmIDE.GetLayoutNameForTable` in each file of the database.
 
-# The fmIDE callback script `fmIDE.GetLayoutNameForTable` 
+# fmIDE Callback Script `fmIDE.GetBaseLayoutName` 
   
-Takes `base_table_name` and/or  `table_name` and returns a `base_layout_name`.
+Takes `base_table_name` and/or `table_name` and returns `base_layout_name`.
 
 [TO DO]
