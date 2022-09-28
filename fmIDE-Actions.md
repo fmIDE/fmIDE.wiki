@@ -95,7 +95,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 ## Metadaten Aktionen
 
-- [Save A Copy As Xml](#save-a-copy-as-xml)
+- // [Save A Copy As Xml](#save-a-copy-as-xml) // security in discussion
 
 ## Clipboard Actions
 
@@ -105,7 +105,8 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 ## Miscellaneous Actions
 
-
+- [Show Custom Dialog](#show-custom-dialog)
+- [Store Keyboard Buffer](#store-keyboard-buffer)
 ---
 # Actions A-Z
 
@@ -223,21 +224,21 @@ Opens the Manage Security dialog,
 
 Goes to the layout for the given table.
 
-Uses the fmIDE Interface Script [`fmIDE.GetBaseLayoutName`](https://github.com/fmIDE/fmIDE/wiki/Base-Tables,-Tables-and-Table-Occurrences-in-fmIDE#fmide-callback-script-fmidegetbaselayoutname).
+If present the fmIDE Callback Script [`fmIDE.GetBaseLayoutName ( base_table_name, table_name )`](https://github.com/fmIDE/fmIDE/wiki/Base-Tables,-Tables-and-Table-Occurrences-in-fmIDE#fmide-callback-script-fmidegetbaselayoutname) is called, and returns the `base_layout_name` of the corresponding `Base Layout`.
+
+If no callback script is present, then the layout with the same name as the `Table`/`Base Table` is used.
+
 
 ## Go to Base Table
 
-`Go to Base Table ( base_table_name, [table_name] )`
+`Go to Base Table ( base_table_name, table_name )`
 
-Open s the base table in the database Manage ment dialog.
-This is achieved by first going to the corresponding internal layout, and then Open ing the database Manage ment dialog.
+Opens the `Base Table` in the `Database Management` dialog.
 
+This is achieved by
 
-If a table_name (a table occurence name) is supplied this is converted to a base_table_name in the following way:
-
-[TO]
-PTO -> 
-RTO -> Base Table
+1. Passing the table details to the [`Go to Base Layout ( base_table_name, table_name )`](#go-to-base-layout) action to go to the corresponding `Base Layout`
+2. Performing an [`Open Manage Database`](#) action.
 
 ## Go to Custom Function
 
@@ -528,7 +529,7 @@ Performs the equivalent script step.
 
 ## Save A Copy As Xml
 
-`Save A Copy As Xml ( file_path )`
+// `Save A Copy As Xml ( file_path )` // security in discussion
 
 Performs the equivalent script step.
 
