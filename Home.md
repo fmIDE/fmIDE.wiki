@@ -19,7 +19,7 @@ This is where fmIDE will be documented.
 - [fmIDE thingamajig URIs - and the magical URIcorn 🦄](fmIDE-thingamajig-URIs---and-the-magical-URIcorn-🦄)
 - [fmIDE Actions](fmIDE-Actions)
 - Internals
-  - [fmIDE Capitalisation Conventions]()
+  - [fmIDE Naming Conventions](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Naming-Conventions)
  
 # fmIDE Introduction
 
