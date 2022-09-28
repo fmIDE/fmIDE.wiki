@@ -25,9 +25,7 @@ Note: We *don't* use the terms
 
 ## 🔡 lowercase
 
-no explanation needed
-
-(or do I mean noexplanationneeded? 🧐)
+no explanation needed (or do I mean noexplanationneeded? 🧐)
 
 ## 🔠 UPPERCASE
 
