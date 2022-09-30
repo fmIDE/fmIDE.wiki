@@ -63,6 +63,8 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 ## Record Actions
 
+- [Go to Record/Request/Page](#go-to-recordrequestpage)
+
 ## Found Sets
 
 ## Windows
@@ -111,9 +113,9 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 ---
 # Actions A-Z
 
-## \#
+## \# (comment)
 
-`# ( comment )`
+`# (comment)`
 
 Comments are ignored, but allow you to document your action scripts.
 
