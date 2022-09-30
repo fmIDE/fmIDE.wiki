@@ -1,28 +1,26 @@
-# fmIDE Cheatsheet
-
-This cheatsheet lists useful stuff to get things done quicker within the Claris FileMaker GUI / environment.
+This fmIDE cheatsheet lists useful stuff to get things done quicker within the FileMaker Developer Environment (GUI)
 
 ## General
 | In this environment | In this context | Do/press this | In order to |
 | ------------------- | --------------- | ------------- | ----------- |
+| Mac | editible Lists | ⌃↑ / ⌃↓ | Move selected element(s) in list |
 | Mac + MBS | Most List Dialogs | ⌘F | Find in list |
 | Mac + MBS | Most List Dialogs | ⌘G | Find again in list |
 | Mac + MBS | Most List Dialogs | ⌘⇧G|  Find again backwards in list |
 | Mac + MBS | Most List Dialogs | Right-click | Show MBS Context Menu |
-| Mac | editible Lists | ⌃↑ / ⌃↓ | Move selected element(s) in list |
 
 ## Script Workspace
 
 | In this environment | In this context | Do/press this | In order to |
 | ------------------- | --------------- | ------------- | ----------- |
 | Any OS | script tab | Right-click > Check for Problems | Check script for problems |
+| Mac | script step | + | Edit script step option(s) |
 | Mac + MBS |  | ⌘+ | Zoom in on active area|
 | Mac + MBS |  | ⌘- | Zoom out on active area |
 | Mac + MBS |  | ⌘⇧F | Find in script list |
 | Mac + MBS |  | ⌘F | Find in script step text |
 | Mac + MBS |  | ⌘F then Enter | Find again in script step text |
 | Mac + MBS |  | ⌘G or ⌘L| Go to line in script steps |
-| Mac | script step | + | Edit script step option(s) |
 | Mac + MBS | script step  | Click ⌄ right of line number| Toggle code block |
 | Mac + MBS | script step  | Right-click| See a context Menu of MBS functions |
 | fmAutoMate + Mac + MBS | script step | Right-click| See a context Menu of fmAutomate functions |
