@@ -1,5 +1,7 @@
 This fmIDE cheatsheet lists useful stuff to get things done quicker within the FileMaker Developer Environment (GUI)
 
+In development. (Please help!)
+
 ## General
 | In this environment | In this context | Do/press this | In order to |
 | ------------------- | --------------- | ------------- | ----------- |
