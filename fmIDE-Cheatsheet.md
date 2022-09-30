@@ -40,7 +40,8 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | fmAutoMate + Mac + MBS | script step | ⌃⌘G | Find Again in script step text |
 | fmAutoMate + Mac + MBS | script step | ⌃⇧⌘G | Find Again backwards in script step text |
 | fmAutoMate + Mac + MBS | selected script steps | ⌃⌘A | Replace All in XML of selected steps |
-| fmAutoMate + Mac + MBS | script step | ⌃⌘H | Insert a history commment |
+| fmAutoMate + Mac + MBS | script step | ⌃⌘H | Insert a history comment |
+| Mac + MBS | Export Records Dialog | Hover Tooltip | See useful [Tooltips for the FileMaker export dialog](https://www.mbs-plugins.com/archive/2019-03-07/Tooltips_for_the_FileMaker_exp/monkeybreadsoftware_blog_filemaker)
 
 ## Calculation & Custom Function Editor
 
