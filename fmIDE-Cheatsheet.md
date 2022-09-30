@@ -1,6 +1,6 @@
 # fmIDE Cheatsheet
 
-This cheetsheet lists useful stuff to get things done quicker within the Claris FileMaker GUI / environment.
+This cheatsheet lists useful stuff to get things done quicker within the Claris FileMaker GUI / environment.
 
 ## General
 | In this environment | In this context | Do/press this | In order to |
