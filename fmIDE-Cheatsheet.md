@@ -1,6 +1,6 @@
-# fmIDE-Cheatsheet
+# fmIDE Cheatsheet
 
-This cheetsheet lists useful stuff to get things done quicker within the Claris FileMaker environment.
+This cheetsheet lists useful stuff to get things done quicker within the Claris FileMaker GUI / environment.
 
 ## General
 | In this environment | In this context | Do/press this | In order to |
@@ -41,7 +41,9 @@ This cheetsheet lists useful stuff to get things done quicker within the Claris 
 | Mac + MBS |  | ⌘R | Show Ruler - to (temporarily) edit tab stops |
 | Mac + MBS |  | ⌘⌥C | Copy MBS-styled text |
 | Mac + MBS |  | ⌘F | Find |
-| Mac + MBS |  | ⌘G | Find Again |
+| Mac + MBS |  | ⌘F + Enter | Find Again |
+| Mac + MBS |  | ⌘] | Indent selected text |
+| Mac + MBS |  | ⌘[ | Outdent selected text |
 
 ## Layout Workspace
 
