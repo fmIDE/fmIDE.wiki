@@ -4,6 +4,8 @@ In development. (Please help!)
 
 # FileMaker Pro
 
+See the [Useful Links](#useful-links) at the bottom of this page
+
 ## General
 | In this environment | In this context | Do/press this | In order to |
 | ------------------- | --------------- | ------------- | ----------- |
@@ -58,8 +60,16 @@ In development. (Please help!)
 | ------------------- | --------------- | ------------- | ----------- |
 
 
-## Links
+## Useful Links
+
+### Tools
 
 - [MBS Plugin](https://www.monkeybreadsoftware.com/filemaker/)
 - [fmAutoMate](https://www.fmworkmate.com/fmautomate)
 
+### Documentation
+
+- [Claris Pro and FileMaker Pro Help > Reference > Keyboard shortcuts (macOS)](https://help.claris.com/en/pro-help/content/shortcuts-os-x.html)
+- [Claris Pro and FileMaker Pro Help > Reference > Keyboard shortcuts (Windows)](https://help.claris.com/en/pro-help/content/shortcuts-windows.html)
+- [Mac keyboard shortcuts](https://support.apple.com/en-us/HT201236)
+- [Create keyboard shortcuts for apps on Mac](https://support.apple.com/en-gb/guide/mac-help/mchlp2271/mac)
