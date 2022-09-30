@@ -5,7 +5,7 @@ In development. (Please help!)
 ## General
 | In this environment | In this context | Do/press this | In order to |
 | ------------------- | --------------- | ------------- | ----------- |
-| Mac | editible Lists | ⌃↑ / ⌃↓ | Move selected element(s) in list |
+| Mac | editible Lists | ⌃↑ / ⌃↓ | Move selected element(s) in list[^1] |
 | Mac + MBS | Most List Dialogs | ⌘F | Find in list |
 | Mac + MBS | Most List Dialogs | ⌘G | Find again in list |
 | Mac + MBS | Most List Dialogs | ⌘⇧G|  Find again backwards in list |
@@ -13,6 +13,8 @@ In development. (Please help!)
 | fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘X | Xut - Cut as XML |
 | fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘C | Xopy - Xopy as XML |
 | fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘V | PaXte - Paste XML |
+
+[^1]: Note: You may have to turn off the OS Mission Control shortcuts which clash with ⌃↑ / ⌃↓.
 
 ## Script Workspace
 
@@ -58,3 +60,4 @@ In development. (Please help!)
 
 - [MBS Plugin](https://www.monkeybreadsoftware.com/filemaker/)
 - [fmAutoMate](https://www.fmworkmate.com/fmautomate)
+
