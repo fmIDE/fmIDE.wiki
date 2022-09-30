@@ -10,6 +10,9 @@ In development. (Please help!)
 | Mac + MBS | Most List Dialogs | ⌘G | Find again in list |
 | Mac + MBS | Most List Dialogs | ⌘⇧G|  Find again backwards in list |
 | Mac + MBS | Most List Dialogs | Right-click | Show MBS Context Menu |
+| fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘X | Xut - Cut as XML |
+| fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘C | Xopy - Xopy as XML |
+| fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘V | PaXte - Paste XML |
 
 ## Script Workspace
 
