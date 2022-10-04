@@ -14,12 +14,15 @@ This is where fmIDE will be documented.
 
 - [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
 - [Installing fmIDE](#installing-fmide)
-- [fmIDE 'Name that thing' API](fmIDE-'Name-that-thing'-API)
-- [fmIDE 'Name that thing' API fmp urls](fmIDE-'Name-that-thing'-API-fmp-urls)
+- [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
+  - [parameters](fmIDE-'Name-that-Thing'-API-Parameters)
+  - [fmp urls](fmIDE-'Name-that-Thing'-API-fmp-urls)
 - [fmIDE thingamajig URIs - and the magical URIcorn 🦄](fmIDE-thingamajig-URIs---and-the-magical-URIcorn-🦄)
 - [fmIDE Actions](fmIDE-Actions)
 - Internals
   - [fmIDE Naming Conventions](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Naming-Conventions)
+- Bonus Material
+  - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
  
 # fmIDE Introduction
 
