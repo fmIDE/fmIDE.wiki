@@ -12,10 +12,14 @@ The fmIDE 'Name that Thing' API accepts parameters like
 - `field_name` : `Description`
 - `custom_function_name` : `_Format_Text`
 
-The syntax you use depends on how you call the `fmIDE` API script / pass the parameters. You can pass parameters…
+The syntax you use depends on how you call the `fmIDE` API script / pass the parameters.
+
+You can pass parameters…
 
 - as JSON parameters
+  - `{"script_name": "Hello World"}`
 - or - in an fmp url - by simply defining variables
+  - `&$script_name=Hello%20World`
 
 Check the [full list of supported - and planned - parameters here](fmIDE-'Name-that-Thing-API'-Parameters)
 
