@@ -45,7 +45,7 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Any OS | script tab | Right-click > Check for Problems | Check script for problems |
 ||
 | **Mac**
-| Mac | script step | + | Edit script step option(s) |
+| Mac | script step | + | Edit script step options |
 ||
 | **Mac + MBS**
 | Mac + MBS |  | ⌘+ | Zoom in on active area|
