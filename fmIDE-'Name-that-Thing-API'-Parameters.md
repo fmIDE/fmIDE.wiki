@@ -37,9 +37,9 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 | 1 | custom_menu_set_name | String | beta | Go to Custom Menu Set |  | 
 | 1 | extended_privilege_name | String | beta | Go to Extended Privilege |  | 
 | 1 | external_data_source_name | String | beta | Go to External Data Source |  | 
-| 1 | field_name | String | beta |  |  | 
+| 1 | field_name | String | alpha | Go to Table |  | 
 | 1 | file_name | String | ? |  |  | 
-| 1 | layout_field_name | String | ? |  |  | 
+| 1 | layout_field_name | String | alpha | Go to Layout Field |  | 
 | 1 | layout_name | String | beta | Go to Layout |  | 
 | 1 | layout_part_name | String | alpha | Go to Layout Part |  | 
 | 1 | object_name | String | beta | Go to Object |  | 
