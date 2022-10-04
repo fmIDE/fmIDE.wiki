@@ -1,6 +1,6 @@
 ![fmIDE Name that Thing API](images/fmIDE_NameThatThingApi_128.png)
 
-Just 'name that thing', and fmIDE will do its best to show it to you!
+Just 'name that thing', and fmIDE will do its very best to show it to you!
 
 # Naming things
 
