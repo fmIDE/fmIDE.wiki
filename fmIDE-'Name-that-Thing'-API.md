@@ -12,12 +12,12 @@ The fmIDE 'Name that Thing' API accepts parameters like
 - `field_name` : `Description`
 - `custom_function_name` : `_Format_Text`
 
-Check the [full list of supported - and planned - parameters here](fmIDE-'Name-that-Thing-API'-Parameters)
+The syntax you use depends on how you call the fmIDE API script / pass the parameters. You can pass parameters…
 
-The syntax depends on how you call the fmIDE API script / pass the parameters. You can pass parameters…
-
-- as JSON
+- as JSON parameters
 - or - in an fmp url - by simply defining variables
+
+Check the [full list of supported - and planned - parameters here](fmIDE-'Name-that-Thing-API'-Parameters)
 
 # Name that thing via JSON parameter
 
