@@ -26,11 +26,11 @@ This is where fmIDE will be documented.
  
 # fmIDE Introduction
 
-- [fmIDE: 'What is it?'](#fmide-what-is-it)
-- [fmIDE: 'What's it for?'](#fmide-whats-it-for)
-- [fmIDE: 'Who's it for?'](#fmide-whos-it-for)
+- [What is it?](#what-is-it)
+- [What's it for?](#whats-it-for)
+- [Who's it for?](#whos-it-for)
 
-## fmIDE: 'What is it?'
+## What is it?
 
 **fmIDE is…**
 
@@ -39,19 +39,19 @@ This is where fmIDE will be documented.
 - a FileMaker script module.
 - a one-script API between your FileMaker database, the FileMaker development environment and external FileMaker tools & documentation.
 
-# fmIDE: 'What's it for?'
+## What's it for?
 
 - fmIDE runs fmIDE-actions to help automate your daily workflows through the development process and boost your productivity.
 - fmIDE integrates with your analysis tools to make finding the right element in your database as simple as a click or a key-press!
 - fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and the MBS Plugin** developer extras to provide a richer development environment.
 
-# fmIDE: 'Who's it for?'
+## Who's it for?
 
 - fmIDE is for FileMaker Developers who develop FileMaker Databases
 - fmIDE is built by FileMaker Developers for FileMaker Developers
 
 
-## Installing fmIDE
+# Installing fmIDE
 
 1. Download
    - Download and open the fmIDE file in FileMaker
@@ -68,7 +68,7 @@ This is where fmIDE will be documented.
        - Select [X] On for the [Full Access] Privilege Set
    - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
 
-## Saying Hello to fmIDE
+# Saying Hello to fmIDE
 
 Once you have the fmIDE file open in FileMaker, try opening these urls:
 
