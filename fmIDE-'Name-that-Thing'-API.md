@@ -21,7 +21,7 @@ You can pass parameters…
 - or - in an fmp url - by simply defining variables
   - `&$script_name=Hello%20World`
 
-Check the [full list of supported - and planned - parameters here](fmIDE-'Name-that-Thing-API'-Parameters)
+Check the [full list of supported - and planned - parameters](fmIDE-'Name-that-Thing-API'-Parameters) to discover more.
 
 # Name that thing via JSON parameter
 
