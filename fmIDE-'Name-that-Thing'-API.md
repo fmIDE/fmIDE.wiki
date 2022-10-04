@@ -7,6 +7,7 @@ Just 'name that thing', and fmIDE will do its very best to show it to you!
 The fmIDE Name That Thing API accepts parameters like
 
 - `script_name` : `Hello World`
+- `script_step_number` : `3`
 - `table_name` : `Examples`
 - `field_name` : `Description`
 - `custom_function_name` : `_Format_Text`
