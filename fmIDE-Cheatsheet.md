@@ -10,8 +10,8 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | In this environment | In this context | Do/press this | In order to |
 | ------------------- | --------------- | ------------- | ----------- |
 | **Mac**
-| Mac | editible Lists | ⌃↑ / ⌃↓ | Move selected element(s) in list |
-|
+| Mac | editible Lists | ⌃↑ / ⌃↓ | Move selected element(s) in list[^1] |
+||
 | **Mac + MBS**
 | Mac + MBS | Most List Dialogs | ⌘+	| Zoom in. |
 | Mac + MBS | Most List Dialogs | ⌘-	| Zoom out. |
@@ -28,7 +28,7 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Mac + MBS | Text Area | ⌘⌥C	| copies styled text. |
 | Mac + MBS | Text Area | ⌘]	| shift text to right. |
 | Mac + MBS | Text Area | ⌘[	| shift text to left. |
-|
+||
 | **fmAutoMate + Mac + MBS**
 | fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘X | Xut - Cut as XML |
 | fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘C | Xopy - Xopy as XML |
@@ -43,10 +43,10 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | ------------------- | --------------- | ------------- | ----------- |
 | **Any OS**
 | Any OS | script tab | Right-click > Check for Problems | Check script for problems |
-|
+||
 | **Mac**
 | Mac | script step | + | Edit script step option(s) |
-|
+||
 | **Mac + MBS**
 | Mac + MBS |  | ⌘+ | Zoom in on active area|
 | Mac + MBS |  | ⌘- | Zoom out on active area |
@@ -57,7 +57,7 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Mac + MBS |  | ⌘G or ⌘L| Go to line in script steps |
 | Mac + MBS | script step  | Click ⌄ right of line number| Toggle code block |
 | Mac + MBS | script step  | Right-click| See a context Menu of MBS functions |
-|
+||
 | **fmAutoMate + Mac + MBS**
 | fmAutoMate + Mac + MBS | script step | Right-click| See a context Menu of fmAutomate functions |
 | fmAutoMate + Mac + MBS | script step | Right-click > fmAutoMate > HotKeys On| Turn on fmAutomate shortcut keys |
@@ -66,7 +66,7 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | fmAutoMate + Mac + MBS | script step | ⌃⇧⌘G | Find Again backwards in script step text |
 | fmAutoMate + Mac + MBS | selected script steps | ⌃⌘A | Replace All in XML of selected steps |
 | fmAutoMate + Mac + MBS | script step | ⌃⌘H | Insert a history comment |
-| Mac + MBS | Export Records Dialog | Hover Tooltip | See useful [Tooltips for the FileMaker export dialog](https://www.mbs-plugins.com/archive/2019-03-07/Tooltips_for_the_FileMaker_exp/monkeybreadsoftware_blog_filemaker)
+| Mac + MBS | Export Records Dialog | Hover Tooltip | See useful [Tooltips for the FileMaker export dialog](https://www.mbs-plugins.com/archive/2019-03-07/Tooltips_for_the_FileMaker_exp/monkeybreadsoftware_blog_filemaker) |
 
 ## Calculation & Custom Function Editor
 
@@ -121,11 +121,13 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | ------------------- | --------------- | ------------- | ----------- |
 | **Mac**
 | Mac | relationship selected | ⌘O | Open the Edit Relationship dialog |
-|
+||
 | **Mac + MBS**
 | Mac + MBS | | ⌘F | Set focus to search field. |
 
 ## Links
+
+### Plugins
 
 - [MBS Plugin](https://www.monkeybreadsoftware.com/filemaker/)
 - [fmAutoMate](https://www.fmworkmate.com/fmautomate)
