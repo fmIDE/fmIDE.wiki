@@ -99,7 +99,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 ## Metadaten Actions
 
 - // [Save A Copy As Xml](#save-a-copy-as-xml) // security in discussion
-- [Get Field Names](#get_field_names)
+- [Get Field Names](#get-field-names)
 
 ## Clipboard Actions
 
