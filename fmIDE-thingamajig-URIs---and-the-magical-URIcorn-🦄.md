@@ -71,9 +71,19 @@ Note:
 
 ## The magical fmIDE thingamajig URIcorn 🦄
 
-The fmIDE URIcorn 🦄 is the magical beast that, when presented with an fmIDE thingamajig URI, takes you there in the blink of an eye! 🪄
+![The magical URIcorn](images/fmIDE_Magical_URIcorn_Avatar_256.png)
 
-She looks like this `[🦄]`or maybe like this `[🦄→![fmIDE Logo][FIXME]]` and her magic works like this:
+The fmIDE URIcorn 🦄 is the magical beast that, when presented with an [fmIDE thingamajig URI](#fmide-thingamajig-uris), takes you there in the blink of an eye! 🪄
+
+
+    fmguru&$script_name=Hello → [🦄] → fmp19://192.172.1.1/fmguru?script=fmIDE&$script_name=Hello
+
+
+
+
+
+
+As a button she looks like this [🦄] or maybe like this [🦄 → ![fmIDE Logo](images/fmIDE_Integrate_Emoji.png)] and her magic works like this:
 
 She first consumes a **thingamajig URI** like this one:
 
@@ -86,6 +96,10 @@ and applies to it what default knowledge she has of your environment:
 [If she knows nothing about you, she'll assume `fmp/$/`]
 
 This she pads out to a full blown [fmIDE 'Name that thing' API fmp url][]:
+
+    fmp19/192.172.1.1/fmguru&$script_name=Hello
+
+fmp19 **://** 192.172.1.1/fmguru **?script=fmIDE** &$script_name=Hello
 
     fmp19://192.172.1.1/fmguru?script=fmIDE&$script_name=Hello
 
