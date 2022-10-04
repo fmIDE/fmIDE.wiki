@@ -1,6 +1,10 @@
-# fmIDE-Cheatsheet
+This fmIDE cheatsheet lists useful stuff to get things done quicker within the FileMaker Developer Environment (GUI)
 
-This cheetsheet lists useful stuff to get things done quicker within the Claris FileMaker environment.
+In development. (Please help!)
+
+# FileMaker Pro
+
+See the [Useful Links](#useful-links) at the bottom of this page
 
 ## General
 | In this environment | In this context | Do/press this | In order to |
@@ -54,7 +58,8 @@ This cheetsheet lists useful stuff to get things done quicker within the Claris 
 | fmAutoMate + Mac + MBS | script step | ⌃⌘G | Find Again in script step text |
 | fmAutoMate + Mac + MBS | script step | ⌃⇧⌘G | Find Again backwards in script step text |
 | fmAutoMate + Mac + MBS | selected script steps | ⌃⌘A | Replace All in XML of selected steps |
-| fmAutoMate + Mac + MBS | script step | ⌃⌘H | Insert a history commment |
+| fmAutoMate + Mac + MBS | script step | ⌃⌘H | Insert a history comment |
+| Mac + MBS | Export Records Dialog | Hover Tooltip | See useful [Tooltips for the FileMaker export dialog](https://www.mbs-plugins.com/archive/2019-03-07/Tooltips_for_the_FileMaker_exp/monkeybreadsoftware_blog_filemaker)
 
 ## Calculation & Custom Function Editor
 
@@ -65,7 +70,9 @@ This cheetsheet lists useful stuff to get things done quicker within the Claris 
 | Mac + MBS |  | ⌘R | Show Ruler - to (temporarily) edit tab stops |
 | Mac + MBS |  | ⌘⌥C | Copy MBS-styled text |
 | Mac + MBS |  | ⌘F | Find |
-| Mac + MBS |  | ⌘G | Find Again |
+| Mac + MBS |  | ⌘F + Enter | Find Again |
+| Mac + MBS |  | ⌘] | Indent selected text |
+| Mac + MBS |  | ⌘[ | Outdent selected text |
 
 ## Debugger
 
@@ -115,3 +122,10 @@ This cheetsheet lists useful stuff to get things done quicker within the Claris 
 
 - [MBS Plugin](https://www.monkeybreadsoftware.com/filemaker/)
 - [fmAutoMate](https://www.fmworkmate.com/fmautomate)
+
+### Documentation
+
+- [Claris Pro and FileMaker Pro Help > Reference > Keyboard shortcuts (macOS)](https://help.claris.com/en/pro-help/content/shortcuts-os-x.html)
+- [Claris Pro and FileMaker Pro Help > Reference > Keyboard shortcuts (Windows)](https://help.claris.com/en/pro-help/content/shortcuts-windows.html)
+- [Mac keyboard shortcuts](https://support.apple.com/en-us/HT201236)
+- [Create keyboard shortcuts for apps on Mac](https://support.apple.com/en-gb/guide/mac-help/mchlp2271/mac)
