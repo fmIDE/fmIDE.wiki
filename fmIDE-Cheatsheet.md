@@ -28,6 +28,13 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Mac + MBS | Text Area | ⌘⌥C	| copies styled text. |
 | Mac + MBS | Text Area | ⌘]	| shift text to right. |
 | Mac + MBS | Text Area | ⌘[	| shift text to left. |
+|
+| **fmAutoMate + Mac + MBS**
+| fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘X | Xut - Cut as XML |
+| fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘C | Xopy - Xopy as XML |
+| fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | ⌃⌘V | PaXte - Paste XML |
+
+[^1]: Note: You may have to turn off the OS Mission Control shortcuts which clash with ⌃↑ / ⌃↓.
 
 
 ## Script Workspace
