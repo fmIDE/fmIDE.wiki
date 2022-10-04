@@ -33,7 +33,7 @@ Really!
 
 Let's look at some:
 
-This **thingamajig URI** references the Hello script in the fmGuruDemo.fmp12 database:
+This **thingamajig URI** references the Hello script in the `fmGuruDemo.fmp12` database:
 
     fmGuruDemo&$script_name=Hello
 
