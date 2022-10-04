@@ -8,7 +8,7 @@ The fmIDE 'Name that Thing' API accepts parameters like
 
 - `script_name` : `Hello World`
 - `script_step_number` : `3`
-- `table_name` : `Examples`
+- `table_name` : `Example`
 - `field_name` : `Description`
 - `custom_function_name` : `_Format_Text`
 
