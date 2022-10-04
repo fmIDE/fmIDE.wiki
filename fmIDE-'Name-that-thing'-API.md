@@ -2,6 +2,13 @@
 
 Just 'name that thing', and fmIDE will do its best to show it to you!
 
+The fmIDE Name That Thing API accepts parameters like `script_name`, `table_name`, `field_name`, `custom_function_name`.
+
+You can pass parameters
+
+- as JSON
+- or - in an fmp url - by simply defining variables
+
 # Name that thing via JSON parameter
 
 Tell fmIDE what you want it to show you by passing it a JSON parameter naming that thing:
