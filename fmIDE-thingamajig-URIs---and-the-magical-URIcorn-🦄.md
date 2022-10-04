@@ -1,4 +1,33 @@
-**fmIDE thingamajig URIs** are a ✨ magical ✨ way to reference things in FileMaker databases.
+First up some definitions:
+
+## Thingamajig
+
+[Wiktionary](https://en.wiktionary.org/wiki/thingamajig):
+
+> *Noun* 
+> **thingamajig** (plural [thingamajigs](https://en.wiktionary.org/wiki/thingamajigs#English))
+>
+> 1. ([informal](https://en.wiktionary.org/wiki/Appendix:Glossary#informal)) Something that one does not know the name of.
+>
+>    - *He used this, this... this **thingamajig** you saw him with the other day to fix the problem.*
+
+
+In other words it's a [whatchamacallit](https://en.wiktionary.org/wiki/whatchamacallit), [Dingsbums](https://de.wiktionary.org/wiki/Dingsbums), [aggeggio](https://de.wiktionary.org/wiki/aggeggio), [bidule](https://fr.wiktionary.org/wiki/bidule), [chisme](https://es.wiktionary.org/wiki/chisme) or the like.
+
+## URI = Uniform Resource Identifier
+
+[Wiktionary](https://en.wiktionary.org/wiki/uniform_resource_identifier):
+
+> *Noun*
+> [uniform](https://en.wiktionary.org/wiki/uniform#English) [resource](https://en.wiktionary.org/wiki/resource#English) [identifier](https://en.wiktionary.org/wiki/identifier#English) (plural [uniform resource identifiers](https://en.wiktionary.org/wiki/uniform_resource_identifiers#English))
+>
+> 1. ([Internet](https://en.wiktionary.org/wiki/Internet)) A [string](https://en.wiktionary.org/wiki/string) of [characters](https://en.wiktionary.org/wiki/character) that identifies a [resource](https://en.wiktionary.org/wiki/resource) that can be [accessed](https://en.wiktionary.org/wiki/access) over the [Internet](https://en.wiktionary.org/wiki/Internet).
+
+In other words it's a pointer to a thing.
+
+## fmIDE thingamajig URIs
+
+fmIDE thingamajig URIs are ✨ magical ✨ pointers to things in FileMaker databases.
 
 Really!
 
@@ -8,7 +37,7 @@ This **thingamajig URI** references the Hello script in the fmguru.fmp12 databas
 
     fmguru&$script_name=Hello
 
-and this thingamajig 'points to' the 5th script step of the same script
+and this thingamajig points to the 5th script step of the same script
 
     fmguru&$script_name=Hello&$script_step_number=5
 
@@ -16,7 +45,7 @@ This one also specifies exactly where the file is to be found:
 
     192.172.1.1/fmguru&$script_name=Hello&$script_step_number=5
 
-And this one also says to use Filemaker 19 (which can also have its uses!)
+And with an fmp url  to use Filemaker 19 (which can also have its uses!)
 
     fmp19/192.172.1.1/fmguru&$script_name=Hello&$script_step_number=5
 
@@ -101,20 +130,7 @@ Of course, since the [fmIDE 'Name that thing' API][] also supports [fmIDE action
 
 ✨ [watch this space] ✨
 
-## Hey, but what is this 'thingamajig' word, anyhow?
 
-[Wikipedia](https://en.wiktionary.org/wiki/thingamajig) says:
-
-> **Thingamajig**
->
-> *Noun*
-> **thingamajig** (plural [thingamajigs](https://en.wiktionary.org/wiki/thingamajigs#English))
->
-> 1. ([informal](https://en.wiktionary.org/wiki/Appendix:Glossary#informal)) Something that one does not know the name of.
->
->    - *He used this, this... this **thingamajig** you saw him with the other day to fix the problem.*
-
-So, let's go fix some problems with some **fmIDE thingamajig URIs**!
 
 ---
 [fmIDE 'Name that thing' API fmp urls]:fmIDE-'Name-that-thing'-API-fmp-urls
