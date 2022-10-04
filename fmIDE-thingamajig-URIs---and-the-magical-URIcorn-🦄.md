@@ -33,21 +33,21 @@ Really!
 
 Let's look at some:
 
-This **thingamajig URI** references the Hello script in the fmguru.fmp12 database:
+This **thingamajig URI** references the Hello script in the fmGuruDemo.fmp12 database:
 
-    fmguru&$script_name=Hello
+    fmGuruDemo&$script_name=Hello
 
 and this thingamajig points to the 5th script step of the same script
 
-    fmguru&$script_name=Hello&$script_step_number=5
+    fmGuruDemo&$script_name=Hello&$script_step_number=5
 
 This one also specifies exactly where the file is to be found:
 
-    192.172.1.1/fmguru&$script_name=Hello&$script_step_number=5
+    192.172.1.1/fmGuruDemo&$script_name=Hello&$script_step_number=5
 
 And with an fmp url  to use Filemaker 19 (which can also have its uses!)
 
-    fmp19/192.172.1.1/fmguru&$script_name=Hello&$script_step_number=5
+    fmp19/192.172.1.1/fmGuruDemo&$script_name=Hello&$script_step_number=5
 
 
 
@@ -64,38 +64,38 @@ And with an fmp url  to use Filemaker 19 (which can also have its uses!)
 
 At their shortest they are just a file name(*):
 
-    fmguru
+    fmGuruDemo
 
 (*) Note: No fmp12 extension required!
 
 This can be followed by any ([fmIDE 'Name that thing' API][fmIDE 'Name that thing' API fmp url]) variables to name the thing you want:
 
 
-    fmguru&$custom_function_name=_Recalculate
+    fmGuruDemo&$custom_function_name=_Recalculate
 
 You can even identify (*some*) things by number or id (or, one day, by uuid)
 
 
-    fmguru&$base_table_name=Examples&field_id=12
+    fmGuruDemo&$base_table_name=Examples&field_id=12
 
 Optionally you can specify the server address:
 
-    192.172.1.1/fmguru&$script_name=Hello
+    192.172.1.1/fmGuruDemo&$script_name=Hello
 
 …and the target FileMaker fmp protocol to use
 
-    fmp19/192.172.1.1/fmguru&$script_name=Hello
+    fmp19/192.172.1.1/fmGuruDemo&$script_name=Hello
 
 Or just the fmp protocol:
 
-    fmp19//fmguru&$script_name=Hello
+    fmp19//fmGuruDemo&$script_name=Hello
 
 Note:
 - If no server address is specified, then the file must already be open! 
   - *unless*, of course, the magical URIcorn 🦄 knows where your server is…
 - Note that values must be correctly url-encoded (space as %20, percent as %25, [etc.](https://de.m.wikipedia.org/wiki/URL-Encoding#Relevante_ASCII-Zeichen_in_Prozentdarstellung)), thus to reference a `Hello World` script you would need:
 ```
-    fmguru&$script_name=Hello%20World
+    fmGuruDemo&$script_name=Hello%20World
 ```
 
 ## The magical fmIDE thingamajig URIcorn 🦄
@@ -104,8 +104,15 @@ Note:
 
 The fmIDE URIcorn 🦄 is the magical beast that, when presented with an [fmIDE thingamajig URI](#fmide-thingamajig-uris), takes you there in the blink of an eye! 🪄
 
-
-    fmguru&$script_name=Hello → [🦄] → fmp19://192.172.1.1/fmguru?script=fmIDE&$script_name=Hello
+| The fmiDE URIcorn turns thingamajig URIs into fmIDE fmp urls |
+|:-:|
+| `fmGuruDemo&$script_name=Hello`|
+|↓
+|[🦄]
+|↓
+| **fmp19://192.172.1.1/** fmGuruDemo **?script=fmIDE** &$script_name=Hello |↓
+|↓
+| `fmp19://192.172.1.1/fmGuruDemo?script=fmIDE&$script_name=Hello` |
 
 
 
@@ -116,21 +123,21 @@ As a button she looks like this [🦄] or maybe like this [🦄 → ![fmIDE Logo
 
 She first consumes a **thingamajig URI** like this one:
 
-    fmguru&$script_name=Hello
+    fmGuruDemo&$script_name=Hello
 
 and applies to it what default knowledge she has of your environment:
 
-    fmp19/192.172.1.1/fmguru&$script_name=Hello
+    fmp19/192.172.1.1/fmGuruDemo&$script_name=Hello
 
 [If she knows nothing about you, she'll assume `fmp/$/`]
 
 This she pads out to a full blown [fmIDE 'Name that thing' API fmp url][]:
 
-    fmp19/192.172.1.1/fmguru&$script_name=Hello
+    fmp19/192.172.1.1/fmGuruDemo&$script_name=Hello
 
-fmp19 **://** 192.172.1.1/fmguru **?script=fmIDE** &$script_name=Hello
+fmp19 **://** 192.172.1.1/fmGuruDemo **?script=fmIDE** &$script_name=Hello
 
-    fmp19://192.172.1.1/fmguru?script=fmIDE&$script_name=Hello
+    fmp19://192.172.1.1/fmGuruDemo?script=fmIDE&$script_name=Hello
 
 …and, with a swish of her magic URIhorn 🦄, she calls fmIDE and 'names that thing', and lets the magic of fmIDE unfold…
 
