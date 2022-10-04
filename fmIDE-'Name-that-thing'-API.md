@@ -2,7 +2,9 @@
 
 Just 'name that thing', and fmIDE will do its best to show it to you!
 
-The fmIDE Name That Thing API accepts parameters like `script_name`, `table_name`, `field_name`, `custom_function_name`.
+# Naming things
+
+The fmIDE Name That Thing API accepts parameters like `script_name`, `table_name`, `field_name`, `custom_function_name`. Check the [full list of supported - and planned - parameters here](fmIDE-'Name-that-Thing-API'-Parameters)
 
 You can pass parameters
 
