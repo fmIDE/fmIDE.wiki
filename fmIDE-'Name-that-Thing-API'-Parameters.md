@@ -9,7 +9,7 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 2. thing_number - for identifying things by number (= position in list = currently only script steps)
 3. thing_id - for identifying things by internal id (some)
 4. thing_uuid - for identifying things by internal uuid (pipe dream)
-5. Actions - these [fmIDE-Action](fmIDE-Actions) parameters go beyond the 'Name that Thing' API
+5. Actions - these [Action](fmIDE-Actions) parameters go beyond the 'Name that Thing' API
 6. Action parameters - some action parameters are unique and 
 
 ### Dev-State
@@ -26,30 +26,30 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 
 | Category | Parameter Name | Data Type | Dev State | Default Action | Description |
 |:--------:|----------------|:---------:|:---------:|----------------|-------------|
-| 0 | fmide_debug | Boolean | ok |  | If true, shows a dialog for debugging  | 
-| 1 | account_name | String | ok | Go to Account |  | 
-| 1 | base_table_name | String | ok | Go to Base Layout |  | 
-| 1 | custom_function_name | String | ok | Go to Custom Function |  | 
-| 1 | custom_menu_item_name | String | ok | Go to Custom Menu |  | 
-| 1 | custom_menu_name | String | ok | Go to Custom Menu Item |  | 
-| 1 | custom_menu_set_name | String | ok | Go to Custom Menu Set |  | 
-| 1 | extended_privilege_name | String |  |  |  | 
-| 1 | external_data_source_name | String | ok | Go to External Data Source |  | 
-| 1 | field_name | String | ok |  |  | 
-| 1 | file_name | String | ok |  |  | 
-| 1 | layout_field_name | String | ok |  |  | 
-| 1 | layout_name | String | ok | Go to Layout |  | 
-| 1 | layout_part_name | String | ok |  |  | 
-| 1 | object_name | String | ok | Go to Object |  | 
-| 1 | privilege_set_name | String | ok | Go to Privilege Set |  | 
-| 1 | script_name | String | ok | Go to Script |  | 
-| 1 | script_name_stub | String | ok | Go to Script |  | 
-| 1 | script_step_name | String | ok |  |  | 
-| 1 | t_o_name | String | ok | Go to Table Occurrence |  | 
-| 1 | table_name | String | ok | Go to Table |  | 
-| 1 | theme_name | String | ok | Go to Theme |  | 
-| 1 | value_list_name | String | ok | Go to Value List |  | 
-| 1 | windows_name | String | ok | Select Window |  | 
+| 0 | fmide_debug | Boolean | beta |  | If true, shows a dialog for debugging  | 
+| 1 | account_name | String | beta | Go to Account |  | 
+| 1 | base_table_name | String | beta | Go to Base Layout |  | 
+| 1 | custom_function_name | String | beta | Go to Custom Function |  | 
+| 1 | custom_menu_item_name | String | beta | Go to Custom Menu |  | 
+| 1 | custom_menu_name | String | beta | Go to Custom Menu Item |  | 
+| 1 | custom_menu_set_name | String | beta | Go to Custom Menu Set |  | 
+| 1 | extended_privilege_name | String | beta | Go to Extended Privilege |  | 
+| 1 | external_data_source_name | String | beta | Go to External Data Source |  | 
+| 1 | field_name | String | beta |  |  | 
+| 1 | file_name | String | ? |  |  | 
+| 1 | layout_field_name | String | ? |  |  | 
+| 1 | layout_name | String | beta | Go to Layout |  | 
+| 1 | layout_part_name | String | alpha | Go to Layout Part |  | 
+| 1 | object_name | String | beta | Go to Object |  | 
+| 1 | privilege_set_name | String | beta | Go to Privilege Set |  | 
+| 1 | script_name | String | beta | Go to Script |  | 
+| 1 | script_name_stub | String | beta | Go to Script |  | 
+| 1 | script_step_name | String | beta | Find Script Step |  | 
+| 1 | t_o_name | String | beta | Go to Table Occurrence |  | 
+| 1 | table_name | String | beta | Go to Table |  | 
+| 1 | theme_name | String | beta | Go to Theme |  | 
+| 1 | value_list_name | String | beta | Go to Value List |  | 
+| 1 | windows_name | String | beta | Select Window |  | 
 | 2 | account_number | Number |  |  |  | 
 | 2 | base_table_number | Number |  |  |  | 
 | 2 | custom_function_number | Number |  |  |  | 
@@ -65,8 +65,8 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 | 2 | object_number | Number |  |  |  | 
 | 2 | privilege_set_number | Number |  |  |  | 
 | 2 | script_number | Number |  |  |  | 
-| 2 | script_step_number | Number |  |  |  | 
-| 2 | script_step_number_to | Number |  |  |  | 
+| 2 | script_step_number | Number | beta |  |  | 
+| 2 | script_step_number_to | Number | beta |  |  | 
 | 2 | t_o_number | Number |  |  |  | 
 | 2 | table_number | Number |  |  |  | 
 | 2 | theme_number | Number |  |  |  | 
@@ -85,7 +85,7 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 | 3 | layout_part_id | Number | idea |  |  | 
 | 3 | object_id | Number | idea |  |  | 
 | 3 | privilege_set_id | Number | idea |  |  | 
-| 3 | script_id | Number | ok |  |  | 
+| 3 | script_id | Number | beta |  |  | 
 | 3 | script_step_id | Number | beta |  |  | 
 | 3 | t_o_id | Number | idea |  |  | 
 | 3 | table_id | Number | ? |  |  | 
@@ -113,7 +113,7 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 | 4 | value_list_uuid | String | dream |  |  | 
 | 5 | […] | Array | beta | - | Action array | 
 | 5 | action | Object | beta | - |  | 
-| 5 | action_name | String | ok | - |  | 
+| 5 | action_name | String | beta | - |  | 
 | 5 | actions | Object | beta | - |  | 
 | 6 | message | String | alpha | Show Custom Dialog |  | 
 | 6 | script_step_search_text | String | alpha | - |  | 
