@@ -25,9 +25,9 @@ In other words it's a [whatchamacallit](https://en.wiktionary.org/wiki/whatchama
 
 In other words it's a pointer to a thing.
 
-## fmIDE thingamajig URIs
+## fmIDE Thingamajig URIs
 
-fmIDE thingamajig URIs are ✨ magical ✨ pointers to things in FileMaker databases.
+fmIDE Thingamajig URIs are ✨ magical ✨ pointers to things in FileMaker databases.
 
 Really!
 
@@ -51,11 +51,11 @@ And with an fmp url  to use Filemaker 19 (which can also have its uses!)
 
 
 
-**fmIDE thingamajig URIs**  are a short form of [fmIDE 'Name that thing' API fmp url][], and are easily transformed into a magical fmp url link - with a little help from [the magical *fmIDE URIcorn* 🦄](#the-magical-fmide-thingamajig-uricorn-)
+**fmIDE Thingamajig URIs**  are a short form of [fmIDE 'Name that thing' API fmp url][], and are easily transformed into a magical fmp url link - with a little help from [the magical *fmIDE URIcorn* 🦄](#the-magical-fmide-thingamajig-uricorn-)
 
-## So what are fmIDE thingamajig URIs exactly?
+## So what are fmIDE Thingamajig URIs exactly?
 
-**fmIDE thingamajig URIs** are a short form of [fmIDE 'Name that thing' API fmp urls][fmIDE 'Name that thing' API fmp urls].
+**fmIDE Thingamajig URIs** are a short form of [fmIDE 'Name that thing' API fmp urls][fmIDE 'Name that thing' API fmp urls].
 
 
 
