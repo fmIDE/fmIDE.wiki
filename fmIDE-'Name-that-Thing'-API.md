@@ -4,7 +4,7 @@ Just 'name that thing', and fmIDE will do its very best to show it to you!
 
 # Naming things
 
-The fmIDE Name That Thing API accepts parameters like
+The fmIDE 'Name that Thing' API accepts parameters like
 
 - `script_name` : `Hello World`
 - `script_step_number` : `3`
