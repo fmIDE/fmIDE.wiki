@@ -118,7 +118,7 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 | 5 | action_name | String | beta | - |  | 
 | 5 | actions | Object | beta | - |  | 
 | 6 | message | String | alpha | Show Custom Dialog |  | 
-| 6 | script_step_search_text | String | alpha | - |  | 
-| 6 | script_step_search_value | String.Calc | alpha | - |  | 
+| 6 | script_step_search_text | String | alpha | Find Script Step | Text to search for | 
+| 6 | script_step_search_value | String.Calc | alpha | Find Script Step | Calculation is evaluated | 
 
 [^1]:This page was generated semi-automatically from the fmIDE master file. Please do not edit manually!
