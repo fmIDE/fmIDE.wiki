@@ -185,9 +185,9 @@ Enters layout mode by emitting a COMMAND+L.
 
 Performs the equivalent script step.
 
-## Execute FileMaker Data Api
+## Execute FileMaker Data API
 
-`Execute FileMaker Data Api ( FIXME )`
+`Execute FileMaker Data API ( FIXME )`
 
 Performs the equivalent script step.
 
