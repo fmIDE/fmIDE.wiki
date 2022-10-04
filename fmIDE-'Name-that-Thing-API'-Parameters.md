@@ -9,7 +9,7 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 2. thing_number - for identifying things by number (= position in list = currently only script steps)
 3. thing_id - for identifying things by internal id (some)
 4. thing_uuid - for identifying things by internal uuid (pipe dream)
-5. Actions - these parameters go beyond the 'Name that Thing' API
+5. Actions - these [Action](fmIDE-Actions) parameters go beyond the 'Name that Thing' API
 6. Action parameters - some action parameters are unique and 
 
 ### Dev-State
