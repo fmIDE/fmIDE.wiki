@@ -31,7 +31,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 - [#](#-comment)
 - [Perform Script](#perform-script)
-- [Exit Script](#exit-script)
+- [Perform Script](#perform-script)
 - [Halt Script](#halt-script)
 - [Pause](#pause)
 - [If](#if)
@@ -96,9 +96,10 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 - [Select Steps]
 
 
-## Metadaten Aktionen
+## Metadaten Actions
 
 - // [Save A Copy As Xml](#save-a-copy-as-xml) // security in discussion
+- [Get Field Names](#get-field-names)
 
 ## Clipboard Actions
 
@@ -185,9 +186,9 @@ Enters layout mode by emitting a COMMAND+L.
 
 Performs the equivalent script step.
 
-## Execute FileMaker Data Api
+## Execute FileMaker Data API
 
-`Execute FileMaker Data Api ( FIXME )`
+`Execute FileMaker Data API ( FIXME )`
 
 Performs the equivalent script step.
 
@@ -202,6 +203,12 @@ Performs the equivalent script step.
 `Exit Script ( Result )`
 
 Performs the equivalent script step.
+
+## Get Field Names
+
+`Get Field Names ( table_name, base_table_name )`
+
+Returns field names from the given table
 
 ## Get Version
 
