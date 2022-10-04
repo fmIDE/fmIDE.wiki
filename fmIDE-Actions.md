@@ -200,9 +200,19 @@ Performs the equivalent script step.
 
 ## Exit Script
 
-`Exit Script ( Result )`
+`Exit Script ( data, error )`
 
 Performs the equivalent script step.
+
+Warning: What data structures are returned is not yet defined!
+
+## Find Script Step
+
+`Find Script Step ( script_step_search_text, script_step_search_value )`
+
+Searches the script steps for the given search term.
+
+Note: You may have to press CMD + F then Enter to trigger the search in the script workspace.
 
 ## Get Field Names
 
