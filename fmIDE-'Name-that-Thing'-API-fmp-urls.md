@@ -25,7 +25,7 @@ With fmIDE you can EDIT scripts
   - [EDIT the script "Open URL" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3)
     - fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3
 
-## One URL to bind them
+# One URL to bind them
 
 As in the Lord of the Rings the one ring existed to rule all rings, there shall be one URL to bind all FileMaker IDEs:
 
