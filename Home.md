@@ -71,7 +71,7 @@ This is where fmIDE will be documented.
        - check the [FullAccess] privilige set
        - Select [X] On for the [Full Access] Privilege Set
    - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
-4. 
+
 
 # Saying Hello to fmIDE
 
