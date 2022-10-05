@@ -1,6 +1,6 @@
 # Calling fmIDE
 
-You can call the fmIDE script
+You can call the `fmIDE` script
 
 - by fmp-url (recommended)
 - by name
