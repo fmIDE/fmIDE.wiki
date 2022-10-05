@@ -60,15 +60,19 @@ This is where fmIDE will be documented.
    - Open the Script Workspace
    - Copy the `fmIDE Module` folder (or just the `fmIDE` script, if you want a minimal footprint) 
 3. Prime, Paste & Permit
-   - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
+   - Prime:
+     - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
      - You'll need to prime the database by [customising the fmIDE Interface Callback Scripts](#customising-fmide)
-   - In each database file of your solution…
-     1. Paste the code into the Script Workspace
-     2. Grant [FullAccess] users permission to run scripts via fmp urls
-       - Open `Security > Advanced > Extended Privileges` 
-       - choose the `fmurlscript` extended privilege
-       - check the [FullAccess] privilige set
-       - Select [X] On for the [Full Access] Privilege Set
+   - Paste:
+     - In each database file of your solution…
+       - Paste the code into the Script Workspace
+   - Permit:
+     - In each database file of your solution…
+       -  Grant [FullAccess] users permission to run scripts via fmp urls
+         - Open `Security > Advanced > Extended Privileges` 
+         - choose the `fmurlscript` extended privilege
+         - check the [FullAccess] privilige set
+         - Select [X] On for the [Full Access] Privilege Set
    - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
 
 # Customising fmIDE
