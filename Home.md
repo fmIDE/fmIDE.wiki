@@ -35,22 +35,21 @@ This is where fmIDE will be documented.
 
 **fmIDE is…**
 
-- a FileMaker script module.
-- a one-script API between your FileMaker database, the FileMaker development environment and external FileMaker tools & documentation.
-- an extension of the FileMaker development environment (Script Workspace, Layout Workspace and all the various editing dialogs), which allows you to jump straight to a thing you name.
-- a tool to integrate your FileMaker database more closely with your documentation and FileMaker development tools.
+- a **FileMaker script module**, a **one-script API** between your FileMaker database, the FileMaker development environment and external FileMaker tools & documentation.
+- an **extension of the FileMaker development environment** (Script Workspace, Layout Workspace and all the various editing dialogs), which allows you to jump straight to a thing you name.
+- an **integration tool** to connect your FileMaker database more closely with your documentation and FileMaker development tools.
 
 ## What's it for?
 
-- fmIDE deep links into your FileMaker databases.
-- fmIDE integrates with your analysis tools to make finding the right element in your database as simple as a click or a key-press!
-- fmIDE automates your daily development workflows and boosts your productivity by running script-like fmIDE-actions.
+- fmIDE's **for deep linking** into your FileMaker databases.
+- fmIDE's **for integrating with your analysis tools** to make finding the right element in your database as simple as a click or a key-press!
+- fmIDE's **for automating your daily development workflows** and boosting your productivity (by running script-like fmIDE-actions).
 - fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and on the MBS Plugin** developer extras to provide a richer development environment and experience.
 
 ## Who's it for?
 
 - fmIDE is for FileMaker Developers who develop FileMaker Databases
-- fmIDE is built by FileMaker Developers for FileMaker Developers
+- fmIDE is built [by FileMaker Developers](fmIDE-Credits) [for FileMaker Developers](fmIDE-Users)
 
 
 # Installing fmIDE
@@ -74,13 +73,22 @@ This is where fmIDE will be documented.
 
 # Customising fmIDE
 
-Customise fmIDE to your database
-   - Do this step, 
-     - if your base tables are named differently to their PTO (layout table), or
-     - if your 
+fmIDE gets to the (base-)table you desire, by first going to the equivalent `base-layout`. This assures that the Database Dialog opens in the correct table.
+
+To make this work, you need to 
+
+1. have/create one `base-layout` for each `base-table` in the database file
+2. if necessary, customise the fmIDE Callback API script(s) to match base layout to base table 
+   - Note:
+     - Do this step, only if your base layouts are named differently to your PTOs (primary table occurrences)
+     - If there is an identically named layout for each table in your solution, you can skip this section entirely
    - Copy & Paste the fmIDE Callback API script folder to your first file
    - Edit the scripts, so they return the data for your DB
-   - Copy & Paste the customised fmIDE Callback API script folder to each file
+   - Change the `fmIDE.GetBaseLayoutName` script to return the correct `layout_name`.
+     - This is usually just a case of setting the `$layout_name_prefix` to match the prefix you use
+  - The `fmIDE.GetBaseLayoutName` script is currently not used
+     - if your 
+3. Copy & Paste the now customised fmIDE Callback API script folder to each file
 
 
 # Saying Hello to fmIDE
