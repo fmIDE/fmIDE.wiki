@@ -91,7 +91,7 @@ To make this work, you need to
    - Change the `fmIDE.GetBaseLayoutName` script to return the correct `layout_name`.
      - This is usually just a case of setting the `$layout_name_prefix` to match the prefix you use
   - The `fmIDE.GetBaseLayoutName` script is currently not used
-     - if your 
+     - however, **watch this space**
 3. Copy & Paste the now customised fmIDE Callback API script folder to each file
 
 
