@@ -13,7 +13,7 @@ fmIDE is a FileMaker module to make integration of your FileMaker database into 
 This is where fmIDE will be documented.
 
 - [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
-- [Introduction](#fmide-introduction)
+- [Introducing fmIDE](#introducing-fmIDE)
 - [Installing fmIDE](#installing-fmide)
 - [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
   - [parameters](fmIDE-'Name-that-Thing'-API-Parameters)
@@ -25,7 +25,7 @@ This is where fmIDE will be documented.
 - Bonus Material
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
  
-# fmIDE Introduction
+# Introducing fmIDE
 
 - [What is it?](#what-is-it)
 - [What's it for?](#whats-it-for)
@@ -60,7 +60,9 @@ This is where fmIDE will be documented.
 2. Copy
    - Open the Script Workspace
    - Copy the `fmIDE Module` folder (or just the `fmIDE` script, if you want a minimal footprint) 
-3. Paste & Permit
+3. Prime, Paste & Permit
+   - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
+     - You'll need to prime the database by [customising the fmIDE Interface Callback Scripts](#customising-fmide)
    - In each database file of your solution…
      1. Paste the code into the Script Workspace
      2. Grant [FullAccess] users permission to run scripts via fmp urls
@@ -69,6 +71,7 @@ This is where fmIDE will be documented.
        - check the [FullAccess] privilige set
        - Select [X] On for the [Full Access] Privilege Set
    - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
+4. 
 
 # Saying Hello to fmIDE
 
@@ -88,7 +91,7 @@ Note: fmp-urls are sadly not supported in GitHub
 - Maybe later, we can get a project started to create a Chrome extension to add links to fmp urls?
 
 
-# Customising fmIDE for Go to Table
+# Customising fmIDE
 
 5. Customise fmIDE to your database
    - Do this step, 
