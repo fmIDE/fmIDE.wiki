@@ -2,9 +2,9 @@
 
 You can call the `fmIDE` script
 
-- by fmp-url (recommended)
-- by name
-- directly
+- by [fmp-url](#fmp-urls) (recommended)
+- by [name](#fmIDE-'Name-that-Thing'-API)
+- directly (*not* recommended)
 
 but the [fmIDE 'Name that thing' API](fmIDE-Name-that-Thing-API) is best called via fmp url.
 
