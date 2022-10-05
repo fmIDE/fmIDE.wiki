@@ -107,6 +107,8 @@ Once you have the fmIDE file open in FileMaker, try opening these urls[^1]:
 
 => and, if that worked, congratulations, you are at the start of a very exciting journey!
 
+---
+
 [^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub
 - For now, to follow the fmp url please
   - copy+paste the urls to your browser's address line
