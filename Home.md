@@ -72,10 +72,20 @@ This is where fmIDE will be documented.
        - Select [X] On for the [Full Access] Privilege Set
    - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
 
+# Customising fmIDE
+
+Customise fmIDE to your database
+   - Do this step, 
+     - if your base tables are named differently to their PTO (layout table), or
+     - if your 
+   - Copy & Paste the fmIDE Callback API script folder to your first file
+   - Edit the scripts, so they return the data for your DB
+   - Copy & Paste the customised fmIDE Callback API script folder to each file
+
 
 # Saying Hello to fmIDE
 
-Once you have the fmIDE file open in FileMaker, try opening these urls:
+Once you have the fmIDE file open in FileMaker, try opening these urls[^1]:
 
 [Run the `Hello` script](fmp://$/fmIDE?script=Hello) in the fmIDE demo file (to test fmp-url permissions):
 
@@ -86,41 +96,8 @@ Once you have the fmIDE file open in FileMaker, try opening these urls:
     fmp://$/fmIDE?script=fmIDE&$script_name=Hello
 
 
-Note: fmp-urls are sadly not supported in GitHub
+[^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub
 - For now, to follow the fmp url please copy+paste the urls to your browser's address line.
-- Maybe later, we can get a project started to create a Chrome extension to add links to fmp urls?
+- Maybe later, we can upgrade, or get a project started to create a Chrome extension to add links to fmp urls?
 
-
-# Customising fmIDE
-
-5. Customise fmIDE to your database
-   - Do this step, 
-     - if your base tables are named differently to their PTO (layout table), or
-     - if your 
-   - Copy & Paste the fmIDE Callback API script folder to your first file
-   - Edit the scripts, so they return the data for your DB
-   - Copy & Paste the customised fmIDE Callback API script folder to each file
-
-# Calling fmIDE
-
-You can call the fmIDE script
-
-- by fmp-url (recommended)
-- by name
-- directly
-
-Here are some exmaple fmpurls.
-
-Maybe you have already seen fmpurls to run scripts?
-
-  - [RUN the script "Find Rabbits" in "FileA"](fmp19://$/FileA?script=Find%20Rabbits)
-    - fmp19://$/FileA?script=Find%20Rabbits
-  - [RUN the script "Open URL" in "FileA"](fmp19://$/FileA?script=Open%20URL)
-    - fmp19://$/FileA?script=Open%20URL
-
-With fmIDE you can EDIT scripts
-  - [EDIT the script "Find Rabbits" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Find%20Rabbits)
-    - fmp19://$/FileA?script=fmIDE&$script_name=Find%20Rabbits
-  - [EDIT the script "Open URL" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3)
-    - fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3
 
