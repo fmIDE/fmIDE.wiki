@@ -13,7 +13,7 @@ fmIDE is a FileMaker module to make integration of your FileMaker database into 
 This is where fmIDE will be documented.
 
 - [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
-- [Introduction](#fmide-introduction)
+- [Introducing fmIDE](#introducing-fmIDE)
 - [Installing fmIDE](#installing-fmide)
 - [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
   - [parameters](fmIDE-'Name-that-Thing'-API-Parameters)
@@ -25,7 +25,7 @@ This is where fmIDE will be documented.
 - Bonus Material
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
  
-# fmIDE Introduction
+# Introducing fmIDE
 
 - [What is it?](#what-is-it)
 - [What's it for?](#whats-it-for)
@@ -35,21 +35,21 @@ This is where fmIDE will be documented.
 
 **fmIDE is…**
 
-- an extension of the FileMaker development environment (Script Workspace, Layout Workspace and all the various editing dialogs), which allows you to jump straight to a thing you name.
-- a tool to integrate your FileMaker database more closely with your FileMaker development tools.
-- a FileMaker script module.
-- a one-script API between your FileMaker database, the FileMaker development environment and external FileMaker tools & documentation.
+- a **FileMaker script module**, a **one-script API** between your FileMaker database, the FileMaker development environment and external FileMaker tools & documentation.
+- an **extension of the FileMaker development environment** (Script Workspace, Layout Workspace and all the various editing dialogs), which allows you to jump straight to a thing you name.
+- an **integration tool** to connect your FileMaker database more closely with your documentation and FileMaker development tools.
 
 ## What's it for?
 
-- fmIDE runs fmIDE-actions to help automate your daily workflows through the development process and boost your productivity.
-- fmIDE integrates with your analysis tools to make finding the right element in your database as simple as a click or a key-press!
-- fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and the MBS Plugin** developer extras to provide a richer development environment.
+- fmIDE's **for deep linking** into your FileMaker databases.
+- fmIDE's **for integrating with your analysis tools** to make finding the right element in your database as simple as a click or a key-press!
+- fmIDE's **for automating your daily development workflows** and boosting your productivity (by running script-like fmIDE-actions).
+- fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and on the MBS Plugin** developer extras to provide a richer development environment and experience.
 
 ## Who's it for?
 
 - fmIDE is for FileMaker Developers who develop FileMaker Databases
-- fmIDE is built by FileMaker Developers for FileMaker Developers
+- fmIDE is built [by FileMaker Developers](fmIDE-Credits) [for FileMaker Developers](fmIDE-Users)
 
 
 # Installing fmIDE
@@ -59,7 +59,9 @@ This is where fmIDE will be documented.
 2. Copy
    - Open the Script Workspace
    - Copy the `fmIDE Module` folder (or just the `fmIDE` script, if you want a minimal footprint) 
-3. Paste & Permit
+3. Prime, Paste & Permit
+   - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
+     - You'll need to prime the database by [customising the fmIDE Interface Callback Scripts](#customising-fmide)
    - In each database file of your solution…
      1. Paste the code into the Script Workspace
      2. Grant [FullAccess] users permission to run scripts via fmp urls
@@ -69,9 +71,29 @@ This is where fmIDE will be documented.
        - Select [X] On for the [Full Access] Privilege Set
    - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
 
+# Customising fmIDE
+
+fmIDE gets to the (base-)table you desire, by first going to the equivalent `base-layout`. This assures that the Database Dialog opens in the correct table.
+
+To make this work, you need to 
+
+1. have/create one `base-layout` for each `base-table` in the database file
+2. if necessary, customise the fmIDE Callback API script(s) to match base layout to base table 
+   - Note:
+     - Do this step, only if your base layouts are named differently to your PTOs (primary table occurrences)
+     - If there is an identically named layout for each table in your solution, you can skip this section entirely
+   - Copy & Paste the fmIDE Callback API script folder to your first file
+   - Edit the scripts, so they return the data for your DB
+   - Change the `fmIDE.GetBaseLayoutName` script to return the correct `layout_name`.
+     - This is usually just a case of setting the `$layout_name_prefix` to match the prefix you use
+  - The `fmIDE.GetBaseLayoutName` script is currently not used
+     - if your 
+3. Copy & Paste the now customised fmIDE Callback API script folder to each file
+
+
 # Saying Hello to fmIDE
 
-Once you have the fmIDE file open in FileMaker, try opening these urls:
+Once you have the fmIDE file open in FileMaker, try opening these urls[^1]:
 
 [Run the `Hello` script](fmp://$/fmIDE?script=Hello) in the fmIDE demo file (to test fmp-url permissions):
 
@@ -82,41 +104,8 @@ Once you have the fmIDE file open in FileMaker, try opening these urls:
     fmp://$/fmIDE?script=fmIDE&$script_name=Hello
 
 
-Note: fmp-urls are sadly not supported in GitHub
+[^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub
 - For now, to follow the fmp url please copy+paste the urls to your browser's address line.
-- Maybe later, we can get a project started to create a Chrome extension to add links to fmp urls?
+- Maybe later, we can upgrade, or get a project started to create a Chrome extension to add links to fmp urls?
 
-
-# Customising fmIDE for Go to Table
-
-5. Customise fmIDE to your database
-   - Do this step, 
-     - if your base tables are named differently to their PTO (layout table), or
-     - if your 
-   - Copy & Paste the fmIDE Callback API script folder to your first file
-   - Edit the scripts, so they return the data for your DB
-   - Copy & Paste the customised fmIDE Callback API script folder to each file
-
-# Calling fmIDE
-
-You can call the fmIDE script
-
-- by fmp-url (recommended)
-- by name
-- directly
-
-Here are some exmaple fmpurls.
-
-Maybe you have already seen fmpurls to run scripts?
-
-  - [RUN the script "Find Rabbits" in "FileA"](fmp19://$/FileA?script=Find%20Rabbits)
-    - fmp19://$/FileA?script=Find%20Rabbits
-  - [RUN the script "Open URL" in "FileA"](fmp19://$/FileA?script=Open%20URL)
-    - fmp19://$/FileA?script=Open%20URL
-
-With fmIDE you can EDIT scripts
-  - [EDIT the script "Find Rabbits" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Find%20Rabbits)
-    - fmp19://$/FileA?script=fmIDE&$script_name=Find%20Rabbits
-  - [EDIT the script "Open URL" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3)
-    - fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3
 
