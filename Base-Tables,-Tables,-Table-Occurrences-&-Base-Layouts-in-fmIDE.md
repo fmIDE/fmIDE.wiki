@@ -32,7 +32,7 @@ fmIDE clarifies this and avoids confusion by defining the terms and behaviour cl
 
 Note: This semantic is still in consideration, and could possibly change.
 
-fmIDE considers a field to be a field in a base table, thus specifying `field_name` = `StartTime` (along with a `table_name`) will take you to the field in the schema.
+fmIDE considers a field to be a field in a base table, thus specifying `field_name` = `StartTime` (along with a `table_name`) will take you to the `StartTime` field in the schema.
 
 `layout_field_name`, on the other hand, is how you refer to fields in layouts.
 
