@@ -28,6 +28,14 @@ fmIDE clarifies this and avoids confusion by defining the terms and behaviour cl
   - It is what is returned by the `Get ( LayoutTableName )` function.
 - specifying a `table_name` will perform a [`Go to Table ( table_name )`](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Actions#go-to-table) action
 
+# Fields and Layout Fields
+
+Note: This semantic is still in consideration, and could possibly change.
+
+fmIDE considers a field to be a field in a base table, thus specifying `field_name` = `StartTime` (along with a `table_name`) will take you to the field in the schema.
+
+`layout_field_name`, on the other hand, is how you refer to fields in layouts.
+
 # fmIDE Actions `Go to Base Table`, `Go to Table` and `Go to Table Occurrence`
 
 - `Go to Table Occurrence` goes to the table occurrence `t_o_name` in the relationship graph.
@@ -55,6 +63,6 @@ the job of identifying the layout name for a particular table is defined in the 
 
 # fmIDE Callback Script `fmIDE.GetBaseLayoutName` 
   
-Takes `base_table_name` and/or `table_name` and returns `base_layout_name`.
+A function script that takes `base_table_name` and/or `table_name` and returns `base_layout_name`.
 
 [TO DO]
