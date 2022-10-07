@@ -18,11 +18,12 @@ The source of all fmIDE documentation!
 - [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
   - [parameters](fmIDE-'Name-that-Thing'-API-Parameters)
   - [fmp urls](fmIDE-'Name-that-Thing'-API-fmp-urls)
-- [fmIDE Thingamajig URIs - and the magical URIcorn 🦄](fmIDE-Thingamajig-URIs---and-the-magical-URIcorn-🦄)
+- [fmIDE Thingamajig URIs - and the magical URIcorn 🦄](fmIDE-Thingamajig-URIs-and-the-magical-URIcorn-🦄)
 - [fmIDE Actions](fmIDE-Actions)
 - Internals
-  - [fmIDE Naming Conventions](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Naming-Conventions)
+  - [fmIDE Naming Conventions](fmIDE-Naming-Conventions)
 - Bonus Material
+<<<<<<< HEAD
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
 
 ---
@@ -32,6 +33,10 @@ The source of all fmIDE documentation!
 The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Take a look!
 
 ---
+=======
+  - [fmIDE Cheatsheet](fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
+ 
+>>>>>>> e90a744b5a5069944a754b99043890034d7d1f6d
 # Introducing fmIDE
 
 - [What is it?](#what-is-it)
@@ -67,15 +72,19 @@ The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for yo
    - Open the Script Workspace
    - Copy the `fmIDE Module` folder (or just the `fmIDE` script, if you want a minimal footprint) 
 3. Prime, Paste & Permit
-   - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
+   - Prime:
+     - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
      - You'll need to prime the database by [customising the fmIDE Interface Callback Scripts](#customising-fmide)
-   - In each database file of your solution…
-     1. Paste the code into the Script Workspace
-     2. Grant [FullAccess] users permission to run scripts via fmp urls
-       - Open `Security > Advanced > Extended Privileges` 
-       - choose the `fmurlscript` extended privilege
-       - check the [FullAccess] privilige set
-       - Select [X] On for the [Full Access] Privilege Set
+   - Paste:
+     - In each database file of your solution…
+       - Paste the code into the Script Workspace
+   - Permit:
+     - In each database file of your solution…
+       -  Grant [FullAccess] users permission to run scripts via fmp urls
+         - Open `Security > Advanced > Extended Privileges` 
+         - choose the `fmurlscript` extended privilege
+         - check the [FullAccess] privilige set
+         - Select [X] On for the [Full Access] Privilege Set
    - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
 
 # Customising fmIDE
@@ -94,7 +103,7 @@ To make this work, you need to
    - Change the `fmIDE.GetBaseLayoutName` script to return the correct `layout_name`.
      - This is usually just a case of setting the `$layout_name_prefix` to match the prefix you use
   - The `fmIDE.GetBaseLayoutName` script is currently not used
-     - if your 
+     - however, **watch this space**
 3. Copy & Paste the now customised fmIDE Callback API script folder to each file
 
 
@@ -102,17 +111,30 @@ To make this work, you need to
 
 Once you have the fmIDE file open in FileMaker, try opening these urls[^1]:
 
-[Run the `Hello` script](fmp://$/fmIDE?script=Hello) in the fmIDE demo file (to test fmp-url permissions):
+[Run the `Hello` script](fmp://$/fmIDE?script=Hello) in the fmIDE demo file:
 
     fmp://$/fmIDE?script=Hello
+
+=> If that worked, your fmp-url permissions are ok!
 
 [Edit the `Hello` script](fmp://$/fmIDE?script=fmIDE&$script_name=Hello) using the `fmIDE 'name that thing' API`:
 
     fmp://$/fmIDE?script=fmIDE&$script_name=Hello
 
+=> and, if that worked, congratulations, you are at the start of a very exciting journey!
+
+---
 
 [^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub
-- For now, to follow the fmp url please copy+paste the urls to your browser's address line.
+- For now, to follow the fmp url please
+  - copy+paste the urls to your browser's address line
+  - or
+    1. Install `fmAutoMate` and `fmAutoMate Services`
+    2. Select the url
+    3. Right click
+    4. Select `fmAutoMate > Open URL`
+
+    ![fmAutoMate > Open URL](images/fmAutoMate_OpenURL_sm.png)
 - Maybe later, we can upgrade, or get a project started to create a Chrome extension to add links to fmp urls?
 
 
