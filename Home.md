@@ -1,6 +1,6 @@
 [[/images/fmIDE.png|fmIDE Logo]]
 
-[A FileMaker Integrated Development Environment]
+**[A FileMaker Integrated Development Environment]**
 
 
 fmIDE is a FileMaker module to make integration of your FileMaker database into your development processes and analysis tools easier and tighter!
