@@ -1,9 +1,5 @@
 ![fmIDE Actions](images/fmIDE_Actions_256.png)
 
-fmIDE is controlled via fmIDE Actions.
-
-## About fmIDE Actions
-
 fmIDE processes fmIDE Actions.
 
 fmIDE Actions are similar to script steps - and in some cases identical - but some actions go beyond what script steps can do.
