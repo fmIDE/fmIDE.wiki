@@ -23,7 +23,6 @@ The source of all fmIDE documentation!
 - Internals
   - [fmIDE Naming Conventions](fmIDE-Naming-Conventions)
 - Bonus Material
-<<<<<<< HEAD
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
 
 ---
@@ -33,10 +32,6 @@ The source of all fmIDE documentation!
 The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Take a look!
 
 ---
-=======
-  - [fmIDE Cheatsheet](fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
- 
->>>>>>> e90a744b5a5069944a754b99043890034d7d1f6d
 # Introducing fmIDE
 
 - [What is it?](#what-is-it)
