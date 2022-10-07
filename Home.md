@@ -10,7 +10,7 @@ fmIDE is a FileMaker module to make integration of your FileMaker database into 
 # Welcome to the fmIDE wiki!
 
 
-This is where fmIDE will be documented.
+The source of all fmIDE documentation!
 
 - [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
 - [Introducing fmIDE](#introducing-fmIDE)
@@ -24,7 +24,14 @@ This is where fmIDE will be documented.
   - [fmIDE Naming Conventions](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Naming-Conventions)
 - Bonus Material
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
- 
+
+---
+
+**Calling all tool developers!**
+
+The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Take a look!
+
+---
 # Introducing fmIDE
 
 - [What is it?](#what-is-it)

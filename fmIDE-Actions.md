@@ -1,4 +1,6 @@
-fmIDE is controlled via actions.
+![fmIDE Actions](images/fmIDE_Actions_256.png)
+
+fmIDE is controlled via fmIDE Actions.
 
 ## About fmIDE Actions
 
