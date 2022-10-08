@@ -45,7 +45,8 @@ The source of all fmIDE documentation!
 - fmIDE's **for deep linking** into your FileMaker databases.
 - fmIDE's **for integrating with your analysis tools** to make finding the right element in your database as simple as a click or a key-press!
 - fmIDE's **for automating your daily development workflows** and boosting your productivity (by running script-like fmIDE-actions).
-- fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and on the MBS Plugin** developer extras to provide a richer development environment and experience.
+
+fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and on the MBS Plugin** developer extras to provide a richer development environment and experience.
 
 ## Who's it for?
 
