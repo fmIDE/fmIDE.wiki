@@ -14,6 +14,7 @@ The source of all fmIDE documentation!
 
 - [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
 - [Introducing fmIDE](#introducing-fmIDE)
+- [System Requirements](#system-requirements)
 - [Installing fmIDE](#installing-fmide)
 - [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
   - [parameters](fmIDE-'Name-that-Thing'-API-Parameters)
@@ -62,6 +63,21 @@ Let's make fmIDE work around the world!
 The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
 
 ---
+# System Requirements
+
+This section is under construction!
+
+- Operating System
+  - fmIDE has been made on a Mac
+  - It is planned to work on Windows (at least in part), but has not yet been tested (please help!)
+
+- FileMaker Version
+  - fmIDE has been made in fm19 and uses While
+  - Lower limit needs to be tested
+
+- Plugins
+  - fmIDE uses MBS Plugin profusely.
+  - Need to test (& document) if anything works at all with no MBS Plugin, and if yes, then what.
 
 # Installing fmIDE
 
