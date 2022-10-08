@@ -24,7 +24,7 @@ The source of all fmIDE documentation!
   - [fmIDE Naming Conventions](fmIDE-Naming-Conventions)
 - Bonus Material
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
-  - [Using fmIDE together with Other Tools](Using fmIDE together with Other Tools)
+  - [Using fmIDE together with Other Tools](Using-fmIDE-together-with-Other-Tools)
 
 ---
 
