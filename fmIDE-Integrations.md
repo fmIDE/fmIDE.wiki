@@ -1,6 +1,15 @@
+
+# Using fmIDE together with Other Tools
+
+fmIDE integrates your FileMaker solutions with the tools you use in your developer environment.
+
+This page lists tools which integrate with fmIDE (via the [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API))
+
+## MrWatson's tools
+
 fmIDE works well together with [MrWatson's tools](http://mrwatson.de).
 
-# fmWorkMate
+### fmWorkMate
 
 [fmWorkMate](https://fmWorkMate.com) is a toolbox of FileMaker power tools.
 
@@ -10,7 +19,7 @@ Read on.
 
 Download the [latest release of fmWorkMate from GitHub](https://github.com/mrwatson-de/fmWorkMate/releases/)
 
-# fmCheckMate
+### fmCheckMate
 
 fmCheckMate, part of fmWorkMate, converts the FileMaker clipboard to XML, and lets you edit it, analyse it, change it, transform it.
 
@@ -18,7 +27,7 @@ fmCheckMate, part of fmWorkMate, converts the FileMaker clipboard to XML, and le
 - …or if you 'print' the copied script and view it in the text viewer, …
 - …select `fmIDE: Go to Thing` or press ⇧⌘M to jump to the thing that is in focus under the cursor.
 
-# fmLogAnalyser
+### fmLogAnalyser
 
 fmLogAnalyser, part of fmWorkMate, analyses FileMaker's import.log to help you find errors you introduce while coding / pasting code.
 
@@ -27,7 +36,7 @@ fmLogAnalyser, part of fmWorkMate, analyses FileMaker's import.log to help you f
 
 Note: 2022-10-08 Work in progress: fmLogAnalyser needs further work to extract some error details out of the script line.
 
-# fmAutoMate
+### fmAutoMate
 
 fmAutoMate is an extension to your FileMaker IDE, which provides
 
