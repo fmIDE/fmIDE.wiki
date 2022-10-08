@@ -1,6 +1,3 @@
-
-# Using fmIDE together with Other Tools
-
 fmIDE integrates your FileMaker solutions with the tools you use in your developer environment.
 
 This page lists tools which integrate with fmIDE (via the [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API))
@@ -55,3 +52,9 @@ fmAutoMate is an extension to your FileMaker IDE, which provides
 
 fmAutoMate is a separate tool to fmWorkMate. Download the [latest release of fmAutoMate from GitHub](https://github.com/mrwatson-de/fmAutoMate/releases/)
 
+
+## CrossCheck™ (unofficial integration)
+
+[CrossCheck™](http://www.fm-crosscheck.com/Home.html) is a FileMaker Analysis tool from [[x] Cross Solution](http://www.fm-crosscheck.com/About_Us.html) in Germany
+
+MrWatson has written an unofficial integration script. (More information coming very soon)
