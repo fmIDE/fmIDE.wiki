@@ -26,13 +26,6 @@ The source of all fmIDE documentation!
 - Bonus Material
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
 
----
-
-**Calling all tool developers!**
-
-The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Take a look!
-
----
 # Introducing fmIDE
 
 - [What is it?](#what-is-it)
@@ -59,6 +52,15 @@ The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for yo
 - fmIDE is for FileMaker Developers who develop FileMaker Databases
 - fmIDE is built [by FileMaker Developers](fmIDE-Credits) [for FileMaker Developers](fmIDE-Users)
 
+---
+
+**Calling all FileMaker Tool developers!**
+
+Let's make fmIDE work around the world!
+
+The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
+
+---
 
 # Installing fmIDE
 
