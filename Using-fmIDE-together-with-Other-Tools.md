@@ -1,0 +1,48 @@
+fmIDE works well together with [MrWatson's tools](http://mrwatson.de).
+
+# fmWorkMate
+
+[fmWorkMate](https://fmWorkMate.com) is a toolbox of FileMaker power tools.
+
+fmIDE is integrated into several of fmWorkMate's tools.
+
+Read on.
+
+Download the [latest release of fmWorkMate from GitHub](https://github.com/mrwatson-de/fmWorkMate/releases/)
+
+# fmCheckMate
+
+fmCheckMate, part of fmWorkMate, converts the FileMaker clipboard to XML, and lets you edit it, analyse it, change it, transform it.
+
+- Once you have copied scripts (or other stuff) and converted them to XML, …
+- …or if you 'print' the copied script and view it in the text viewer, …
+- …select `fmIDE: Go to Thing` or press ⇧⌘M to jump to the thing that is in focus under the cursor.
+
+# fmLogAnalyser
+
+fmLogAnalyser, part of fmWorkMate, analyses FileMaker's import.log to help you find errors you introduce while coding / pasting code.
+
+- When viewing a line in your import log, …
+- …select `fmIDE: Go to Thing` or press ⇧⌘M to jump to the thing.
+
+Note: 2022-10-08 Work in progress: fmLogAnalyser needs further work to extract some error details out of the script line.
+
+# fmAutoMate
+
+fmAutoMate is an extension to your FileMaker IDE, which provides
+
+- a context menu in the script workspace
+- extension services to the context menu in the calculation editor and access to hot
+
+
+- fmAutoMate HotKeys
+  - fmAutomate has some useful functions to jump between windows when you have tools open in thew same FileMaker as your FileMaker solution databases and all the windows are mixed up:
+    - Press ⇧⌃W to open a window switcher
+    - Press ⇧⌃⌥W to switch to the previous window
+
+- fmAutoMate Services
+  - With fmAutoMate Services you can open fmp urls on websites
+
+
+fmAutoMate is a separate tool to fmWorkMate. Download the [latest release of fmAutoMate from GitHub](https://github.com/mrwatson-de/fmAutoMate/releases/)
+
