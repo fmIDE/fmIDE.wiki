@@ -20,11 +20,11 @@ The source of all fmIDE documentation!
   - [fmp urls](fmIDE-'Name-that-Thing'-API-fmp-urls)
 - [fmIDE Thingamajig URIs - and the magical URIcorn 🦄](fmIDE-Thingamajig-URIs-and-the-magical-URIcorn-🦄)
 - [fmIDE Actions](fmIDE-Actions)
+- [fmIDE Integrations](fmIDE-Integrations)
 - Internals
   - [fmIDE Naming Conventions](fmIDE-Naming-Conventions)
 - Bonus Material
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
-  - [fmIDE Integrations](fmIDE-Integrations)
 
 ---
 
