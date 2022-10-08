@@ -120,16 +120,15 @@ Once you have the fmIDE file open in FileMaker, try opening these urls[^1]:
 
 ---
 
-[^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub
-- For now, to follow the fmp url please
-  - copy+paste the urls to your browser's address line
-  - or
-    1. Install `fmAutoMate` and `fmAutoMate Services`
-    2. Select the url
-    3. Right click
-    4. Select `fmAutoMate > Open URL`
+[^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub. To open the url…
+
+- If you have `fmAutoMate` and have installed `fmAutoMate Services`
+    1. Select the url
+    2. Right click
+    3. Select `fmAutoMate > Open URL`
 
     ![fmAutoMate > Open URL](images/fmAutoMate_OpenURL_sm.png)
+- otherwise copy+paste the urls to your browser's address line
 - Maybe later, we can upgrade, or get a project started to create a Chrome extension to add links to fmp urls?
 
 
