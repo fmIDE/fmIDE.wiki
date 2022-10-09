@@ -1,3 +1,5 @@
+![fmIDE Integrations](images/fmIDE_Integrations_256.png)
+
 fmIDE integrates your FileMaker solutions with the tools you use in your developer environment.
 
 This page lists tools which integrate with fmIDE (via the [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API))
