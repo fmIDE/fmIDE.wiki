@@ -15,8 +15,8 @@ This table summarises the use of the terms `base_table`, `t_o` and `table` in fm
 |   Thing      |   Refers to a     | Default action in fmIDE | Which goes to     | Explanation
 |--------------|-------------------|-------------------------|-------------------|------------------------------------------
 | `base_table` | Base Table        | Go to Base Table        | the Base Table    | Base tables are listed in the tables panel in the database management dialog
-| `t_o`        | Table Occurrence  | Go to Table Occurrence  | The Table Occurrence | Table Occurrences exist in the relationship graph in the database management dialog
-| `table`      | Layout table name | Go to Table             | The corresponding Base Table | While layout table names are actually table occurrence names, they define the layout context and where fields come from, and thus take you to the corresponding base_table. 
+| `t_o`        | Table Occurrence  | Go to Table Occurrence  | the Table Occurrence | Table Occurrences exist in the relationship graph in the database management dialog
+| `table`      | Layout table name | Go to Table             | the corresponding Base Table | While layout table names are actually table occurrence names, they define the layout context and where fields come from, and thus take you to the corresponding base_table. 
 
 # Base Table
 
