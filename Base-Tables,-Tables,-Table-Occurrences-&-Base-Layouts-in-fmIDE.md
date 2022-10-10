@@ -1,8 +1,22 @@
 In FileMaker `Base Tables` and `Table Occurrences` (`TOs`) are relatively straightforward concepts.
 
-However, since FileMaker 7 it's always been a bit of problem to know what a `Table` is or means.
+However, since FileMaker 7 it's always been a bit of problem to know what the term `table` refers to.
 
-fmIDE clarifies this and avoids confusion by defining the terms and behaviour clearly:
+# TL;DR
+
+On the meaning of `table` there are traditionally two opposing (and mostly exclusive) camps of thought. fmIDE, however, provides a third and clear semantic:
+
+1. Some say `table` refers to a `base table` (and `t_o` clearly means `table occurrence`)
+2. Others say `table` refers to a `table occurrence` ( and `base table` clearly means `base table`)
+3. fmIDE says a `table` refers to a `LayoutTableName` - which is technically a `table occurrence` - but, as such, defines the (corresponding) `base table` where the fields of the layout come from (whilst a `t_o` clearly is a `t_o`, and a `base_table` a `base_table`!)
+
+This table summarises the use of the terms `base_table`, `t_o` and `table` in fmIDE.
+
+|   Thing      |   Refers to a     | Default action in fmIDE | Which goes to     | Explanation
+|--------------|-------------------|-------------------------|-------------------|------------------------------------------
+| `base_table` | Base Table        | Go to Base Table        | the Base Table    | Base tables are listed in the tables panel in the database management dialog
+| `t_o`        | Table Occurrence  | Go to Table Occurrence  | The Table Occurrence | Table Occurrences exist in the relationship graph in the database management dialog
+| `table`      | Layout table name | Go to Table             | The corresponding Base Table | While layout table names are actually table occurrence names, they define the layout context and where fields come from, and thus take you to the corresponding base_table. 
 
 # Base Table
 
