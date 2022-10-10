@@ -8,6 +8,8 @@ This page lists tools which integrate with fmIDE (via the [fmIDE 'Name that Thin
 
 fmIDE works well together with [MrWatson's tools](http://mrwatson.de).
 
+
+![fmWorkMate Logo](https://raw.githubusercontent.com/mrwatson-de/fmWorkMate/master/docs/img/fmWorkMate_ICON_200x200_sm.png)
 ### fmWorkMate
 
 [fmWorkMate](https://fmWorkMate.com) is a toolbox of FileMaker power tools.
@@ -20,7 +22,7 @@ Download the [latest release of fmWorkMate from GitHub](https://github.com/mrwat
 
 ### fmCheckMate
 
-fmCheckMate, part of fmWorkMate, converts the FileMaker clipboard to XML, and lets you edit it, analyse it, change it, transform it.
+fmCheckMate, part of [fmWorkMate](#fmworkmate), converts the FileMaker clipboard to XML, and lets you edit it, analyse it, change it, transform it.
 
 - Once you have copied scripts (or other stuff) and converted them to XML, …
 - …or if you 'print' the copied script and view it in the text viewer, …
@@ -28,7 +30,7 @@ fmCheckMate, part of fmWorkMate, converts the FileMaker clipboard to XML, and le
 
 ### fmLogAnalyser
 
-fmLogAnalyser, part of fmWorkMate, analyses FileMaker's import.log to help you find errors you introduce while coding / pasting code.
+fmLogAnalyser, part of [fmWorkMate](#fmworkmate), analyses FileMaker's import.log to help you find errors you introduce while coding / pasting code.
 
 - When viewing a line in your import log, …
 - …select `fmIDE: Go to Thing` or press ⇧⌘M to jump to the thing.
@@ -52,7 +54,7 @@ fmAutoMate is an extension to your FileMaker IDE, which provides
   - With fmAutoMate Services you can open fmp urls on websites
 
 
-fmAutoMate is a separate tool to fmWorkMate. Download the [latest release of fmAutoMate from GitHub](https://github.com/mrwatson-de/fmAutoMate/releases/)
+fmAutoMate is a separate tool to [fmWorkMate](#fmworkmate). Download the [latest release of fmAutoMate from GitHub](https://github.com/mrwatson-de/fmAutoMate/releases/)
 
 
 ## CrossCheck™ (unofficial integration)
