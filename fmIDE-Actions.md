@@ -1,4 +1,4 @@
-![fmIDE Actions](images/fmIDE_Actions_256.png)
+![fmIDE Actions](images/fmide-actions-256.png)
 
 fmIDE processes fmIDE Actions.
 

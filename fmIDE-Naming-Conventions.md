@@ -111,7 +111,7 @@ fmp url Variables use `$lower_snake_case`
 - Let-variables use `¢lower_snake_case`
   - The ¢ prefix is supported by MBS Plugin
 
-### Code Formatting conventions for fmIDE-actions-JSON
+### Code Formatting conventions for fmIDE_Actions_JSON
 
 - Use JSONSetElement [;;]-Syntax
 - Use the compact JSON syntax for actions

@@ -1,4 +1,4 @@
-![fmIDE Name that Thing API](images/fmIDE_NameThatThingApi_128.png)
+![fmIDE Name that Thing API](images/fmide-name-that-thing-a-p-i-128.png)
 
 The following table shows the parameters for the [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API), and their state of development. [^1]
 

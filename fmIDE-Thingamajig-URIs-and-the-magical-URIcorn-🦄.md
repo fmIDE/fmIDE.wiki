@@ -100,7 +100,7 @@ Note:
 
 ## The magical fmIDE thingamajig URIcorn 🦄
 
-![The magical URIcorn](images/fmIDE_Magical_URIcorn_Avatar_256.png)
+![The magical URIcorn](images/fmide-magical-uricorn-avatar-256.png)
 
 The fmIDE URIcorn 🦄 is the magical beast that, when presented with an [fmIDE thingamajig URI](#fmide-thingamajig-uris), takes you there in the blink of an eye! 🪄
 
@@ -119,7 +119,7 @@ The fmIDE URIcorn 🦄 is the magical beast that, when presented with an [fmIDE 
 
 
 
-As a button she looks like this [🦄] or maybe like this [🦄 → ![fmIDE Logo](images/fmIDE_Integrate_Emoji.png)] and her magic works like this:
+As a button she looks like this [🦄] or maybe like this [🦄 → ![fmIDE Logo](images/fmide-integrate-emoji.png)] and her magic works like this:
 
 She first consumes a **thingamajig URI** like this one:
 

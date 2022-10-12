@@ -1,4 +1,4 @@
-![fmIDE Integrations](images/fmIDE_Integrations_256.png)
+![fmIDE Integrations](images/fmide-integrations-256.png)
 
 fmIDE integrates your FileMaker solutions with the tools you use in your developer environment.
 
