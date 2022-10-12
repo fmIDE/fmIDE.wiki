@@ -1,4 +1,4 @@
-[[/images/fmIDE.png|fmIDE Logo]]
+![fmIDE Logo](images/fmIDE.png)
 
 **[A FileMaker Integrated Development Environment]**
 
