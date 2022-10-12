@@ -12,10 +12,9 @@ fmIDE is a FileMaker module to make integration of your FileMaker database into 
 
 The source of all fmIDE documentation!
 
-- [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
 - [Introducing fmIDE](#introducing-fmIDE)
-- [System Requirements](#system-requirements)
 - [Installing fmIDE](#installing-fmide)
+- [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
 - [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
   - [parameters](fmIDE-'Name-that-Thing'-API-Parameters)
   - [fmp urls](fmIDE-'Name-that-Thing'-API-fmp-urls)
@@ -26,6 +25,16 @@ The source of all fmIDE documentation!
   - [fmIDE Naming Conventions](fmIDE-Naming-Conventions)
 - Bonus Material
   - [fmIDE Cheatsheet](https://github.com/fmIDE/fmIDE/wiki/fmIDE-Cheatsheet) // tips how to get on in the FileMaker GUI
+
+---
+
+**Calling all FileMaker Tool developers!**
+
+Let's make fmIDE work around the world!
+
+The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
+
+---
 
 # Introducing fmIDE
 
@@ -56,40 +65,16 @@ fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and 
 - fmIDE is for FileMaker Developers who develop FileMaker Databases
 - fmIDE is built [by FileMaker Developers](fmIDE-Credits) [for FileMaker Developers](fmIDE-Users)
 
----
-
-**Calling all FileMaker Tool developers!**
-
-Let's make fmIDE work around the world!
-
-The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
-
----
-# System Requirements
-
-This section is under construction!
-
-- Operating System
-  - fmIDE has been made on a Mac
-  - It is planned to work on Windows (at least in part), but has not yet been tested (please help!)
-
-- FileMaker Version
-  - fmIDE has been made in fm19 and uses While
-  - Lower limit needs to be tested
-
-- Plugins
-  - fmIDE uses MBS Plugin profusely.
-  - Need to test (& document) if anything works at all with no MBS Plugin, and if yes, then what.
-
 # Installing fmIDE
 
-1. Download
+1. Check the [System Requirements](#system-requirements)
+2. Download
    - Download the [latest version of fmIDE](https://github.com/fmIDE/fmIDE/releases)
    - and open the fmIDE.fmp12 file in FileMaker
-2. Copy
+3. Copy
    - Open the Script Workspace
    - Copy the `fmIDE Module` folder - or just the `fmIDE` script, if you want a minimal footprint.
-3. Prime, Paste & Permit
+4. Prime, Paste & Permit
    - Prime:
      - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
      - You'll need to prime the database by [customising the fmIDE Interface Callback Scripts](#customising-fmide)
@@ -97,13 +82,14 @@ This section is under construction!
      - In each database file of your solution…
        - Paste the code into the Script Workspace
    - Permit:
-     - In each database file of your solution…
-       -  Grant [FullAccess] users permission to run scripts via fmp urls
-         - Open `Security > Advanced > Extended Privileges` 
-         - choose the `fmurlscript` extended privilege
-         - check the [FullAccess] privilige set
-         - Select [X] On for the [Full Access] Privilege Set
-   - Note: In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
+     - In each database file of your solution grant `[FullAccess]` users permission to run scripts via fmp urls:
+       - Open `Security > Advanced > Extended Privileges` 
+       - choose the `fmurlscript` extended privilege
+       - check the [FullAccess] privilige set
+       - Select [X] On for the [Full Access] Privilege Set
+     - Note:
+       - In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
+       - If you are not happy with activating fmp urls, that's ok. It is also possible to use fmIDE with simple script calls … *just not so much fun!* 
 
 # Customising fmIDE
 
@@ -140,6 +126,23 @@ Once you have the fmIDE file open in FileMaker, try opening these urls[^1]:
     fmp://$/fmIDE?script=fmIDE&$script_name=Hello
 
 => and, if that worked, congratulations, you are at the start of a very exciting journey!
+
+# System Requirements
+
+This section is under construction!
+
+- Operating System
+  - fmIDE has been made on a Mac
+  - It is planned to work on Windows (at least in part), but has not yet been tested (please help!)
+
+- FileMaker Version
+  - fmIDE has been made in fm19 and uses While
+  - Lower limit needs to be tested
+
+- Plugins
+  - fmIDE uses MBS Plugin profusely.
+  - Need to test (& document) if anything works at all with no MBS Plugin, and if yes, then what.
+
 
 ---
 
