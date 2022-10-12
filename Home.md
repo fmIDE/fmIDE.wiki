@@ -84,10 +84,11 @@ This section is under construction!
 # Installing fmIDE
 
 1. Download
-   - Download and open the fmIDE file in FileMaker
+   - Download the [latest version of fmIDE](https://github.com/fmIDE/fmIDE/releases)
+   - and open the fmIDE.fmp12 file in FileMaker
 2. Copy
    - Open the Script Workspace
-   - Copy the `fmIDE Module` folder (or just the `fmIDE` script, if you want a minimal footprint) 
+   - Copy the `fmIDE Module` folder - or just the `fmIDE` script, if you want a minimal footprint.
 3. Prime, Paste & Permit
    - Prime:
      - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
