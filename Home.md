@@ -151,6 +151,6 @@ This section is under construction!
     2. Right click
     3. Select `fmAutoMate > Open URL`
 
-    ![fmAutoMate > Open URL](images/fmAutoMate_OpenURL_sm.png)
+    ![fmAutoMate > Open URL](images/fmautomate-open-u-r-l-sm.png)
 - otherwise copy+paste the urls to your browser's address line
 - Maybe later, we can upgrade, or get a project started to create a Chrome extension to add links to fmp urls?
