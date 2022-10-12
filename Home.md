@@ -29,6 +29,8 @@ The source of all fmIDE documentation!
 
 # Introducing fmIDE
 
+![fmIDE Overview](images/fmide-overview-800-sm.png)
+
 - [What is it?](#what-is-it)
 - [What's it for?](#whats-it-for)
 - [Who's it for?](#whos-it-for)
