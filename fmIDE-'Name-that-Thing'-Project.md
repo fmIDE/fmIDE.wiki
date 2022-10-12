@@ -1,4 +1,4 @@
-![fmIDE 'Name that Thing' Project](images/fmide-name-that-thing-project-256.png)
+![fmIDE 'Name that Thing' Project](images/fmIDE_NameThatThingProject_256.png)
 
 The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) aims to 
 
@@ -21,7 +21,7 @@ Then let me introduce fmIDE:
 ## fmIDE
 
 
-![fmIDE](images/fmide-integrate-256.png)
+![fmIDE](images/fmIDE_Integrate_256.png)
 
 
 [A FileMaker Integrated Development Environment]
@@ -35,7 +35,7 @@ The most important feature here is the [fmIDE 'Name that Thing' API](fmIDE-'Name
 
 ## fmIDE 'Name that Thing' API
 
-![fmIDE 'Name that Thing' API](images/fmide-name-that-thing-a-p-i-256.png)
+![fmIDE 'Name that Thing' API](images/fmIDE_NameThatThingApi_256.png)
 
 
 This is a *really simple API* for jumping straight to …er… *that thing* - script, account, custom function, *whatever* - in FileMaker. 

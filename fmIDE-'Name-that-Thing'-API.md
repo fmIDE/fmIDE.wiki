@@ -1,4 +1,4 @@
-![fmIDE Name that Thing API](images/fmide-name-that-thing-a-p-i-128.png)
+![fmIDE Name that Thing API](images/fmIDE_NameThatThingApi_128.png)
 
 Just 'name that thing', and fmIDE will do its very best to show it to you!
 

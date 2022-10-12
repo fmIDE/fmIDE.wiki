@@ -1,4 +1,4 @@
-![fmIDE Logo](images/fmide.png)
+![fmIDE Logo](images/fmIDE.png)
 
 **[A FileMaker Integrated Development Environment]**
 
@@ -147,6 +147,6 @@ Once you have the fmIDE file open in FileMaker, try opening these urls[^1]:
     2. Right click
     3. Select `fmAutoMate > Open URL`
 
-    ![fmAutoMate > Open URL](images/fmautomate-open-url-sm.png)
+    ![fmAutoMate > Open URL](images/fmAutoMate_OpenURL_sm.png)
 - otherwise copy+paste the urls to your browser's address line
 - Maybe later, we can upgrade, or get a project started to create a Chrome extension to add links to fmp urls?
