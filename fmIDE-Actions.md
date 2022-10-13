@@ -91,7 +91,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 - [Open Manage Scripts](#open-manage-scripts)
 - [Go to Script](#go-to-script)
 - [Go to Script Step](#go-to-s)
-- [Select Steps]
+- [Select Script Steps](#select-script-steps)
 
 
 ## Metadaten Actions
@@ -550,6 +550,14 @@ Performs the equivalent script step.
 // `Save A Copy As Xml ( file_path )` // security in discussion
 
 Performs the equivalent script step.
+
+## Select Script Steps
+
+`Select Script Steps ( lines, script_step_number, script_step_number_to )`
+
+Selects the given script steps.
+
+lines  = «from»«sep»«to» // Use two dots, three dots or ellipsis for «sep»
 
 ## Select Window
 
