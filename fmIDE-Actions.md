@@ -58,6 +58,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 ## Field Actions
 
 - [Set Field](#set-field)
+- [Insert from URL)(#insert-from-url)
 
 ## Record Actions
 
@@ -381,6 +382,12 @@ Performs the equivalent script step.
 ## If
 
 `If ( value )`
+
+Performs the equivalent script step.
+
+## Insert from URL
+
+`Insert from URL ( select, with_dialog, target, url, curl_options, do_not_automatically_encode_url )
 
 Performs the equivalent script step.
 
