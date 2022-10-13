@@ -386,11 +386,14 @@ Performs the equivalent script step.
 
 ## Press
 
-`Press ( key ) `
-
- **[IN DEVELOPMENT]**
+`Press ( key, command_key ) `
 
 Presses the key using MBS plugin.
+
+- `key`: Presses the given key.
+- `command_key`: Holds command down and presses the given key.
+
+ **[IN DEVELOPMENT]**
 
 ## Loop
 
