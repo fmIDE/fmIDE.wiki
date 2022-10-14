@@ -22,7 +22,7 @@ The source of all fmIDE documentation!
 
 - [Introducing fmIDE](#introducing-fmIDE)
 - [Installing fmIDE](#installing-fmide)
-- [fmIDE README](https://github.com/fmIDE/fmIDE#readme)
+- [fmIDE Repo/README](https://github.com/fmIDE/fmIDE#readme)
 - [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
   - [parameters](fmIDE-'Name-that-Thing'-API-Parameters)
   - [fmp urls](fmIDE-'Name-that-Thing'-API-fmp-urls)
