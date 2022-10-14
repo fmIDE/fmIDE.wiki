@@ -563,11 +563,11 @@ Performs the equivalent script step.
 
 ## Select Script Steps
 
-`Select Script Steps ( lines, script_step_number, script_step_number_to )`
+`Select Script Steps ( script_step_range, script_step_number, script_step_number_to )`
 
 Selects the given script steps.
 
-lines  = «from»«sep»«to» // Use two dots, three dots or ellipsis for «sep»
+`script_step_range`  = `«from»` `«sep»` `«to»` // For «sep» use two dots `..`, three dots `...`, ellipsis `…` or return `¶`
 
 ## Select Window
 
