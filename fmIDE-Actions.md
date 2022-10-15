@@ -1,10 +1,8 @@
 ![fmIDE Actions](images/fmide-actions-256.png)
 
-fmIDE processes fmIDE Actions.
+fmIDE processes fmIDE Actions - singly or as an [fmIDE Action Script](fmIDE-Action-Scripts).
 
 fmIDE Actions are similar to script steps - and in some cases identical - but some actions go beyond what script steps can do.
-
-
 
 Action names are quite flexible, any of the following name styles can be used.
 
