@@ -23,6 +23,18 @@ You can pass parameters…
 
 Check the [full list of supported - and planned - parameters](fmIDE-'Name-that-Thing-API'-Parameters) to discover more.
 
+# Default Actions
+
+When you name a thing, fmIDE triggers the default [fmIDE Action](fmIDE-Action) (or actions) for that thing, for example:
+
+| Thing | Default Action |
+|-------|----------------|
+| layout _name | Go to Layout |
+| script_name  | Go to Script |
+| custom_function_name  | Go to Custom Function |
+
+
+
 # Name that thing via JSON parameter
 
 Tell fmIDE what you want it to show you by passing it a JSON parameter naming that thing:
