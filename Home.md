@@ -28,6 +28,7 @@ The source of all fmIDE documentation!
   - [fmp urls](fmIDE-'Name-that-Thing'-API-fmp-urls)
 - [fmIDE Thingamajig URIs - and the magical URIcorn 🦄](fmIDE-Thingamajig-URIs-and-the-magical-URIcorn-🦄)
 - [fmIDE Actions](fmIDE-Actions)
+- [Deep Linking](Deep-Linking)
 - [fmIDE Integrations](fmIDE-Integrations)
 - Internals
   - [fmIDE Naming Conventions](fmIDE-Naming-Conventions)
