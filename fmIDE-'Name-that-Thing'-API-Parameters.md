@@ -6,13 +6,13 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 
 ### Categories
 
-0. General parameters
 1. thing_name - for identifying things by name (well developed)
 2. thing_number - for identifying things by number (= position in list = currently only script steps)
 3. thing_id - for identifying things by internal id (some)
 4. thing_uuid - for identifying things by internal uuid (pipe dream)
-5. Actions - these [Action](fmIDE-Actions) parameters go beyond the 'Name that Thing' API
-6. Action parameters - some action parameters are unique and 
+5. General parameters
+6. Actions - these [Action](fmIDE-Actions) parameters go beyond the 'Name that Thing' API
+7. Action parameters - action parameters which trigger a default action
 
 ### Dev-State
 
@@ -52,7 +52,6 @@ fmIDE currently recognises the following object types
 
 | Category | Parameter Name | Data Type | Dev State | Default Action | Description |
 |:--------:|----------------|:---------:|:---------:|----------------|-------------|
-| 0 | fmide_debug | Boolean | beta |  | If true, shows a dialog for debugging  | 
 | 1 | account_name | String | beta | Go to Account |  | 
 | 1 | base_table_name | String | beta | Go to Base Layout |  | 
 | 1 | custom_function_name | String | beta | Go to Custom Function |  | 
@@ -135,18 +134,19 @@ fmIDE currently recognises the following object types
 | 4 | table_uuid | String | dream |  |  | 
 | 4 | theme_uuid | String | dream |  |  | 
 | 4 | value_list_uuid | String | dream |  |  | 
-| 5 | […] | Array | beta | - | An array of actions | 
-| 5 | action | Object | beta | - | A single action objet | 
-| 5 | action_name | String | beta | - | The name of a single action | 
-| 5 | actions | Object | beta | - | An actions object (containing an array of actions) | 
-| 6 | curl_options | String | beta | Insert from URL |  | 
-| 6 | fmxmlsnippet | String | beta | Set Clipboard Objects |  | 
-| 6 | fmxmlsnippet_value | String.Calc | beta | Set Clipboard Objects |  | 
-| 6 | message | String | beta | Show Custom Dialog |  | 
-| 6 | message_value | String | beta | Show Custom Dialog |  | 
-| 6 | script_step_search | String | beta | Find Script Step | Text to search for | 
-| 6 | script_step_search_value | String.Calc | beta | Find Script Step | Calculation is evaluated | 
-| 6 | url | String | beta | Open URL |  | 
-| 6 | window_name | String | beta | Select Window |  | 
+| 5 | fmide_debug | Boolean | beta |  | If true, shows a dialog for debugging  | 
+| 6 | […] | Array | beta | - | An array of actions | 
+| 6 | action | Object | beta | - | A single action objet | 
+| 6 | action_name | String | beta | - | The name of a single action | 
+| 6 | actions | Object | beta | - | An actions object (containing an array of actions) | 
+| 7 | curl_options | String | beta | Insert from URL |  | 
+| 7 | fmxmlsnippet | String | beta | Set Clipboard Objects |  | 
+| 7 | fmxmlsnippet_value | String.Calc | beta | Set Clipboard Objects |  | 
+| 7 | message | String | beta | Show Custom Dialog |  | 
+| 7 | message_value | String | beta | Show Custom Dialog |  | 
+| 7 | script_step_search | String | beta | Find Script Step | Text to search for | 
+| 7 | script_step_search_value | String.Calc | beta | Find Script Step | Calculation is evaluated | 
+| 7 | url | String | beta | Open URL |  | 
+| 7 | window_name | String | beta | Select Window |  | 
 
 [^1]:This page was generated semi-automatically from the fmIDE master file. Please do not edit manually!
