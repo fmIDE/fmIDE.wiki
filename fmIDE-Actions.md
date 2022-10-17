@@ -64,6 +64,8 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 ## Found Sets
 
+- [Show All Records](#show-all-records)
+
 ## Windows
 
 ## Open / Manage Actions
@@ -600,6 +602,12 @@ Performs the equivalent script step.
 `target` and `value` are evaluated to get the final value.
 
 Note: Script variables do not survive a hiatus.
+
+## Show All Records
+
+`Show All Records`
+
+Performs the equivalent script step.
 
 ## Show Custom Dialog
 
