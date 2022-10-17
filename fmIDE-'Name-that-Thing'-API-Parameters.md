@@ -23,6 +23,30 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 - `idea` - not implemented but something to work towards
 - `dream` - not implemented, maybe never, maybe one day if the world changes
 
+## Types of thing
+
+fmIDE currently recognises the following object types
+
+- `account`
+- `base_table`
+- `custom_function`
+- `custom_menu`
+- `custom_menu_item`
+- `custom_menu_set`
+- `external_data_source`
+- `extended_privilege`
+- `field`
+- `layout`
+- `layout_field`
+- `object`
+- `privilege_set`
+- `script`
+- `script_step`
+- `table`
+- `theme`
+- `value_list`
+- `window`
+
 ## Parameters
 
 
@@ -115,7 +139,9 @@ The following table shows the parameters for the [fmIDE 'Name that Thing' API](f
 | 5 | action | Object | beta | - | A single action objet | 
 | 5 | action_name | String | beta | - | The name of a single action | 
 | 5 | actions | Object | beta | - | An actions object (containing an array of actions) | 
-| 6 | curl_options | string | beta | Insert from URL |  | 
+| 6 | curl_options | String | beta | Insert from URL |  | 
+| 6 | fmxmlsnippet | String | beta | Set Clipboard Objects |  | 
+| 6 | fmxmlsnippet_value | String.Calc | beta | Set Clipboard Objects |  | 
 | 6 | message | String | beta | Show Custom Dialog |  | 
 | 6 | message_value | String | beta | Show Custom Dialog |  | 
 | 6 | script_step_search | String | beta | Find Script Step | Text to search for | 
