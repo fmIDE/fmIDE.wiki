@@ -4,6 +4,26 @@ fmIDE integrates your FileMaker solutions with the tools you use in your develop
 
 This page lists tools which integrate with fmIDE (via the [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API))
 
+
+
+## BaseElements (unofficial integration script)
+
+![BaseElements Logo](https://baseelements.com/wp-content/uploads/2016/05/logo_BaseElements.png)
+
+[BaseElements](https://baseelements.com/) is a FileMaker Analysis tool from [Goya](https://goya.com.au/) in Australia
+
+MrWatson is in the process of writing an unofficial [integration script for BaseElements](https://github.com/fmIDE/Script-fmIDE-Go-to-Thing-from-BaseElements), which can jump from the record you are viewing in BaseElements to that thing in FileMaker.  (More information coming very soon)
+
+
+## CrossCheck™ (unofficial integration script)
+
+![CrossCheck™ Logo](http://www.fm-crosscheck.com/Home_files/CrossCheck_Logo.jpg)
+
+[CrossCheck™](http://www.fm-crosscheck.com/Home.html) is a FileMaker Analysis tool from [[x] Cross Solution](http://www.fm-crosscheck.com/About_Us.html) in Germany
+
+MrWatson has written an unofficial [integration script for CrossCheck™](https://github.com/fmIDE/Script-fmIDE-Go-to-Thing-from-CrossCheck), which can jump from the record you are viewing in CrossCheck to that thing in FileMaker.  (More information coming very soon)
+
+
 ## MrWatson's tools
 
 fmIDE works well together with [MrWatson's tools](http://mrwatson.de).
@@ -56,9 +76,3 @@ fmAutoMate is an extension to your FileMaker IDE, which provides
 
 fmAutoMate is a separate tool to [fmWorkMate](#fmworkmate). Download the [latest release of fmAutoMate from GitHub](https://github.com/mrwatson-de/fmAutoMate/releases/)
 
-
-## CrossCheck™ (unofficial integration)
-
-[CrossCheck™](http://www.fm-crosscheck.com/Home.html) is a FileMaker Analysis tool from [[x] Cross Solution](http://www.fm-crosscheck.com/About_Us.html) in Germany
-
-MrWatson has written an unofficial integration script. (More information coming very soon)
