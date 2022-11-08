@@ -1,4 +1,4 @@
-The `fmIDE: Go to Thing` Script simply defines variables, like $script_name, $account_name, of the thing which is currently in focus, and then build and open an appropriate fmp url.
+The `fmIDE-Go to Thing` Script simply defines variables, like $script_name, $account_name, of the thing which is currently in focus, and then build and open an appropriate fmp(/claris) url.
 
 When the script is run it jumps to exactly the thing in FileMaker which is currently in focus in the tool!
 
