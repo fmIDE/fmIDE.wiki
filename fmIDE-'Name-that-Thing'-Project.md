@@ -78,4 +78,4 @@ That's it!
 
 And since I have made an example script for Cross Check & BaseElements - the ground work is done for you, so you  
 
-See [`fmIDE-Go to Thing` Script]('fmIDE-Go-to-Thing'-Script)
+See [`fmIDE-Go to Thing` Script](fmIDE-Go-to-Thing-Script)
