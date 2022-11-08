@@ -7,7 +7,7 @@ The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) aims to
 
 # Calling all FileMaker toolmakers!
 
-I am presenting a new tool this weekend on Sat. 8th October 2022 at the [fmguru FileMaker Week Conference](https://www.mettilealialtuosviluppofilemaker.com/en/) in Rome - and this tool is really for you guys!
+I presented a new tool on Sat. 8th October 2022 at the [fmguru FileMaker Week Conference](https://www.mettilealialtuosviluppofilemaker.com/en/) in Rome - and this tool is really for you guys!
 
 I have a question:
 
