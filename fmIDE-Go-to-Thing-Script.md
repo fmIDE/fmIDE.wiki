@@ -10,9 +10,7 @@ See the following projects for current versions of the `fmIDE-Go to Thing` Scrip
 
 # How does the script work?
 
-Based on the CrossCheck Script…
-
-The script has five parts
+The script has five parts (Note: Example code is based on the CrossCheck Script)
 
 1. Parameters
 
