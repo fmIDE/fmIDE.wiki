@@ -48,6 +48,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 - [Go to Layout Field](#go-to-layout-field)
 - [Go to Original Layout](#go-to-original-layout)
 - [Go to Object](#go-to-object)
+- [Go to Table Occurrence](#go-to-table-occurrence)
 - [Enter Browse Mode](#enter-browse-mode)
 - [Enter Layout Mode](#enter-layout-mode)
 - [Enter Find Mode](#enter-layout-mode)
@@ -252,7 +253,7 @@ If no callback script is present, then the layout with the same name as the `Tab
 
 `Go to Base Table ( base_table_name, table_name )`
 
-Opens the `Base Table` in the `Database Management` dialog.
+Opens the `Database Management` dialog in the context of the `Base Table` and remembers the base-table name.
 
 This is achieved by
 
@@ -263,49 +264,49 @@ This is achieved by
 
 `Go to Custom Function ( custom_function_name )`
 
-Opens the Manage Custom Functions dialog, and goes to (tries to go to) the named custom function.
+Opens the `Manage Custom Functions` dialog, and remembers the name.
 
 ## Go to Custom Menu
 
 `Go to Custom Menu ( custom_menu_name )`
 
-Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu.
+Opens the `Manage Custom Menus` dialog, and remembers the name / goes to (tries to go to) the named custom menu.
 
 ## Go to Custom Menu Item
 
 `Go to Custom Menu Item ( custom_menu_name, custom_menu_item_name )`
 
-Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu item.
+Opens the `Manage Custom Menus dialog`, and remembers the name / goes to (tries to go to) the named custom menu item.
 
 ## Go to Custom Menu Set
 
 `Go to Custom Menu Set ( custom_menu_set_name )`
 
-Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu set.
+Opens the `Manage Custom Menus` dialog, and remembers the name / goes to (tries to go to) the named custom menu set.
 
 ## Go to External Data Source
 
 `Go to External Data Source ( external_data_source_name )`
 
-Opens the Manage Custom Menus dialog, and goes to (tries to go to) the named custom menu set.
+Opens the Manage Custom Menus dialog, and remembers the name / goes to (tries to go to) the named custom menu set.
 
 ## Go to Extended Privilege
 
 `Go to Extended Privilege ( extended_privilege_name )`
 
-Opens the Manage Security dialog, and goes to (tries to go to) the named extended privilege.
+Opens the Manage Security dialog, and remembers the name / goes to (tries to go to) the named extended privilege.
 
 ## Go to Layout
 
 `Go to Layout ( by, layout_name, layout_number, layout_id )`
 
-Goes to the named (or otherwise identified) layout.
+Performs the equivalent script step.
 
 ## Go to Layout Field
 
-`Go to Layout Field ( layout_field_name )`
+`Go to Layout Field ( layout_field_name, layout_name )`
 
-Under construction.
+Goes to the named layout field on the current/specified layout.
 
 ## Go to Next Field
 
@@ -341,6 +342,8 @@ Performs the equivalent script step.
 
 `Go to Privilege Set ( privilege_set_name ) `
 
+Opens the `Manage Security` dialog, and remembers the name.
+
 ## Go to Record/Request/Page
 
 `Go to Record/Request/Page ( record, exit_after_last )`
@@ -351,23 +354,37 @@ Performs the equivalent script step.
 
 `Go to Script ( script_name, script_name_stub, script_step_number, script_step_number_to )`
 
+Opens the script in the script workspace, and selects line(s).
+
 ## Go to Script Step
 
-`Go to Script Step`
+`Go to Script Step ( script_step_number, script_step_number_to, script_name, script_name_stub )`
+
+Selects line(s) in the current/specified script in the script workspace.
 
 ## Go to Table
 
-`Go to Table`
+`Go to Table ( table_name )`
 
-See Go to Base Table (FIXME)
+Opens the `Manage Database` dialog, and remembers the name.
+
+## Go to Table Occurrence
+
+`Go to Table Occurrence ( t_o_name )`
+
+Opens the `Manage Database` dialog, and remembers the name.
 
 ## Go to Theme
 
 `Go to Theme ( theme_name )`
 
+Performs an `Open Manage Themes` step and remembers the name.
+
 ## Go to Value List
 
 `Go to Value List ( value_list_name )`
+
+Performs an `Open Manage Value Lists` step and remembers the name.
 
 ## Halt Script
 
@@ -378,6 +395,8 @@ Performs the equivalent script step.
 ## Hello
 
 `Hello`
+
+Shows a 'Hello' dialog. Good for testing.
 
 ## If
 
@@ -426,11 +445,23 @@ Performs the equivalent script step.
 
 Opens the custom functions dialog.
 
+Note:
+
+- Since there is no script step for custom functions, this action is implemented using MBS menu-clicking.
+- Since the menu item is grayed out - even during a script pause! - this action uses a **Hiatus**
+  - A Hiatus (or Script continuation) is where fmIDE magically halts the script for a moment, before continuing exactly where it left off. [**More todo**]
+
 ## Open Manage Custom Menus
 
 `Open Manage Custom Menus`
 
 Opens the Custom Menus dialog.
+
+Note:
+
+- Since there is no script step for custom menus, this action is implemented using MBS menu-clicking.
+- Since the menu item is grayed out - even during a script pause! - this action uses a **Hiatus**
+  - A Hiatus (or Script continuation) is where fmIDE magically halts the script for a moment, before continuing exactly where it left off. [**More todo**]
 
 ## Open Manage External Data Sources
 
@@ -514,9 +545,7 @@ Enters layout mode and pastes.
 
 `Pause ( indefinitely, seconds, hiatus )`
 
-Similar to the Pause/Resume Script step, but extends the functionality by introducing a hiatus.
-
-Note: A `hiatus` is a small interruption of the process.
+Similar to the Pause/Resume Script step, but extends the functionality by introducing an option [hiatus](fmide-Hiatus) (= a small interruption of the process.)
 
 If `hiatus` is false or not present
 
@@ -524,17 +553,11 @@ If `hiatus` is false or not present
 
 otherwise, if `hiatus` is true
 
-- Performs a hiatus.
+- Performs a [hiatus](fmide-Hiatus), which causes the script to halt and restart after the given number of `seconds`.
 
-**Hiatus is [IN DEVELOPMENT]**
-
-
-
-- Causes the script to halt and start again after the given number of `seconds`.
-  - A hiatus is necessary to free up the GUI for automated GUI interactions
-  - 
-Note: A method of continuing from an indefinate hiatus has not yet been implemented and is thus not currently supported
-
+Note:
+- A hiatus is necessary to free up the GUI for automated GUI interactions
+- A method of continuing from an indefinate hiatus has not yet been implemented and thus an indefinate hiatus is not currently supported
 
 
 ## Perform Find
