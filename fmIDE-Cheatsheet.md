@@ -78,8 +78,8 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Mac + MBS |  | ⌘⌥C | Copy MBS-styled text |
 | Mac + MBS |  | ⌘F | Find |
 | Mac + MBS |  | ⌘F + Enter | Find Again |
-| Mac + MBS |  | ⌘] | Indent selected text |
-| Mac + MBS |  | ⌘[ | Outdent selected text |
+| Mac + MBS |  | ⌘] (DE=⌥⌘5)| Indent selected text |
+| Mac + MBS |  | ⌘[ (DE=⌥⌘6 )| Outdent selected text |
 
 ## Debugger
 
