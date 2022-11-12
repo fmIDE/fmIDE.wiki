@@ -608,6 +608,16 @@ Performs a Set Variable or a Set Field, depending on the type of `target`.
 
 Note: Script variables do not survive a hiatus.
 
+
+
+JSON only: `Set.${$}«variable-name»`
+
+In JSON you can use the target variable name as key. 
+
+JSON only: `Set.«table»::«field»`
+
+In JSON you can use the target table::field name as key. 
+
 ## Set Field
 
 `Set Field ( target, value )`
