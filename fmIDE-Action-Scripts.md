@@ -1,3 +1,7 @@
+fmIDE processes [fmIDE Actions](fmIDE-Actions).
+
+An fmIDE Action Script is simply a list of fmIDE Actions. 
+
 There are several ways to pass [fmIDE Actions](fmIDE-Actions) to fmIDE.
 
 - trigger an action by just passing a thing name (see [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
