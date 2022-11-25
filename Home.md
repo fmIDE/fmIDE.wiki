@@ -90,6 +90,21 @@ fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and 
        - In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
        - If you are not happy with activating fmp urls, that's ok. It is also possible to use fmIDE with simple script calls … *just not so much fun!* 
 
+# Installing the fmIDE > Retype Keyboard Buffer Service
+
+fmIDE uses an automater service (typically triggered by the F12 key) to retype the name of the entry you are looking for in a list dialog.
+
+1. Install the service:
+   - Double click the `fmIDE > Retype Keyboard Buffer.workflow` file.
+   - Choose `Install` to install the Quick Action / Service.
+2. Setup the keyboard shortcut:
+   - Open System Settings from the Apple Menu.
+   - Choose `Keyboard`
+   - Swap to the `Shortcuts` tab
+   - Select `Services`
+   - Scroll down until you find the `fmIDE > Retype Keyboard Buffer` service.
+   - Click `Add Shortcut`and press `F12` (or whichever key you'd like to use)
+
 # Customising fmIDE
 
 fmIDE gets to the (base-)table you desire, by first going to the equivalent `base-layout`. This assures that the Database Dialog opens in the correct table.
@@ -145,7 +160,9 @@ This section is under construction!
 
 ---
 
-[^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub. To open the url…
+[^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub.
+
+To open the url…
 
 - If you have `fmAutoMate` and have installed `fmAutoMate Services`
     1. Select the url
