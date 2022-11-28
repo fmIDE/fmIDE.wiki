@@ -1,6 +1,6 @@
-The `fmIDE-Go to Thing` Script simply defines variables, like $script_name, $account_name, of the thing which is currently in focus, and then builds and opens an appropriate fmp(/claris) url to pass the info to fmIDE.
+The `fmIDE-Go to Thing` Script is the gateway from your favourite FileMaker analysis tool directly into your FileMaker development environment. Just run the script - or press the shortcut key - to jump from the current record in the tool to that thing in your database in FileMaker.
 
-When the script is run it jumps to exactly the thing in FileMaker which is currently in focus in the tool!
+The script simply defines variables, like $script_name, $account_name, of the thing which is currently in focus, and then builds and opens an appropriate fmp(/claris) url to pass the info to fmIDE.
 
 See the following projects for current versions of the `fmIDE-Go to Thing` Script.
 
