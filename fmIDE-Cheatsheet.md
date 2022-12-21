@@ -55,7 +55,8 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Mac + MBS |  | ⌘F | Find in script step text |
 | Mac + MBS |  | ⌘F then Enter | Find again in script step text |
 | Mac + MBS |  | ⌘G or ⌘L| Go to line in script steps |
-| Mac + MBS | script step  | Click ⌄ right of line number| Toggle code block |
+| Mac + MBS | script step  | Click `⌄` right of line number| Toggle code block (section) |
+| Mac + MBS | script step  | ⌥+Click `⌄` right of line number| Toggle code block (entire block) |
 | Mac + MBS | script step  | Right-click| See a context Menu of MBS functions |
 ||
 | **fmAutoMate + Mac + MBS**
