@@ -89,11 +89,11 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | ------------------- | --------------- | ------------- | ----------- |
 | **Mac**
 | Mac |  | <kbd>F5</kbd> | Step Over |
+| Mac |  | <kbd><kbd>⇧</kbd><kbd>⌘</kbd>F5</kbd> | Set Next Step |
 | Mac |  | <kbd>F6</kbd> | Step Into |
 | Mac |  | <kbd>F7</kbd> | Step Out |
-| Mac |  | <kbd><kbd>⌥</kbd>F8</kbd> | Continue |
 | Mac |  | <kbd><kbd>⌘</kbd>F8</kbd> | Halt Script |
-| Mac |  | <kbd><kbd>⇧</kbd><kbd>⌘</kbd>F5</kbd> | Set Next Step |
+| Mac |  | <kbd><kbd>⌥</kbd>F8</kbd> | Continue |
 | Mac |  | <kbd><kbd>⌘</kbd>F9</kbd> | Set Breakpoint |
 | Mac |  | <kbd><kbd>⇧</kbd><kbd>⌘</kbd>F9</kbd> | Remove Breakpoint |
 | Mac |  | <kbd><kbd>⌘</kbd>F10</kbd> | Edit Script |
