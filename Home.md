@@ -7,14 +7,6 @@ fmIDE is a FileMaker module to make integration of your FileMaker database into 
 
 ---
 
-**Calling all FileMaker Tool developers!**
-
-Let's make fmIDE work around the world!
-
-The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
-
----
-
 # Welcome to the fmIDE wiki!
 
 
@@ -64,10 +56,40 @@ fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and 
 - fmIDE is for FileMaker Developers who develop FileMaker Databases
 - fmIDE is built [by FileMaker Developers](fmIDE-Credits) [for FileMaker Developers](fmIDE-Users)
 
-# Show it to me!
+# Impress me!
 
-(coming)
+## Use Case: Bug report to bug eradication in a fraction of the time:
+
+- Do you use an analysis tool?
+- Does it tell you that you have a mistake in some step in some script in some file of your solution?
+- And when it does, how long do you need to get there, and fix it (and tick it off, and move on to the next bug)?
+  1. Locate the bug
+     1. Switch from tool to FileMaker
+     2. Select window of file
+     3. Open the Script Workspace
+     4. Locate the Script
+     5. Open script and scroll to the line
+  2. Fix the bug
+     1. Edit, delete or replace the step
+     2. Save the Script
+  3. Move on to next bug
+     1. Return to analysis tool
+     2. Mark the last bug as finished
+     3. Move to next bug
+  4. Repeat from 1.
+
+With fmIDE …
+(more coming)
 
 # Installing fmIDE
 
 Follow the instructions on the [fmIDE Installation and Setup](About-fmIDE-Installation-and-Setup) page.
+
+---
+
+**Calling all FileMaker Tool developers!**
+
+Let's make fmIDE work around the world!
+
+The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
+
