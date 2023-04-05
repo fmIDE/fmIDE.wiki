@@ -55,30 +55,78 @@ fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and 
 
 - fmIDE is for FileMaker Developers who develop FileMaker Databases
 - fmIDE is built [by FileMaker Developers](fmIDE-Credits) [for FileMaker Developers](fmIDE-Users)
+- fmIDE is for Mac Users
 
 # Impress me!
 
-## Use Case: Bug report to bug eradication in a fraction of the time:
+Here are some impressive improvements to FileMaker Development Environment processes:
+
+## Use Case: Industrial Bug Eradication
+
+[From bug report to bug eradication in a fraction of the time]
 
 - Do you use an analysis tool?
-- Does it tell you that you have a mistake in some step in some script in some file of your solution?
+- Does the error report tell you that you have (loads of) mistakes - in some step in some script in some file of your solution?
 - And when it does, how long do you need to get there, and fix it (and tick it off, and move on to the next bug)?
-  1. Locate the bug
-     1. Switch from tool to FileMaker
-     2. Select window of file
-     3. Open the Script Workspace
-     4. Locate the Script
-     5. Open script and scroll to the line
-  2. Fix the bug
-     1. Edit, delete or replace the step
-     2. Save the Script
-  3. Move on to next bug
-     1. Return to analysis tool
-     2. Mark the last bug as finished
-     3. Move to next bug
-  4. Repeat from 1.
 
-With fmIDE …
+These are the steps I *used to* take:
+
+  1. Internalise the bug (or in other words read and remember - or note down - or copy - the bug details)
+     1. the file name
+        - read it
+     2. the script name
+        - remember it, or copy it (=better if you have many and similar script names) 
+     3. the script step number
+        - remember it
+  2. Locate the bug
+     1. Switch from tool to FileMaker
+     2. Select the file from the window menu
+     3. Open the Script Workspace
+     4. Locate the script
+        - by scrolling (good luck!)
+        - by typing or pasting the script name into the search box
+     5. Open script and scroll to the line
+  3. Fix the bug
+     1. Edit, delete or replace the step
+        - In cases where you need to paste a fixed step,…
+          - you are often hampered by the need to copy and paste to find the script name quick
+          - so you may need to keep a fixed script open to copy the fixed code from
+     2. Save the Script
+  4. Move on to next bug
+     1. Return to the analysis tool
+        - …
+     2. Mark the last bug as finished
+        - …
+     3. Move on to next bug
+        - …
+     4. Repeat from the beginning
+
+😳 Phew! That is a lot of steps!
+
+These days…
+
+- with an installed and setup fmIDE (inc. plugins)
+- with a prepared analysis tool
+  - here I am using a modified CrossCheck, but BaseElements is similar
+- and with a further little help from fmAutoMate
+
+…I need a fraction of the steps:
+
+  1. No need to internalise the bug! (You don't need to even look)
+  2. Just run the `fmIDE-Go to Thing` script (or *press ⌘⇧M*) to locate the bug
+  3. Fix the bug (sorry, I can't do that for you)
+     1. Edit, delete or replace the step
+        - however, since you no longer need the clipboard for remembering the script name, it is free to be used for pasting the corrected code
+     2. Save the Script
+  4. Move on to next bug
+     1. Just *press ⌃⇧2* to return to the analysis tool window (that's fmAutoMate's `go to window 2` key)
+     2. Run the `fmIDE-OK and Next` script (or *press ⌘⇧K*) to…
+        - mark the last bug as finished
+        - move on to next bug
+        - *and locate it*, so you are ready to fix the next bug (*already at step 3!*)
+
+😎 Now that is cool!
+
 (more coming)
 
 # Installing fmIDE
