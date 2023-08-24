@@ -54,7 +54,7 @@ If you are calling fmIDE via fmp url, it is even easier! Just define a *variable
 
 For example, if your file is called `fmguru`:
 
-`fmp://$/fmguru?script=fmIDE&$script_name=Hello"}` → Goes to the `Hello` script
+`fmp://$/fmguru?script=fmIDE&$script_name=Hello` → Goes to the `Hello` script
 
 `fmp://$/fmguru?script=fmIDE&$layout_name=Examples%20List` → Goes to the `Examples List` layout
 
