@@ -57,6 +57,20 @@ fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and 
 - fmIDE is built [by FileMaker Developers](fmIDE-Credits) [for FileMaker Developers](fmIDE-Users)
 - fmIDE is for Mac Users
 
+# Installing fmIDE
+
+Follow the instructions on the [fmIDE Installation and Setup](About-fmIDE-Installation-and-Setup) page.
+
+---
+
+# Calling all FileMaker Tool developers!
+
+Let's make fmIDE work around the world!
+
+The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
+
+---
+
 # Impress me!
 
 Here are some impressive improvements to FileMaker Development Environment processes:
@@ -128,16 +142,3 @@ These days…
 😎 Now that is cool!
 
 (more coming)
-
-# Installing fmIDE
-
-Follow the instructions on the [fmIDE Installation and Setup](About-fmIDE-Installation-and-Setup) page.
-
----
-
-**Calling all FileMaker Tool developers!**
-
-Let's make fmIDE work around the world!
-
-The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
-
