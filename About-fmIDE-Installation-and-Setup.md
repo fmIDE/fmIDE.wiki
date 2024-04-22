@@ -9,29 +9,40 @@
 
 # Installing fmIDE
 
+fmIDE needs to be installed into each FileMaker file you want to magically access, but since it needs to be tweaked to your 
+layout naming conventions it pays to first install it to one file of your solution and tweak it before copying it to all files of your solution.
+
 1. Check the [System Requirements](#system-requirements)
 2. Download
    - Download the [latest version of fmIDE](https://github.com/fmIDE/fmIDE/releases)
-   - and open the fmIDE.fmp12 file in FileMaker
-3. Copy
+   - and open the fmIDE.fmp12 demo file in FileMaker
+3. Copy & Paste
    - Open the Script Workspace
-   - Copy the `fmIDE Module` folder - or just the `fmIDE` script, if you want a minimal footprint.
-4. Prime, Paste & Permit
-   - Prime:
-     - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
-     - You'll need to prime the database by [customising the fmIDE Interface Callback Scripts](#customising-fmide)
-   - Paste:
-     - In each database file of your solution…
-       - Paste the code into the Script Workspace
-   - Permit:
-     - In each database file of your solution grant `[FullAccess]` users permission to run scripts via fmp urls:
-       - Open `Security > Advanced > Extended Privileges` 
-       - choose the `fmurlscript` extended privilege
-       - check the [FullAccess] privilige set
-       - Select [X] On for the [Full Access] Privilege Set
-     - Note:
-       - In fm19.5.2 or greater, due to the heightened security measures, you will also have to allow fmpurls from that source, when the first fmpurl is received from an external tool/page.
-       - If you are not happy with activating fmp urls, that's ok. It is also possible to use fmIDE with simple script calls … *just not so much fun!* 
+   - Copy the `fmIDE Module` folder 
+   - Paste the folder into the Script Workspace of your chosen solution file.
+
+That's enough to use 80% of fmIDE functionality! Try this from another file:
+
+```
+Perform Script [ from List “fmIDE“ from file ”YourFile” ; JSONSetElement( "" ; "script_name" ; "YourScript" ; JSONString)]
+```
+
+```
+Perform Script [ “fmIDE“ from file ”YourFile” ; JSONSetElement( "" ; "layout_name" ; "YourScript" ; JSONString)]
+```
+
+4. Permit fmpurls
+   - fmIDE uses fmpurls to let your developer environment speak to your FileMaker files
+   - In the file's security grant permission to run scripts via fmp url to your `[FullAccess]` privelege set
+     - Open `Security > Advanced > Extended Privileges` 
+     - choose the `fmurlscript` extended privilege
+     - check the [FullAccess] privilige set
+     - Select [X] On for the [Full Access] Privilege Set
+   - Note: If you are not happy with activating fmp urls, that's ok. It is also possible to use fmIDE with simple script calls … *just not so much fun!* 
+
+5. Prime:
+   - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
+   - You'll need to prime the database by [customising the fmIDE Interface Callback Scripts](#customising-fmide)
 
 # Installing the fmIDE > Retype Keyboard Buffer Service
 
