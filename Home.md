@@ -7,14 +7,6 @@ fmIDE is a FileMaker module to make integration of your FileMaker database into 
 
 ---
 
-**Calling all FileMaker Tool developers!**
-
-Let's make fmIDE work around the world!
-
-The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
-
----
-
 # Welcome to the fmIDE wiki!
 
 
@@ -64,123 +56,93 @@ fmIDE builds on top of FileMaker development steps (Open Manage…, etc.) **and 
 
 - fmIDE is for FileMaker Developers who develop FileMaker Databases
 - fmIDE is built [by FileMaker Developers](fmIDE-Credits) [for FileMaker Developers](fmIDE-Users)
+- fmIDE is for Mac Users
 
 # Installing fmIDE
 
 fmIDE needs to be installed into each FileMaker file you want to magically access, but since it needs to be tweaked to your 
 layout naming conventions it pays to first install it to one file of your solution and tweak it before copying it to all files of your solution.
 
-1. Check the [System Requirements](#system-requirements)
-2. Download
-   - Download the [latest version of fmIDE](https://github.com/fmIDE/fmIDE/releases)
-   - and open the fmIDE.fmp12 demo file in FileMaker
-3. Copy & Paste
-   - Open the Script Workspace
-   - Copy the `fmIDE Module` folder 
-   - Paste the folder into the Script Workspace of your chosen solution file.
-
-That's enough to use 80% of fmIDE functionality! Try this from another file:
-
-```
-Perform Script [ from List “fmIDE“ from file ”YourFile” ; JSONSetElement( "" ; "script_name" ; "YourScript" ; JSONString)]
-```
-
-```
-Perform Script [ “fmIDE“ from file ”YourFile” ; JSONSetElement( "" ; "layout_name" ; "YourScript" ; JSONString)]
-```
-
-4. Permit fmpurls
-   - fmIDE uses fmpurls to let your developer environment speak to your FileMaker files
-   - In the file's security grant permission to run scripts via fmp url to your `[FullAccess]` privelege set
-     - Open `Security > Advanced > Extended Privileges` 
-     - choose the `fmurlscript` extended privilege
-     - check the [FullAccess] privilige set
-     - Select [X] On for the [Full Access] Privilege Set
-   - Note: If you are not happy with activating fmp urls, that's ok. It is also possible to use fmIDE with simple script calls … *just not so much fun!* 
-
-5. Prime:
-   - If your database's P.T.O.-names, base-table-names and base-layout-names differ from each other
-   - You'll need to prime the database by [customising the fmIDE Interface Callback Scripts](#customising-fmide)
-   
-# Installing the fmIDE > Retype Keyboard Buffer Service
-
-fmIDE uses an automater service (typically triggered by the F12 key) to retype the name of the entry you are looking for in a list dialog.
-
-1. Install the service:
-   - Double click the `fmIDE > Retype Keyboard Buffer.workflow` file.
-   - Choose `Install` to install the Quick Action / Service.
-2. Setup the keyboard shortcut:
-   - Open System Settings from the Apple Menu.
-   - Choose `Keyboard`
-   - Swap to the `Shortcuts` tab
-   - Select `Services`
-   - Scroll down until you find the `fmIDE > Retype Keyboard Buffer` service.
-   - Click `Add Shortcut`and press `F12` (or whichever key you'd like to use)
-
-# Customising fmIDE
-
-fmIDE gets to the (base-)table you desire, by first going to the equivalent `base-layout`. This assures that the Database Dialog opens in the correct table.
-
-To make this work, you need to 
-
-1. have/create one `base-layout` for each `base-table` in the database file
-2. if necessary, customise the fmIDE Callback API script(s) to match base layout to base table 
-   - Note:
-     - Do this step, only if your base layouts are named differently to your PTOs (primary table occurrences)
-     - If there is an identically named layout for each table in your solution, you can skip this section entirely
-   - Copy & Paste the fmIDE Callback API script folder to your first file
-   - Edit the scripts, so they return the data for your DB
-   - Change the `fmIDE.GetBaseLayoutName` script to return the correct `layout_name`.
-     - This is usually just a case of setting the `$layout_name_prefix` to match the prefix you use
-  - The `fmIDE.GetBaseLayoutName` script is currently not used
-     - however, **watch this space**
-3. Copy & Paste the now customised fmIDE Callback API script folder to each file
-
-
-# Saying Hello to fmIDE
-
-Once you have the fmIDE file open in FileMaker, try opening these urls[^1]:
-
-[Run the `Hello` script](fmp://$/fmIDE?script=Hello) in the fmIDE demo file:
-
-    fmp://$/fmIDE?script=Hello
-
-=> If that worked, your fmp-url permissions are ok!
-
-[Edit the `Hello` script](fmp://$/fmIDE?script=fmIDE&$script_name=Hello) using the `fmIDE 'name that thing' API`:
-
-    fmp://$/fmIDE?script=fmIDE&$script_name=Hello
-
-=> and, if that worked, congratulations, you are at the start of a very exciting journey!
-
-# System Requirements
-
-This section is under construction!
-
-- Operating System
-  - fmIDE has been made on a Mac
-  - It is planned to work on Windows (at least in part), but has not yet been tested (please help!)
-
-- FileMaker Version
-  - fmIDE has been made in fm19 and uses While
-  - Lower limit needs to be tested
-
-- Plugins
-  - fmIDE uses MBS Plugin profusely.
-  - Need to test (& document) if anything works at all with no MBS Plugin, and if yes, then what.
-
+Follow the instructions on the [fmIDE Installation and Setup](About-fmIDE-Installation-and-Setup) page.
 
 ---
 
-[^1]:Note: fmp-urls are sadly not supported in (freemium) GitHub.
+# Calling all FileMaker Tool developers!
 
-To open the url…
+Let's make fmIDE work around the world!
 
-- If you have `fmAutoMate` and have installed `fmAutoMate Services`
-    1. Select the url
-    2. Right click
-    3. Select `fmAutoMate > Open URL`
+The [fmIDE 'Name that thing' Project](fmIDE-'Name-that-Thing'-Project) is for you! 👀 Please take a look!
 
-    ![fmAutoMate > Open URL](images/fmautomate-open-u-r-l-sm.png)
-- otherwise copy+paste the urls to your browser's address line
-- Maybe later, we can upgrade, or get a project started to create a Chrome extension to add links to fmp urls?
+---
+
+# Impress me!
+
+Here are some impressive improvements to FileMaker Development Environment processes:
+
+## Use Case: Industrial Bug Eradication
+
+[From bug report to bug eradication in a fraction of the time]
+
+- Do you use an analysis tool?
+- Does the error report tell you that you have (loads of) mistakes - in some step in some script in some file of your solution?
+- And when it does, how long do you need to get there, and fix it (and tick it off, and move on to the next bug)?
+
+These are the steps I *used to* take:
+
+  1. Internalise the bug (or in other words read and remember - or note down - or copy - the bug details)
+     1. the file name
+        - read it
+     2. the script name
+        - remember it, or copy it (=better if you have many and similar script names) 
+     3. the script step number
+        - remember it
+  2. Locate the bug
+     1. Switch from tool to FileMaker
+     2. Select the file from the window menu
+     3. Open the Script Workspace
+     4. Locate the script
+        - by scrolling (good luck!)
+        - by typing or pasting the script name into the search box
+     5. Open script and scroll to the line
+  3. Fix the bug
+     1. Edit, delete or replace the step
+        - In cases where you need to paste a fixed step,…
+          - you are often hampered by the need to copy and paste to find the script name quick
+          - so you may need to keep a fixed script open to copy the fixed code from
+     2. Save the Script
+  4. Move on to next bug
+     1. Return to the analysis tool
+        - …
+     2. Mark the last bug as finished
+        - …
+     3. Move on to next bug
+        - …
+     4. Repeat from the beginning
+
+😳 Phew! That is a lot of steps!
+
+These days…
+
+- with an installed and setup fmIDE (inc. plugins)
+- with a prepared analysis tool
+  - here I am using a modified CrossCheck, but BaseElements is similar
+- and with a further little help from fmAutoMate
+
+…I need a fraction of the steps:
+
+  1. No need to internalise the bug! (You don't need to even look)
+  2. Just run the `fmIDE-Go to Thing` script (or *press ⌘⇧M*) to locate the bug
+  3. Fix the bug (sorry, I can't do that for you)
+     1. Edit, delete or replace the step
+        - however, since you no longer need the clipboard for remembering the script name, it is free to be used for pasting the corrected code
+     2. Save the Script
+  4. Move on to next bug
+     1. Just *press ⌃⇧2* to return to the analysis tool window (that's fmAutoMate's `go to window 2` key)
+     2. Run the `fmIDE-OK and Next` script (or *press ⌘⇧K*) to…
+        - mark the last bug as finished
+        - move on to next bug
+        - *and locate it*, so you are ready to fix the next bug (*already at step 3!*)
+
+😎 Now that is cool!
+
+(more coming)
