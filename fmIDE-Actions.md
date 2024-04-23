@@ -125,12 +125,13 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 ## Miscellaneous Actions
 
 - [Show Custom Dialog](#show-custom-dialog)
-- [Store Keyboard Buffer](#store-keyboard-buffer)
 
 ## fmIDE Actions
 
-- [Get Version](#get-version)
 - [Get Resource](#get-resource)
+- [Get Version](#get-version)
+- [Store Keyboard Buffer](#store-keyboard-buffer)
+
 ---
 # Actions A-Z
 
