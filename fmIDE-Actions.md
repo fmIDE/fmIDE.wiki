@@ -23,10 +23,22 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 # Structured Action List
 
+- [Control Actions](#control-actions)
+- [Navigation Actions](#navigation-actions)
+- [Field Actions](#field-actions)
+- [Record Actions](#record-actions)
+- [Found Set Actions](#found-set-actions)
+- [Windows Actions](#windows-actions)
+- [Open / Manage Actions](#open--manage-actions)
+- [Script Workspace Actions](#script-workspace-actions)
+- [Metadata Actions](#metadata-actions)
+- [Clipboard Actions](#clipboard-actions)
+- [Miscellaneous Actions](#miscellaneous-actions)
+- [fmIDE Actions](#fmide-actions)
+
 ## Control Actions
 
 - [#](#-comment)
-- [Perform Script](#perform-script)
 - [Perform Script](#perform-script)
 - [Halt Script](#halt-script)
 - [Pause](#pause)
@@ -40,7 +52,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 - [Set](#set)
 - [Set Variable](#set-variable)
 
-## Navigation
+## Navigation Actions
 
 - [Close Popover](#close-popover)
 - [Go to Base Layout](#go-to-base-layout)
@@ -63,11 +75,14 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 - [Go to Record/Request/Page](#go-to-recordrequestpage)
 
-## Found Sets
+## Found Set Actions
 
 - [Show All Records](#show-all-records)
+- [Perform Find](#perform-find)
+- [Constrain Found Set](#constrain-found-set)
+- [Extend Found Set](#extend-found-set)
 
-## Windows
+## Windows Actions
 
 ## Open / Manage Actions
 
@@ -96,7 +111,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 - [Select Script Steps](#select-script-steps)
 
 
-## Metadaten Actions
+## Metadata Actions
 
 - // [Save A Copy As Xml](#save-a-copy-as-xml) // security in discussion
 - [Get Field Names](#get-field-names)
@@ -111,6 +126,11 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 - [Show Custom Dialog](#show-custom-dialog)
 - [Store Keyboard Buffer](#store-keyboard-buffer)
+
+## fmIDE Actions
+
+- [Get Version](#get-version)
+- [Get Resource](#get-resource)
 ---
 # Actions A-Z
 
@@ -131,6 +151,14 @@ Beeps one or more times.
 `Close Popover`
 
 Performs the equivalent script step.
+
+## Constrain Found Set
+
+`Constrain Found Set ( [query] )`
+
+Performs the equivalent script step.
+
+See description under [`Perform Find`](#perform-find)
 
 ## Convert Clipboard
 
@@ -180,6 +208,8 @@ Performs the equivalent script step.
 
 Enters layout mode by emitting a COMMAND+L.
 
+Requires MBS Plugin.
+
 ## Enter Preview Mode
 
 `Enter Preview Mode ( pause )`
@@ -205,6 +235,14 @@ Performs the equivalent script step.
 Performs the equivalent script step.
 
 Warning: What data structures are returned is not yet defined!
+
+## Extend Found Set
+
+`Extend Found Set ( [query] )`
+
+Performs the equivalent script step.
+
+See description under [`Perform Find`](#perform-find)
 
 ## Find Script Step
 
@@ -562,9 +600,26 @@ Note:
 
 ## Perform Find
 
-`Perform Find ( FIXME )`
+`Perform Find ( [query] )`
 
 Performs the equivalent script step.
+
+`Perform Find`, `Constrain Found Set`, and `Extend Found Set` all use the following query structure to define their search criteria.
+
+The operator can be any of FileMaker's search operators.
+
+Here is an example of the JSON structure:
+
+```
+[0].GoToLayout.layout_name="Example"
+[1].action_name="Perform Find"
+[1].query.request[0].criteria[0].field_name=GetFieldName ( Example::Script )
+[1].query.request[0].criteria[0].value="Go to"
+[1].query.request[1].criteria[0].field_name=GetFieldName ( Example::Script )
+[1].query.request[1].criteria[0].operator="=="
+[1].query.request[1].criteria[0].value="layout_name → Go to Layout"
+[1].query.request[1].omit=True
+```
 
 ## Perform Script
 
