@@ -259,17 +259,17 @@ Note: You may have to press CMD + F then Enter to trigger the search in the scri
 
 Returns field names from the given table
 
-## Get Version
-
-`GetVersion`
-
-Returns the version number of fmIDE.
-
 ## Get Resource
 
 `Get Resource ( resource_name )`
 
 Returns a resource.
+
+## Get Version
+
+`GetVersion`
+
+Returns the version number of fmIDE.
 
 ## Go to Account
 
@@ -323,17 +323,17 @@ Opens the `Manage Custom Menus dialog`, and remembers the name / goes to (tries 
 
 Opens the `Manage Custom Menus` dialog, and remembers the name / goes to (tries to go to) the named custom menu set.
 
-## Go to External Data Source
-
-`Go to External Data Source ( external_data_source_name )`
-
-Opens the Manage Custom Menus dialog, and remembers the name / goes to (tries to go to) the named custom menu set.
-
 ## Go to Extended Privilege
 
 `Go to Extended Privilege ( extended_privilege_name )`
 
 Opens the Manage Security dialog, and remembers the name / goes to (tries to go to) the named extended privilege.
+
+## Go to External Data Source
+
+`Go to External Data Source ( external_data_source_name )`
+
+Opens the Manage Custom Menus dialog, and remembers the name / goes to (tries to go to) the named custom menu set.
 
 ## Go to Layout
 
@@ -449,17 +449,6 @@ Performs the equivalent script step.
 
 Performs the equivalent script step.
 
-## Press
-
-`Press ( key, command_key ) `
-
-Presses the key using MBS plugin.
-
-- `key`: Presses the given key.
-- `command_key`: Holds command down and presses the given key.
-
- **[IN DEVELOPMENT]**
-
 ## Loop
 
 `Loop`
@@ -502,15 +491,15 @@ Note:
 - Since the menu item is grayed out - even during a script pause! - this action uses a **Hiatus**
   - A Hiatus (or Script continuation) is where fmIDE magically halts the script for a moment, before continuing exactly where it left off. [**More todo**]
 
-## Open Manage External Data Sources
-
-`Open Manage External Data Sources`
-
-Performs the equivalent script step.
-
 ## Open Manage Database
 
 `Open Manage Database`
+
+Performs the equivalent script step.
+
+## Open Manage External Data Sources
+
+`Open Manage External Data Sources`
 
 Performs the equivalent script step.
 
@@ -520,15 +509,15 @@ Performs the equivalent script step.
 
 Performs the equivalent script step.
 
-## Open Manage Security
-
-`Open Manage Security`
-
-Performs the equivalent script step.
-
 ## Open Manage Scripts
 
 `Open Manage Scripts`
+
+Performs the equivalent script step.
+
+## Open Manage Security
+
+`Open Manage Security`
 
 Performs the equivalent script step.
 
@@ -627,6 +616,17 @@ Here is an example of the JSON structure:
 `Perform Script ( script_name, script_parameter )`
 
 Performs the equivalent script step.
+
+## Press
+
+`Press ( key, command_key ) `
+
+Presses the key using MBS plugin.
+
+- `key`: Presses the given key.
+- `command_key`: Holds command down and presses the given key.
+
+ **[IN DEVELOPMENT]**
 
 ## Refresh Window
 
