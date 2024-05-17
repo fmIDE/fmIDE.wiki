@@ -1,4 +1,4 @@
-![fmIDE Logo](images/fmide.png)
+[[images/fmide.png|fmIDE Logo]]
 
 **[A FileMaker Integrated Development Environment]**
 
@@ -30,7 +30,7 @@ The source of all fmIDE documentation!
 
 # Introducing fmIDE
 
-![fmIDE Overview](images/fmide-overview-800-sm.png)
+[[/images/fmide-overview-800-sm.png|fmIDE Overview]]
 
 - [What is it?](#what-is-it)
 - [What's it for?](#whats-it-for)
