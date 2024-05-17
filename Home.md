@@ -14,7 +14,6 @@ The source of all fmIDE documentation!
 
 - [Introducing fmIDE](#introducing-fmIDE)
 - [Installing fmIDE](#installing-fmide)
-- [fmIDE Repo/README](https://github.com/fmIDE/fmIDE#readme)
 - [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
   - [parameters](fmIDE-'Name-that-Thing'-API-Parameters)
   - [fmp urls](fmIDE-'Name-that-Thing'-API-fmp-urls)
@@ -35,6 +34,8 @@ The source of all fmIDE documentation!
 - [What is it?](#what-is-it)
 - [What's it for?](#whats-it-for)
 - [Who's it for?](#whos-it-for)
+
+See also the [fmIDE Repo README](https://github.com/fmIDE/fmIDE#readme)
 
 ## What is it?
 
