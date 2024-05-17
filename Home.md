@@ -22,6 +22,7 @@ The source of all fmIDE documentation!
 - [fmIDE Actions](fmIDE-Actions)
 - [Deep Linking](Deep-Linking)
 - [fmIDE Integrations](fmIDE-Integrations)
+- [Troubleshooting fmIDE](Troubleshooting-fmIDE)
 - Internals
   - [fmIDE Naming Conventions](fmIDE-Naming-Conventions)
 - Bonus Material
