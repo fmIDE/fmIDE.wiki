@@ -74,6 +74,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 ## Record Actions
 
 - [Go to Record/Request/Page](#go-to-recordrequestpage)
+- [New Record/Request](#new-recordrequest)
 
 ## Found Set Actions
 
@@ -452,6 +453,17 @@ Performs the equivalent script step.
 ## Loop
 
 `Loop`
+
+Performs the equivalent script step.
+
+## New Record/Request
+
+`New Record/Request`
+
+also
+
+`New Record`
+`New Request`
 
 Performs the equivalent script step.
 
