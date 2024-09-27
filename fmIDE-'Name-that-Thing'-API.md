@@ -16,20 +16,20 @@ The syntax you use depends on how you call the `fmIDE` API script / pass the par
 
 You can pass parameters…
 
+- as `$var=value` parameters:
+  - `$script_name="Hello World";$script_step_number=3`
 - as JSON parameters:
   - `{"script_name":"Hello World", "script_step_number":3}`
-- as `$var=value` parameters (since version 20240927 @mrwatson-de 0.39):
-  - `$script_name="Hello World";$script_step_number=3`
-- or in an fmp url by simply defining variables:
+- or in an fmp url by defining variables directly:
   - `&$script_name=Hello%20World&$script_step_number=3`
 
 Note that *all* parameter names are in `lower_snake_case` for simplicity!
 
-Check the [full list of supported - and planned - parameters](fmIDE-'Name-that-Thing'-API-Parameters) to discover more.
+Check the [[full list of supported - and planned - parameters|fmIDE-'Name-that-Thing'-API-Parameters]] to discover more.
 
 # Default Actions
 
-When you name a thing, fmIDE triggers the default [fmIDE Action](fmIDE-Action) (or actions) for that thing, for example:
+When you name a thing, fmIDE triggers the default [[fmIDE Action|fmIDE-Actions]] (or actions) for that thing, for example:
 
 | Thing | Default Action |
 |-------|----------------|
@@ -37,7 +37,9 @@ When you name a thing, fmIDE triggers the default [fmIDE Action](fmIDE-Action) (
 | script_name  | Go to Script |
 | custom_function_name  | Go to Custom Function |
 
+fmIDE has a complete action interpreter built in, the Name that Thing converts the names to one or more actions and then interprets the actions.
 
+See [[fmIDE Action Scripts]] for more.
 
 # Name that thing via $var parameter
 
