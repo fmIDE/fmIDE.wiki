@@ -37,7 +37,7 @@ When you name a thing, fmIDE triggers the default [[fmIDE Action|fmIDE-Actions]]
 | script_name  | Go to Script |
 | custom_function_name  | Go to Custom Function |
 
-fmIDE has a complete action interpreter built in, the Name that Thing converts the names to one or more actions and then interprets the actions.
+fmIDE has a complete action interpreter built in, the Name that Thing converts the names to one or more actions and then interprets those actions.
 
 See [[fmIDE Action Scripts]] for more.
 
