@@ -16,10 +16,12 @@ The syntax you use depends on how you call the `fmIDE` API script / pass the par
 
 You can pass parameters…
 
-- as JSON parameters
-  - `{"script_name": "Hello World"}`
-- or - in an fmp url - by simply defining variables
-  - `&$script_name=Hello%20World`
+- as JSON parameters:
+  - `{"script_name":"Hello World", "script_step_number":3}`
+- as `$var=value` parameters (since version 20240927 @mrwatson-de 0.39):
+  - `$script_name="Hello World";$script_step_number=3`
+- or in an fmp url by simply defining variables:
+  - `&$script_name=Hello%20World&$script_step_number=3`
 
 Check the [full list of supported - and planned - parameters](fmIDE-'Name-that-Thing'-API-Parameters) to discover more.
 
