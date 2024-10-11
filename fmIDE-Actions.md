@@ -131,6 +131,7 @@ Should this documentation not be up to date, see the code in the fmIDE script it
 
 - [Get Resource](#get-resource)
 - [Get Version](#get-version)
+- [Show Version](#show-version)
 - [Store Keyboard Buffer](#store-keyboard-buffer)
 
 ---
@@ -715,6 +716,12 @@ Performs the equivalent script step.
 `Show Custom Dialog ( message, buttons_list )`
 
 Performs the equivalent script step.
+
+## Show Version
+
+`ShowVersion`
+
+Shows the version number of fmIDE, then returns it.
 
 ## Store Keyboard Buffer
 
