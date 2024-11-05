@@ -64,7 +64,7 @@ See the [Useful Links](#useful-links) at the bottom of this page
 ||
 | **fmAutoMate + Mac + MBS**
 | fmAutoMate + Mac + MBS | script step | <kbd><samp>Right-click</samp></kbd>| See a context Menu of fmAutomate functions |
-| fmAutoMate + Mac + MBS | script step | <kbd><samp>Right-click</samp></kbd><br><kbd>O</kbd><kbd>N</kbd><kbd>⏎</kbd> | Turn on fmAutoMate HotKeys |
+| fmAutoMate + Mac + MBS | script step | <kbd><samp>Right-click</samp></kbd> then type <kbd>O</kbd><kbd>N</kbd><kbd>⏎</kbd> | Turn on fmAutoMate HotKeys |
 | fmAutoMate + Mac + MBS | script step | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>F</kbd></kbd> | Find in script step text |
 | fmAutoMate + Mac + MBS | script step | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>G</kbd></kbd> | Find Again in script step text |
 | fmAutoMate + Mac + MBS | script step | <kbd><kbd>⌃</kbd><kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd></kbd> | Find Again backwards in script step text |
