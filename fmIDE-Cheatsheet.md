@@ -30,6 +30,7 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Mac + MBS | Text Area | <kbd><kbd>⌘</kbd><kbd>I</kbd></kbd>	| shows invisible characters |
 ||
 | **fmAutoMate + Mac + MBS**
+| fmAutoMate + Mac + MBS | fmAutoMate HotKeys ON | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>K</kbd></kbd> | Open fmAutoMate´s Extended HotKeys dialog |
 | fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>X</kbd></kbd> | Xut - Cut as XML |
 | fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>C</kbd></kbd> | Xopy - Xopy as XML |
 | fmAutoMate + Mac + MBS | Most Dialogs + Workspaces | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>V</kbd></kbd> | PaXte - Paste XML |
@@ -63,12 +64,18 @@ See the [Useful Links](#useful-links) at the bottom of this page
 ||
 | **fmAutoMate + Mac + MBS**
 | fmAutoMate + Mac + MBS | script step | <kbd><samp>Right-click</samp></kbd>| See a context Menu of fmAutomate functions |
-| fmAutoMate + Mac + MBS | script step | <kbd><samp>Right-click</samp> > <samp>fmAutoMate</samp> > <samp>HotKeys On</samp></kbd> | Turn on fmAutomate shortcut keys |
+| fmAutoMate + Mac + MBS | script step | <kbd><samp>Right-click</samp></kbd><br><kbd>O</kbd><kbd>N</kbd><kbd>⏎</kbd> | Turn on fmAutoMate HotKeys |
 | fmAutoMate + Mac + MBS | script step | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>F</kbd></kbd> | Find in script step text |
 | fmAutoMate + Mac + MBS | script step | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>G</kbd></kbd> | Find Again in script step text |
 | fmAutoMate + Mac + MBS | script step | <kbd><kbd>⌃</kbd><kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd></kbd> | Find Again backwards in script step text |
 | fmAutoMate + Mac + MBS | selected script steps | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>A</kbd></kbd> | Replace All in XML of selected steps |
 | fmAutoMate + Mac + MBS | script step | <kbd><kbd>⌃</kbd><kbd>⌘</kbd><kbd>H</kbd></kbd> | Insert a history comment |
+
+## Layout Workspace
+
+| In this environment | In this context | Do/press this | In order to |
+| ------------------- | --------------- | ------------- | ----------- |
+| Mac + MBS | | <kbd><kbd>⌘</kbd><kbd>⌥</kbd><kbd>⇧</kbd><kbd>F</kbd></kbd> |	Find object in layout.|
 
 ## Calculation & Custom Function Editor
 
@@ -111,12 +118,6 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Mac + MBS | focus on the list | <kbd><kbd>⌘</kbd><kbd>-</kbd></kbd> |	Zoom out.|
 | Mac + MBS | focus on the list | <kbd><kbd>⌘</kbd><kbd>=</kbd></kbd> |	Zoom to 100%.|
 | Mac + MBS | focus on the list | <kbd><kbd>⌘</kbd><kbd>⌥</kbd><kbd>C</kbd></kbd> |	Copy text in the list.|
-
-## Layout Workspace
-
-| In this environment | In this context | Do/press this | In order to |
-| ------------------- | --------------- | ------------- | ----------- |
-| Mac + MBS | | <kbd><kbd>⌘</kbd><kbd>⌥</kbd><kbd>⇧</kbd><kbd>F</kbd></kbd> |	Find object in layout.|
 
 ## Relationship Dialog
 
