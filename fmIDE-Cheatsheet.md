@@ -116,6 +116,7 @@ See the [Useful Links](#useful-links) at the bottom of this page
 
 | In this environment | In this context | Do/press this | In order to |
 | ------------------- | --------------- | ------------- | ----------- |
+| Mac + MBS | | <kbd><kbd>⌘</kbd><kbd>⌥</kbd><kbd>⇧</kbd><kbd>F</kbd></kbd> |	Find object in layout.|
 
 ## Relationship Dialog
 
