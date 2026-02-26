@@ -1,29 +1,29 @@
 # Calling fmIDE
 
-You can call the `fmIDE` script
+You can call the `fmIDE` script…
 
 - by [fmp-url](#fmp-urls) (recommended)
-- by [name](#fmIDE-'Name-that-Thing'-API)
-- directly (*not* recommended)
+- by [Perform Script [By name]](#fmIDE-'Name-that-Thing'-API)
+- directly using Perform Script [From List] (not recommended, since this makes updating fmIDE more complicated)
 
 but the [fmIDE 'Name that thing' API](fmIDE-Name-that-Thing-API) is best called via fmp url.
 
 # fmp urls
 
-Here are some example fmp urls.
+fmp urls allow you to run scripts in a FileMaker database
 
 Maybe you have already seen fmp urls to run scripts?
 
-  - [RUN the script "Find Rabbits" in "FileA"](fmp19://$/FileA?script=Find%20Rabbits)
-    - fmp19://$/FileA?script=Find%20Rabbits
-  - [RUN the script "Open URL" in "FileA"](fmp19://$/FileA?script=Open%20URL)
-    - fmp19://$/FileA?script=Open%20URL
+  - [RUN the script "Find Rabbits" in "FileA"]()
+    - fmp://$/FileA?script=Find%20Rabbits
+  - [RUN the script "Open URL" in "FileA"]()
+    - fmp://$/FileA?script=Open%20URL
 
 With fmIDE you can EDIT scripts
-  - [EDIT the script "Find Rabbits" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Find%20Rabbits)
-    - fmp19://$/FileA?script=fmIDE&$script_name=Find%20Rabbits
-  - [EDIT the script "Open URL" in "FileA"](fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3)
-    - fmp19://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3
+  - [EDIT the script "Find Rabbits" in "FileA"]()
+    - fmp://$/FileA?script=fmIDE&$script_name=Find%20Rabbits
+  - [EDIT the script "Open URL" in "FileA"]()
+    - fmp://$/FileA?script=fmIDE&$script_name=Open%20URL&$script_step_number=3
 
 # One URL to bind them
 
