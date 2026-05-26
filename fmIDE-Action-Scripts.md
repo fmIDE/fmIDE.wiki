@@ -5,6 +5,7 @@ An fmIDE Action Script is simply a list of fmIDE Actions.
 There are several ways to pass [fmIDE Actions](fmIDE-Actions) to fmIDE.
 
 - trigger an action by just passing a thing name (see [fmIDE 'Name that Thing' API](fmIDE-'Name-that-Thing'-API)
+- **New in fmIDE 0.42** pass an [fmJAML](https://gihub.com/fmIDE/fmJAML) array text 
 - pass a single fmIDE `action` as JSON
 - pass a JSON array of actions
 - pass a JSON array of action parameters
