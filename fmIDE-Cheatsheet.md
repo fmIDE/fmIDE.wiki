@@ -88,7 +88,8 @@ See the [Useful Links](#useful-links) at the bottom of this page
 | Mac + MBS |  | <kbd><kbd>⌘</kbd><kbd>F</kbd></kbd> | Find |
 | Mac + MBS |  | <kbd><kbd>⌘</kbd><kbd>F</kbd> + <kbd>Enter</kbd></kbd> | Find Again |
 | Mac + MBS |  | <kbd><kbd>⌘</kbd><kbd>R</kbd></kbd> | Show Ruler - to (temporarily) edit tab stops |
-| Mac + MBS |  | <kbd><kbd>⌘</kbd><kbd>I</kbd></kbd> | [Toggle invisible characters](https://www.mbs-plugins.com/archive/2019-04-10/See_invisible_characters_in_Fi/monkeybreadsoftware_blog_filemaker) |
+| Mac + MBS |  | <kbd><kbd>⌘</kbd><kbd>I</kbd></kbd> | [Toggle invisible characters](https://www.mbs-plugins.com/archive/2019-04-10/See_invisible_characters |
+| Mac + MBS |  | <kbd><kbd>⌃</kbd><kbd>↑</kbd>/<kbd>⌃</kbd><kbd>↓</kbd></kbd> | move lines up or down.
 
 ## Debugger
 
