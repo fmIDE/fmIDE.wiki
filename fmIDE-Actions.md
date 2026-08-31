@@ -1,4 +1,4 @@
-![fmIDE Actions](images/fmide-actions-256.png)
+![fmIDE Actions](https://github.com/fmIDE/fmIDE/wiki/images/fmide-actions-256.png)
 
 fmIDE processes fmIDE Actions - singly or as an [fmIDE Action Script](fmIDE-Action-Scripts).
 
@@ -18,7 +18,7 @@ Parameter names, on the other, hand must be in lower_snake_case
 ## About this documentation
 
 Should this documentation not be up to date, see the code in the fmIDE script itself
-- [fmp://$/fmIDE?script=fmIDE&$script_name=fmIDE](fmp://$/fmIDE?script=fmIDE&$script_name=fmIDE)
+- [)
 
 
 # Structured Action List
